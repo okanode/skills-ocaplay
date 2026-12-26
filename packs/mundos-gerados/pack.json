@@ -12,5 +12,17 @@
     "path": "skills/disciplines",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "procedural-gen",
+      "title": "Mundos que se criam sozinhos",
+      "summary": "Cria mapas e fases diferentes a cada partida.",
+      "tags": [
+        "Cenários",
+        "Programação"
+      ],
+      "path": "skills/disciplines/procedural-gen"
+    }
+  ]
 }

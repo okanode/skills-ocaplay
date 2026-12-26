@@ -12,5 +12,100 @@
     "path": "skills/unity",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "unity-animation",
+      "title": "Animação no Unity",
+      "summary": "Troca entre andar, correr e pular sem parecer travado.",
+      "tags": [
+        "Unity",
+        "Animação",
+        "Personagens"
+      ],
+      "path": "skills/unity/unity-animation"
+    },
+    {
+      "skill": "unity-build-pipeline",
+      "title": "Gerar o jogo no Unity",
+      "summary": "Gera a versão final do jogo.",
+      "tags": [
+        "Unity",
+        "Publicar"
+      ],
+      "path": "skills/unity/unity-build-pipeline"
+    },
+    {
+      "skill": "unity-build-size",
+      "title": "Diminuir o jogo no Unity",
+      "summary": "Descobre o que deixa o jogo grande e diminui.",
+      "tags": [
+        "Unity",
+        "Jogo mais leve",
+        "Publicar"
+      ],
+      "path": "skills/unity/unity-build-size"
+    },
+    {
+      "skill": "unity-csharp-scripting",
+      "title": "Código do Unity",
+      "summary": "Escreve e conserta o código do jogo.",
+      "tags": [
+        "Unity",
+        "Programação"
+      ],
+      "path": "skills/unity/unity-csharp-scripting"
+    },
+    {
+      "skill": "unity-input-system",
+      "title": "Controles no Unity",
+      "summary": "Liga teclado, controle e toque ao jogo.",
+      "tags": [
+        "Unity",
+        "Controles"
+      ],
+      "path": "skills/unity/unity-input-system"
+    },
+    {
+      "skill": "unity-navmesh",
+      "title": "Inimigos que acham o caminho",
+      "summary": "Faz personagens andarem até um lugar sem bater nas coisas.",
+      "tags": [
+        "Unity",
+        "Inimigos"
+      ],
+      "path": "skills/unity/unity-navmesh"
+    },
+    {
+      "skill": "unity-physics",
+      "title": "Física no Unity",
+      "summary": "Conserta objetos que atravessam o chão ou não batem.",
+      "tags": [
+        "Unity",
+        "Física"
+      ],
+      "path": "skills/unity/unity-physics"
+    },
+    {
+      "skill": "unity-scriptableobjects",
+      "title": "Itens e dados no Unity",
+      "summary": "Guarda armas, itens e ajustes em arquivos fáceis de mudar.",
+      "tags": [
+        "Unity",
+        "Programação"
+      ],
+      "path": "skills/unity/unity-scriptableobjects"
+    },
+    {
+      "skill": "unity-tilemap-2d",
+      "title": "Mapas de blocos no Unity",
+      "summary": "Monta fases 2D com peças que se encaixam.",
+      "tags": [
+        "Unity",
+        "2D",
+        "Cenários"
+      ],
+      "path": "skills/unity/unity-tilemap-2d"
+    }
+  ]
 }

@@ -12,5 +12,29 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "threejs-animation",
+      "title": "Animação em 3D",
+      "summary": "Faz personagens e objetos se mexerem e mudarem de movimento sem pulo.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Animação"
+      ],
+      "path": "skills/threejs-animation"
+    },
+    {
+      "skill": "threejs-physics",
+      "title": "Física em 3D",
+      "summary": "Faz objetos caírem, baterem e empurrarem uns aos outros.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Física"
+      ],
+      "path": "skills/threejs-physics"
+    }
+  ]
 }

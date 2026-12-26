@@ -12,5 +12,18 @@
     "path": "skills/disciplines",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "shader-programming",
+      "title": "Efeitos na imagem",
+      "summary": "Cria brilho, contorno e objetos que somem aos poucos.",
+      "tags": [
+        "Efeitos",
+        "Luz e cores",
+        "Programação"
+      ],
+      "path": "skills/disciplines/shader-programming"
+    }
+  ]
 }

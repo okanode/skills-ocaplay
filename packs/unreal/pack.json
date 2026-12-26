@@ -12,5 +12,67 @@
     "path": "skills/unreal",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "unreal-behavior-trees",
+      "title": "Inimigos no Unreal",
+      "summary": "Faz inimigos escolherem o que fazer e aonde ir.",
+      "tags": [
+        "Unreal",
+        "Inimigos"
+      ],
+      "path": "skills/unreal/unreal-behavior-trees"
+    },
+    {
+      "skill": "unreal-blueprints",
+      "title": "Blocos do Unreal",
+      "summary": "Monta as regras do jogo ligando blocos.",
+      "tags": [
+        "Unreal",
+        "Programação"
+      ],
+      "path": "skills/unreal/unreal-blueprints"
+    },
+    {
+      "skill": "unreal-cpp-gameplay",
+      "title": "Código do Unreal",
+      "summary": "Escreve as regras do jogo na linguagem C++.",
+      "tags": [
+        "Unreal",
+        "Programação"
+      ],
+      "path": "skills/unreal/unreal-cpp-gameplay"
+    },
+    {
+      "skill": "unreal-enhanced-input",
+      "title": "Controles no Unreal",
+      "summary": "Liga teclado, mouse e controle ao jogo.",
+      "tags": [
+        "Unreal",
+        "Controles"
+      ],
+      "path": "skills/unreal/unreal-enhanced-input"
+    },
+    {
+      "skill": "unreal-niagara",
+      "title": "Efeitos no Unreal",
+      "summary": "Cria fogo, fumaça, faíscas e explosões.",
+      "tags": [
+        "Unreal",
+        "Efeitos"
+      ],
+      "path": "skills/unreal/unreal-niagara"
+    },
+    {
+      "skill": "unreal-packaging",
+      "title": "Gerar o jogo no Unreal",
+      "summary": "Gera a versão final do jogo.",
+      "tags": [
+        "Unreal",
+        "Publicar"
+      ],
+      "path": "skills/unreal/unreal-packaging"
+    }
+  ]
 }

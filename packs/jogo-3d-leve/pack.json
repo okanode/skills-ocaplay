@@ -12,5 +12,29 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "threejs-asset-pipeline",
+      "title": "Diminuir os modelos",
+      "summary": "Reduz o tamanho dos modelos para o jogo abrir mais rápido.",
+      "tags": [
+        "Three.js",
+        "Modelos 3D",
+        "Jogo mais leve"
+      ],
+      "path": "skills/threejs-asset-pipeline"
+    },
+    {
+      "skill": "threejs-performance",
+      "title": "Jogo 3D sem travar",
+      "summary": "Descobre o que deixa a cena lenta e conserta.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Jogo mais leve"
+      ],
+      "path": "skills/threejs-performance"
+    }
+  ]
 }

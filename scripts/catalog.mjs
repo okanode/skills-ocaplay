@@ -30,10 +30,14 @@ const packs = readdirSync(PACKS)
   .sort()
   .map((id) => {
     const folder = join(PACKS, id)
+    const pack = JSON.parse(readFileSync(join(folder, 'pack.json'), 'utf8'))
+    const skills = readdirSync(join(folder, 'skills')).sort()
+    const missing = skills.filter((name) => !pack.details?.some(({ skill }) => skill === name))
+    if (missing.length > 0) throw new Error(`Falta details em ${id}: ${missing.join(', ')}`)
     return {
       id,
-      ...JSON.parse(readFileSync(join(folder, 'pack.json'), 'utf8')),
-      skills: readdirSync(join(folder, 'skills')).sort(),
+      ...pack,
+      skills,
       files: listFiles(folder)
     }
   })

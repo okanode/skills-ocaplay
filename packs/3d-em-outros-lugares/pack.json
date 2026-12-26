@@ -12,5 +12,39 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "threejs-exporters",
+      "title": "Salvar modelo em arquivo",
+      "summary": "Salva o que está na cena 3D em um arquivo, até para impressão 3D.",
+      "tags": [
+        "Three.js",
+        "Modelos 3D"
+      ],
+      "path": "skills/threejs-exporters"
+    },
+    {
+      "skill": "threejs-react-three-fiber",
+      "title": "3D em site com React",
+      "summary": "Monta cenas 3D dentro de um site feito com React.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Programação"
+      ],
+      "path": "skills/threejs-react-three-fiber"
+    },
+    {
+      "skill": "threejs-webxr",
+      "title": "Óculos de realidade virtual",
+      "summary": "Faz o jogo funcionar em óculos de realidade virtual e aumentada.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Controles"
+      ],
+      "path": "skills/threejs-webxr"
+    }
+  ]
 }

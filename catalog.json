@@ -17,6 +17,40 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "threejs-exporters",
+          "title": "Salvar modelo em arquivo",
+          "summary": "Salva o que está na cena 3D em um arquivo, até para impressão 3D.",
+          "tags": [
+            "Three.js",
+            "Modelos 3D"
+          ],
+          "path": "skills/threejs-exporters"
+        },
+        {
+          "skill": "threejs-react-three-fiber",
+          "title": "3D em site com React",
+          "summary": "Monta cenas 3D dentro de um site feito com React.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Programação"
+          ],
+          "path": "skills/threejs-react-three-fiber"
+        },
+        {
+          "skill": "threejs-webxr",
+          "title": "Óculos de realidade virtual",
+          "summary": "Faz o jogo funcionar em óculos de realidade virtual e aumentada.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Controles"
+          ],
+          "path": "skills/threejs-webxr"
+        }
+      ],
       "skills": [
         "threejs-exporters",
         "threejs-react-three-fiber",
@@ -61,6 +95,94 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "threejs-fundamentals",
+          "title": "Começar uma cena 3D",
+          "summary": "Monta a base de um jogo 3D que abre no navegador.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Programação"
+          ],
+          "path": "skills/threejs-fundamentals"
+        },
+        {
+          "skill": "threejs-geometry",
+          "title": "Formas 3D",
+          "summary": "Cria caixas, esferas, textos e outras formas em 3D.",
+          "tags": [
+            "Three.js",
+            "Modelos 3D"
+          ],
+          "path": "skills/threejs-geometry"
+        },
+        {
+          "skill": "threejs-interaction",
+          "title": "Clicar e arrastar em 3D",
+          "summary": "Deixa o jogador clicar, arrastar e escolher objetos da cena.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Controles"
+          ],
+          "path": "skills/threejs-interaction"
+        },
+        {
+          "skill": "threejs-labels",
+          "title": "Nomes em cima dos objetos",
+          "summary": "Mostra nomes, dicas e placas que seguem os objetos.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Menus e telas"
+          ],
+          "path": "skills/threejs-labels"
+        },
+        {
+          "skill": "threejs-lighting",
+          "title": "Luz e sombra em 3D",
+          "summary": "Coloca sol, lâmpadas e sombras na cena.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Luz e cores"
+          ],
+          "path": "skills/threejs-lighting"
+        },
+        {
+          "skill": "threejs-loaders",
+          "title": "Abrir modelos e fotos",
+          "summary": "Traz para o jogo modelos e imagens feitos em outros programas.",
+          "tags": [
+            "Three.js",
+            "Modelos 3D"
+          ],
+          "path": "skills/threejs-loaders"
+        },
+        {
+          "skill": "threejs-materials",
+          "title": "Metal, vidro e plástico",
+          "summary": "Escolhe do que cada objeto parece ser feito.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Luz e cores"
+          ],
+          "path": "skills/threejs-materials"
+        },
+        {
+          "skill": "threejs-textures",
+          "title": "Imagens sobre os objetos",
+          "summary": "Cobre os objetos com imagens, como madeira, grama e pedra.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Luz e cores"
+          ],
+          "path": "skills/threejs-textures"
+        }
+      ],
       "skills": [
         "threejs-fundamentals",
         "threejs-geometry",
@@ -135,6 +257,301 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "blender-addon-development",
+          "title": "Criar botões no Blender",
+          "summary": "Cria ferramentas novas dentro do Blender.",
+          "tags": [
+            "Blender",
+            "Programação"
+          ],
+          "path": "skills/blender-addon-development"
+        },
+        {
+          "skill": "blender-animation",
+          "title": "Animar no Blender",
+          "summary": "Faz personagens e objetos se mexerem, com movimentos prontos ou novos.",
+          "tags": [
+            "Blender",
+            "Animação",
+            "Personagens"
+          ],
+          "path": "skills/blender-animation"
+        },
+        {
+          "skill": "blender-asset-qa",
+          "title": "Achar defeitos no modelo",
+          "summary": "Procura buracos, partes soltas e imagens que faltam no modelo.",
+          "tags": [
+            "Blender",
+            "Modelos 3D",
+            "Testar"
+          ],
+          "path": "skills/blender-asset-qa"
+        },
+        {
+          "skill": "blender-camera-framing",
+          "title": "Enquadrar a câmera",
+          "summary": "Posiciona a câmera para nada importante ficar cortado.",
+          "tags": [
+            "Blender",
+            "3D"
+          ],
+          "path": "skills/blender-camera-framing"
+        },
+        {
+          "skill": "blender-character-rigging",
+          "title": "Esqueleto do personagem",
+          "summary": "Coloca os ossos que fazem o personagem dobrar braços e pernas.",
+          "tags": [
+            "Blender",
+            "Personagens",
+            "Animação"
+          ],
+          "path": "skills/blender-character-rigging"
+        },
+        {
+          "skill": "blender-clothing",
+          "title": "Roupas do personagem",
+          "summary": "Faz a roupa acompanhar o corpo sem atravessar.",
+          "tags": [
+            "Blender",
+            "Personagens"
+          ],
+          "path": "skills/blender-clothing"
+        },
+        {
+          "skill": "blender-compositing",
+          "title": "Acabamento da imagem",
+          "summary": "Ajusta cores, fundo e efeitos da imagem pronta.",
+          "tags": [
+            "Blender",
+            "Luz e cores",
+            "Efeitos"
+          ],
+          "path": "skills/blender-compositing"
+        },
+        {
+          "skill": "blender-core",
+          "title": "Usar o Blender",
+          "summary": "Abre o Blender e faz o que você pede dentro dele.",
+          "tags": [
+            "Blender",
+            "Programação"
+          ],
+          "path": "skills/blender-core"
+        },
+        {
+          "skill": "blender-environment-kits",
+          "title": "Terrenos e natureza",
+          "summary": "Cria montanhas e espalha árvores e pedras.",
+          "tags": [
+            "Blender",
+            "Cenários"
+          ],
+          "path": "skills/blender-environment-kits"
+        },
+        {
+          "skill": "blender-export-pipelines",
+          "title": "Levar o modelo para o jogo",
+          "summary": "Salva o modelo no formato certo para Unity, Godot, Roblox e outros.",
+          "tags": [
+            "Blender",
+            "Modelos 3D"
+          ],
+          "path": "skills/blender-export-pipelines"
+        },
+        {
+          "skill": "blender-facial-shapekeys",
+          "title": "Expressões do rosto",
+          "summary": "Faz o rosto sorrir, piscar e falar.",
+          "tags": [
+            "Blender",
+            "Personagens",
+            "Animação"
+          ],
+          "path": "skills/blender-facial-shapekeys"
+        },
+        {
+          "skill": "blender-game-optimization",
+          "title": "Modelos mais leves",
+          "summary": "Diminui o peso dos modelos para o jogo não travar.",
+          "tags": [
+            "Blender",
+            "Modelos 3D",
+            "Jogo mais leve"
+          ],
+          "path": "skills/blender-game-optimization"
+        },
+        {
+          "skill": "blender-gaussian-splats",
+          "title": "Cenas escaneadas",
+          "summary": "Abre no Blender lugares reais escaneados em 3D.",
+          "tags": [
+            "Blender",
+            "Cenários"
+          ],
+          "path": "skills/blender-gaussian-splats"
+        },
+        {
+          "skill": "blender-geometry-nodes",
+          "title": "Peças que se repetem",
+          "summary": "Cria objetos que se repetem e mudam com poucos ajustes.",
+          "tags": [
+            "Blender",
+            "Modelos 3D",
+            "Cenários"
+          ],
+          "path": "skills/blender-geometry-nodes"
+        },
+        {
+          "skill": "blender-hair-grooming",
+          "title": "Cabelo e pelo",
+          "summary": "Cria cabelo, barba e pelo de animais.",
+          "tags": [
+            "Blender",
+            "Personagens"
+          ],
+          "path": "skills/blender-hair-grooming"
+        },
+        {
+          "skill": "blender-hardsurface-modeling",
+          "title": "Carros, móveis e máquinas",
+          "summary": "Modela objetos duros, como carros, armas e móveis.",
+          "tags": [
+            "Blender",
+            "Modelos 3D"
+          ],
+          "path": "skills/blender-hardsurface-modeling"
+        },
+        {
+          "skill": "blender-lighting-lookdev",
+          "title": "Luz de estúdio",
+          "summary": "Ilumina o modelo para ele aparecer bonito na foto.",
+          "tags": [
+            "Blender",
+            "Luz e cores"
+          ],
+          "path": "skills/blender-lighting-lookdev"
+        },
+        {
+          "skill": "blender-pbr-materials",
+          "title": "Materiais realistas",
+          "summary": "Faz o objeto parecer metal, madeira, vidro ou tecido.",
+          "tags": [
+            "Blender",
+            "Luz e cores"
+          ],
+          "path": "skills/blender-pbr-materials"
+        },
+        {
+          "skill": "blender-pipeline-automation",
+          "title": "Converter muitos modelos",
+          "summary": "Converte uma pasta inteira de modelos de uma vez.",
+          "tags": [
+            "Blender",
+            "Modelos 3D"
+          ],
+          "path": "skills/blender-pipeline-automation"
+        },
+        {
+          "skill": "blender-rendering",
+          "title": "Fotos e vídeos do modelo",
+          "summary": "Gera imagens e animações prontas a partir da cena.",
+          "tags": [
+            "Blender",
+            "Luz e cores"
+          ],
+          "path": "skills/blender-rendering"
+        },
+        {
+          "skill": "blender-retopology-uv",
+          "title": "Arrumar a malha do modelo",
+          "summary": "Refaz o modelo com menos partes e prepara para receber imagens.",
+          "tags": [
+            "Blender",
+            "Modelos 3D",
+            "Jogo mais leve"
+          ],
+          "path": "skills/blender-retopology-uv"
+        },
+        {
+          "skill": "blender-scene-setup",
+          "title": "Organizar o arquivo",
+          "summary": "Arruma nomes, tamanhos e arquivos que faltam na cena.",
+          "tags": [
+            "Blender",
+            "Modelos 3D"
+          ],
+          "path": "skills/blender-scene-setup"
+        },
+        {
+          "skill": "blender-sculpting",
+          "title": "Esculpir criaturas",
+          "summary": "Esculpe monstros, rostos e formas naturais, como argila.",
+          "tags": [
+            "Blender",
+            "Modelos 3D",
+            "Personagens"
+          ],
+          "path": "skills/blender-sculpting"
+        },
+        {
+          "skill": "blender-simulation",
+          "title": "Tecido, água e fumaça",
+          "summary": "Simula pano caindo, coisas batendo, água e fumaça.",
+          "tags": [
+            "Blender",
+            "Física",
+            "Efeitos"
+          ],
+          "path": "skills/blender-simulation"
+        },
+        {
+          "skill": "blender-stylized-npr",
+          "title": "Estilo desenho animado",
+          "summary": "Deixa o modelo com cara de anime, com contorno e cores chapadas.",
+          "tags": [
+            "Blender",
+            "Luz e cores",
+            "Efeitos"
+          ],
+          "path": "skills/blender-stylized-npr"
+        },
+        {
+          "skill": "blender-texture-baking",
+          "title": "Detalhe sem peso",
+          "summary": "Passa os detalhes de um modelo pesado para um leve.",
+          "tags": [
+            "Blender",
+            "Modelos 3D",
+            "Jogo mais leve"
+          ],
+          "path": "skills/blender-texture-baking"
+        },
+        {
+          "skill": "blender-video-editing",
+          "title": "Editar vídeo",
+          "summary": "Junta cenas, música e títulos em um vídeo.",
+          "tags": [
+            "Blender",
+            "Animação"
+          ],
+          "path": "skills/blender-video-editing"
+        },
+        {
+          "skill": "blender-weather-fx",
+          "title": "Céu, chuva e neblina",
+          "summary": "Cria amanhecer, pôr do sol, noite e clima.",
+          "tags": [
+            "Blender",
+            "Cenários",
+            "Efeitos"
+          ],
+          "path": "skills/blender-weather-fx"
+        }
+      ],
       "skills": [
         "blender-addon-development",
         "blender-animation",
@@ -969,6 +1386,19 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "shader-programming",
+          "title": "Efeitos na imagem",
+          "summary": "Cria brilho, contorno e objetos que somem aos poucos.",
+          "tags": [
+            "Efeitos",
+            "Luz e cores",
+            "Programação"
+          ],
+          "path": "skills/disciplines/shader-programming"
+        }
+      ],
       "skills": [
         "shader-programming"
       ],
@@ -1011,6 +1441,31 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "threejs-postprocessing",
+          "title": "Brilho e desfoque na tela",
+          "summary": "Coloca brilho, desfoque e outros efeitos na tela toda.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Efeitos"
+          ],
+          "path": "skills/threejs-postprocessing"
+        },
+        {
+          "skill": "threejs-shaders",
+          "title": "Efeitos próprios em 3D",
+          "summary": "Cria efeitos e materiais que não vêm prontos no Three.js.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Efeitos",
+            "Programação"
+          ],
+          "path": "skills/threejs-shaders"
+        }
+      ],
       "skills": [
         "threejs-postprocessing",
         "threejs-shaders"
@@ -1049,6 +1504,172 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "godot-2d-movement",
+          "title": "Andar e pular em 2D",
+          "summary": "Faz o personagem andar, pular e subir rampas.",
+          "tags": [
+            "Godot",
+            "2D",
+            "Personagens",
+            "Controles"
+          ],
+          "path": "skills/godot/godot-2d-movement"
+        },
+        {
+          "skill": "godot-3d-essentials",
+          "title": "Cena 3D no Godot",
+          "summary": "Monta câmera, luz, céu e chão de um jogo 3D.",
+          "tags": [
+            "Godot",
+            "3D",
+            "Luz e cores"
+          ],
+          "path": "skills/godot/godot-3d-essentials"
+        },
+        {
+          "skill": "godot-animation",
+          "title": "Animação no Godot",
+          "summary": "Anima personagens, menus e objetos.",
+          "tags": [
+            "Godot",
+            "Animação"
+          ],
+          "path": "skills/godot/godot-animation"
+        },
+        {
+          "skill": "godot-audio",
+          "title": "Som no Godot",
+          "summary": "Toca músicas e efeitos e controla o volume.",
+          "tags": [
+            "Godot",
+            "Som"
+          ],
+          "path": "skills/godot/godot-audio"
+        },
+        {
+          "skill": "godot-csharp",
+          "title": "C# no Godot",
+          "summary": "Escreve o jogo na linguagem C#.",
+          "tags": [
+            "Godot",
+            "Programação"
+          ],
+          "path": "skills/godot/godot-csharp"
+        },
+        {
+          "skill": "godot-export",
+          "title": "Gerar o jogo no Godot",
+          "summary": "Gera o jogo para computador, navegador e Android.",
+          "tags": [
+            "Godot",
+            "Publicar"
+          ],
+          "path": "skills/godot/godot-export"
+        },
+        {
+          "skill": "godot-gdscript",
+          "title": "Código do Godot",
+          "summary": "Escreve e conserta o código do jogo.",
+          "tags": [
+            "Godot",
+            "Programação"
+          ],
+          "path": "skills/godot/godot-gdscript"
+        },
+        {
+          "skill": "godot-gdscript-headless-testing",
+          "title": "Testes no Godot",
+          "summary": "Confere sozinho se o código do jogo continua funcionando.",
+          "tags": [
+            "Godot",
+            "Testar"
+          ],
+          "path": "skills/godot/godot-gdscript-headless-testing"
+        },
+        {
+          "skill": "godot-multiplayer",
+          "title": "Jogar com amigos no Godot",
+          "summary": "Faz várias pessoas jogarem juntas pela internet.",
+          "tags": [
+            "Godot",
+            "Online"
+          ],
+          "path": "skills/godot/godot-multiplayer"
+        },
+        {
+          "skill": "godot-nodes-scenes",
+          "title": "Organizar as cenas",
+          "summary": "Divide o jogo em partes que dá para usar de novo.",
+          "tags": [
+            "Godot",
+            "Programação"
+          ],
+          "path": "skills/godot/godot-nodes-scenes"
+        },
+        {
+          "skill": "godot-physics",
+          "title": "Física no Godot",
+          "summary": "Cuida de batidas, quedas e áreas que percebem o jogador.",
+          "tags": [
+            "Godot",
+            "Física"
+          ],
+          "path": "skills/godot/godot-physics"
+        },
+        {
+          "skill": "godot-resources",
+          "title": "Itens e dados do jogo",
+          "summary": "Guarda itens, armas e inimigos em arquivos fáceis de mudar.",
+          "tags": [
+            "Godot",
+            "Programação"
+          ],
+          "path": "skills/godot/godot-resources"
+        },
+        {
+          "skill": "godot-shaders",
+          "title": "Efeitos no Godot",
+          "summary": "Cria água, brilho e outros efeitos de imagem.",
+          "tags": [
+            "Godot",
+            "Efeitos"
+          ],
+          "path": "skills/godot/godot-shaders"
+        },
+        {
+          "skill": "godot-signals-groups",
+          "title": "Avisos entre objetos",
+          "summary": "Faz um objeto avisar os outros, como uma porta que abre com um botão.",
+          "tags": [
+            "Godot",
+            "Programação"
+          ],
+          "path": "skills/godot/godot-signals-groups"
+        },
+        {
+          "skill": "godot-tilemap",
+          "title": "Mapas de blocos no Godot",
+          "summary": "Monta fases 2D com peças que se encaixam.",
+          "tags": [
+            "Godot",
+            "2D",
+            "Cenários"
+          ],
+          "path": "skills/godot/godot-tilemap"
+        },
+        {
+          "skill": "godot-ui-control",
+          "title": "Menus no Godot",
+          "summary": "Cria menus e placares que cabem em qualquer tela.",
+          "tags": [
+            "Godot",
+            "Menus e telas"
+          ],
+          "path": "skills/godot/godot-ui-control"
+        }
+      ],
       "skills": [
         "godot-2d-movement",
         "godot-3d-essentials",
@@ -1281,6 +1902,27 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "ai-behavior-trees-utility-ai",
+          "title": "Decisões dos inimigos",
+          "summary": "Faz cada inimigo escolher o que fazer em cada momento.",
+          "tags": [
+            "Inimigos",
+            "Programação"
+          ],
+          "path": "skills/disciplines/ai-behavior-trees-utility-ai"
+        },
+        {
+          "skill": "game-ai",
+          "title": "Inimigos espertos",
+          "summary": "Faz inimigos verem, perseguirem e desviarem de paredes.",
+          "tags": [
+            "Inimigos"
+          ],
+          "path": "skills/disciplines/game-ai"
+        }
+      ],
       "skills": [
         "ai-behavior-trees-utility-ai",
         "game-ai"
@@ -1354,6 +1996,19 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "pixijs-rendering",
+          "title": "Jogo 2D com PixiJS",
+          "summary": "Monta um jogo 2D rápido que abre no navegador.",
+          "tags": [
+            "PixiJS",
+            "2D",
+            "Programação"
+          ],
+          "path": "skills/web-engines/pixijs-rendering"
+        }
+      ],
       "skills": [
         "pixijs-rendering"
       ],
@@ -1396,6 +2051,30 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "threejs-asset-pipeline",
+          "title": "Diminuir os modelos",
+          "summary": "Reduz o tamanho dos modelos para o jogo abrir mais rápido.",
+          "tags": [
+            "Three.js",
+            "Modelos 3D",
+            "Jogo mais leve"
+          ],
+          "path": "skills/threejs-asset-pipeline"
+        },
+        {
+          "skill": "threejs-performance",
+          "title": "Jogo 3D sem travar",
+          "summary": "Descobre o que deixa a cena lenta e conserta.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Jogo mais leve"
+          ],
+          "path": "skills/threejs-performance"
+        }
+      ],
       "skills": [
         "threejs-asset-pipeline",
         "threejs-performance"
@@ -1434,6 +2113,17 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "game-jam",
+          "title": "Jogo com prazo curto",
+          "summary": "Ajuda a terminar um jogo a tempo de um desafio com data marcada.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/workflows/game-jam"
+        }
+      ],
       "skills": [
         "game-jam"
       ],
@@ -1471,6 +2161,82 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "card-game",
+          "title": "Jogo de cartas",
+          "summary": "Cria cartas, baralhos e regras que funcionam juntas.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/genres/card-game"
+        },
+        {
+          "skill": "fps-shooter",
+          "title": "Jogo de tiro",
+          "summary": "Ajusta mira, armas e dano de um jogo em primeira pessoa.",
+          "tags": [
+            "Estilos de jogo",
+            "3D"
+          ],
+          "path": "skills/genres/fps-shooter"
+        },
+        {
+          "skill": "puzzle",
+          "title": "Quebra-cabeça",
+          "summary": "Cria desafios de lógica que sempre têm solução.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/genres/puzzle"
+        },
+        {
+          "skill": "roguelike",
+          "title": "Cada partida é diferente",
+          "summary": "Cria jogos em que a pessoa perde, recomeça e fica mais forte.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/genres/roguelike"
+        },
+        {
+          "skill": "rpg",
+          "title": "RPG",
+          "summary": "Cuida de níveis, pontos, itens e força das lutas.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/genres/rpg"
+        },
+        {
+          "skill": "survival-crafting",
+          "title": "Sobreviver e construir",
+          "summary": "Cuida de coletar, criar objetos, fome e frio.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/genres/survival-crafting"
+        },
+        {
+          "skill": "tower-defense",
+          "title": "Defesa de torres",
+          "summary": "Cria caminhos, torres e ondas de inimigos.",
+          "tags": [
+            "Estilos de jogo",
+            "Inimigos"
+          ],
+          "path": "skills/genres/tower-defense"
+        },
+        {
+          "skill": "visual-novel",
+          "title": "História com escolhas",
+          "summary": "Cria histórias em que as escolhas mudam o final.",
+          "tags": [
+            "Estilos de jogo"
+          ],
+          "path": "skills/genres/visual-novel"
+        }
+      ],
       "skills": [
         "card-game",
         "fps-shooter",
@@ -1595,6 +2361,62 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "bevy-ecs",
+          "title": "Jogo com Bevy",
+          "summary": "Cria jogos na linguagem Rust.",
+          "tags": [
+            "Bevy",
+            "Programação"
+          ],
+          "path": "skills/other-engines/bevy-ecs"
+        },
+        {
+          "skill": "defold-core",
+          "title": "Jogo com Defold",
+          "summary": "Cria jogos leves com o Defold.",
+          "tags": [
+            "Defold",
+            "2D",
+            "Programação"
+          ],
+          "path": "skills/other-engines/defold-core"
+        },
+        {
+          "skill": "ebitengine-game",
+          "title": "Jogo com Ebitengine",
+          "summary": "Cria jogos 2D na linguagem Go.",
+          "tags": [
+            "Ebitengine",
+            "2D",
+            "Programação"
+          ],
+          "path": "skills/ebitengine/ebitengine-game"
+        },
+        {
+          "skill": "love2d-core",
+          "title": "Jogo com LÖVE",
+          "summary": "Cria jogos 2D na linguagem Lua.",
+          "tags": [
+            "LÖVE",
+            "2D",
+            "Programação"
+          ],
+          "path": "skills/other-engines/love2d-core"
+        },
+        {
+          "skill": "pygame-core",
+          "title": "Jogo com Pygame",
+          "summary": "Cria jogos 2D na linguagem Python.",
+          "tags": [
+            "Pygame",
+            "2D",
+            "Programação"
+          ],
+          "path": "skills/other-engines/pygame-core"
+        }
+      ],
       "skills": [
         "bevy-ecs",
         "defold-core",
@@ -1841,6 +2663,30 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "threejs-animation",
+          "title": "Animação em 3D",
+          "summary": "Faz personagens e objetos se mexerem e mudarem de movimento sem pulo.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Animação"
+          ],
+          "path": "skills/threejs-animation"
+        },
+        {
+          "skill": "threejs-physics",
+          "title": "Física em 3D",
+          "summary": "Faz objetos caírem, baterem e empurrarem uns aos outros.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Física"
+          ],
+          "path": "skills/threejs-physics"
+        }
+      ],
       "skills": [
         "threejs-animation",
         "threejs-physics"
@@ -1879,6 +2725,18 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "procedural-gen",
+          "title": "Mundos que se criam sozinhos",
+          "summary": "Cria mapas e fases diferentes a cada partida.",
+          "tags": [
+            "Cenários",
+            "Programação"
+          ],
+          "path": "skills/disciplines/procedural-gen"
+        }
+      ],
       "skills": [
         "procedural-gen"
       ],
@@ -1926,6 +2784,88 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "roblox-characters",
+          "title": "Personagens no Roblox",
+          "summary": "Cuida do corpo, das ferramentas e da volta do jogador.",
+          "tags": [
+            "Roblox",
+            "Personagens"
+          ],
+          "path": "skills/other-engines/roblox-characters"
+        },
+        {
+          "skill": "roblox-datastores",
+          "title": "Salvar no Roblox",
+          "summary": "Guarda o progresso do jogador sem perder nada.",
+          "tags": [
+            "Roblox",
+            "Salvar"
+          ],
+          "path": "skills/other-engines/roblox-datastores"
+        },
+        {
+          "skill": "roblox-luau",
+          "title": "Código do Roblox",
+          "summary": "Escreve e conserta o código do jogo.",
+          "tags": [
+            "Roblox",
+            "Programação"
+          ],
+          "path": "skills/other-engines/roblox-luau"
+        },
+        {
+          "skill": "roblox-networking",
+          "title": "Proteger contra trapaça",
+          "summary": "Faz o jogo online conferir o que cada jogador manda.",
+          "tags": [
+            "Roblox",
+            "Online"
+          ],
+          "path": "skills/other-engines/roblox-networking"
+        },
+        {
+          "skill": "roblox-physics",
+          "title": "Física no Roblox",
+          "summary": "Cuida de peças, batidas e veículos.",
+          "tags": [
+            "Roblox",
+            "Física"
+          ],
+          "path": "skills/other-engines/roblox-physics"
+        },
+        {
+          "skill": "roblox-simulator-economy",
+          "title": "Moedas e melhorias",
+          "summary": "Equilibra preços, ganhos e recomeços do jogo.",
+          "tags": [
+            "Roblox",
+            "Estilos de jogo"
+          ],
+          "path": "skills/other-engines/roblox-simulator-economy"
+        },
+        {
+          "skill": "roblox-studio-workflow",
+          "title": "Organizar no Roblox Studio",
+          "summary": "Coloca cada parte no lugar certo e testa o jogo.",
+          "tags": [
+            "Roblox",
+            "Programação"
+          ],
+          "path": "skills/other-engines/roblox-studio-workflow"
+        },
+        {
+          "skill": "roblox-ui",
+          "title": "Menus no Roblox",
+          "summary": "Cria botões, lojas e placares que cabem no celular.",
+          "tags": [
+            "Roblox",
+            "Menus e telas"
+          ],
+          "path": "skills/other-engines/roblox-ui"
+        }
+      ],
       "skills": [
         "roblox-characters",
         "roblox-datastores",
@@ -2115,6 +3055,28 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "dialogue-systems",
+          "title": "Conversas com personagens",
+          "summary": "Cria falas com escolhas e respostas diferentes.",
+          "tags": [
+            "Personagens",
+            "Programação"
+          ],
+          "path": "skills/disciplines/dialogue-systems"
+        },
+        {
+          "skill": "save-systems",
+          "title": "Salvar o jogo",
+          "summary": "Guarda o progresso para a pessoa continuar depois.",
+          "tags": [
+            "Salvar",
+            "Programação"
+          ],
+          "path": "skills/disciplines/save-systems"
+        }
+      ],
       "skills": [
         "dialogue-systems",
         "save-systems"
@@ -2173,6 +3135,19 @@
         "license": "MIT"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "threejs-audio",
+          "title": "Som em 3D",
+          "summary": "Faz o som vir do lugar certo e mudar com a distância.",
+          "tags": [
+            "Three.js",
+            "3D",
+            "Som"
+          ],
+          "path": "skills/threejs-audio"
+        }
+      ],
       "skills": [
         "threejs-audio"
       ],
@@ -2205,6 +3180,101 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "unity-animation",
+          "title": "Animação no Unity",
+          "summary": "Troca entre andar, correr e pular sem parecer travado.",
+          "tags": [
+            "Unity",
+            "Animação",
+            "Personagens"
+          ],
+          "path": "skills/unity/unity-animation"
+        },
+        {
+          "skill": "unity-build-pipeline",
+          "title": "Gerar o jogo no Unity",
+          "summary": "Gera a versão final do jogo.",
+          "tags": [
+            "Unity",
+            "Publicar"
+          ],
+          "path": "skills/unity/unity-build-pipeline"
+        },
+        {
+          "skill": "unity-build-size",
+          "title": "Diminuir o jogo no Unity",
+          "summary": "Descobre o que deixa o jogo grande e diminui.",
+          "tags": [
+            "Unity",
+            "Jogo mais leve",
+            "Publicar"
+          ],
+          "path": "skills/unity/unity-build-size"
+        },
+        {
+          "skill": "unity-csharp-scripting",
+          "title": "Código do Unity",
+          "summary": "Escreve e conserta o código do jogo.",
+          "tags": [
+            "Unity",
+            "Programação"
+          ],
+          "path": "skills/unity/unity-csharp-scripting"
+        },
+        {
+          "skill": "unity-input-system",
+          "title": "Controles no Unity",
+          "summary": "Liga teclado, controle e toque ao jogo.",
+          "tags": [
+            "Unity",
+            "Controles"
+          ],
+          "path": "skills/unity/unity-input-system"
+        },
+        {
+          "skill": "unity-navmesh",
+          "title": "Inimigos que acham o caminho",
+          "summary": "Faz personagens andarem até um lugar sem bater nas coisas.",
+          "tags": [
+            "Unity",
+            "Inimigos"
+          ],
+          "path": "skills/unity/unity-navmesh"
+        },
+        {
+          "skill": "unity-physics",
+          "title": "Física no Unity",
+          "summary": "Conserta objetos que atravessam o chão ou não batem.",
+          "tags": [
+            "Unity",
+            "Física"
+          ],
+          "path": "skills/unity/unity-physics"
+        },
+        {
+          "skill": "unity-scriptableobjects",
+          "title": "Itens e dados no Unity",
+          "summary": "Guarda armas, itens e ajustes em arquivos fáceis de mudar.",
+          "tags": [
+            "Unity",
+            "Programação"
+          ],
+          "path": "skills/unity/unity-scriptableobjects"
+        },
+        {
+          "skill": "unity-tilemap-2d",
+          "title": "Mapas de blocos no Unity",
+          "summary": "Monta fases 2D com peças que se encaixam.",
+          "tags": [
+            "Unity",
+            "2D",
+            "Cenários"
+          ],
+          "path": "skills/unity/unity-tilemap-2d"
+        }
+      ],
       "skills": [
         "unity-animation",
         "unity-build-pipeline",
@@ -2380,6 +3450,68 @@
         "license": "Apache-2.0"
       },
       "reviewedAt": "2026-12-25",
+      "details": [
+        {
+          "skill": "unreal-behavior-trees",
+          "title": "Inimigos no Unreal",
+          "summary": "Faz inimigos escolherem o que fazer e aonde ir.",
+          "tags": [
+            "Unreal",
+            "Inimigos"
+          ],
+          "path": "skills/unreal/unreal-behavior-trees"
+        },
+        {
+          "skill": "unreal-blueprints",
+          "title": "Blocos do Unreal",
+          "summary": "Monta as regras do jogo ligando blocos.",
+          "tags": [
+            "Unreal",
+            "Programação"
+          ],
+          "path": "skills/unreal/unreal-blueprints"
+        },
+        {
+          "skill": "unreal-cpp-gameplay",
+          "title": "Código do Unreal",
+          "summary": "Escreve as regras do jogo na linguagem C++.",
+          "tags": [
+            "Unreal",
+            "Programação"
+          ],
+          "path": "skills/unreal/unreal-cpp-gameplay"
+        },
+        {
+          "skill": "unreal-enhanced-input",
+          "title": "Controles no Unreal",
+          "summary": "Liga teclado, mouse e controle ao jogo.",
+          "tags": [
+            "Unreal",
+            "Controles"
+          ],
+          "path": "skills/unreal/unreal-enhanced-input"
+        },
+        {
+          "skill": "unreal-niagara",
+          "title": "Efeitos no Unreal",
+          "summary": "Cria fogo, fumaça, faíscas e explosões.",
+          "tags": [
+            "Unreal",
+            "Efeitos"
+          ],
+          "path": "skills/unreal/unreal-niagara"
+        },
+        {
+          "skill": "unreal-packaging",
+          "title": "Gerar o jogo no Unreal",
+          "summary": "Gera a versão final do jogo.",
+          "tags": [
+            "Unreal",
+            "Publicar"
+          ],
+          "path": "skills/unreal/unreal-packaging"
+        }
+      ],
       "skills": [
         "unreal-behavior-trees",
         "unreal-blueprints",

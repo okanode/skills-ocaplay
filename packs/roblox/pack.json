@@ -12,5 +12,87 @@
     "path": "skills/other-engines",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "roblox-characters",
+      "title": "Personagens no Roblox",
+      "summary": "Cuida do corpo, das ferramentas e da volta do jogador.",
+      "tags": [
+        "Roblox",
+        "Personagens"
+      ],
+      "path": "skills/other-engines/roblox-characters"
+    },
+    {
+      "skill": "roblox-datastores",
+      "title": "Salvar no Roblox",
+      "summary": "Guarda o progresso do jogador sem perder nada.",
+      "tags": [
+        "Roblox",
+        "Salvar"
+      ],
+      "path": "skills/other-engines/roblox-datastores"
+    },
+    {
+      "skill": "roblox-luau",
+      "title": "Código do Roblox",
+      "summary": "Escreve e conserta o código do jogo.",
+      "tags": [
+        "Roblox",
+        "Programação"
+      ],
+      "path": "skills/other-engines/roblox-luau"
+    },
+    {
+      "skill": "roblox-networking",
+      "title": "Proteger contra trapaça",
+      "summary": "Faz o jogo online conferir o que cada jogador manda.",
+      "tags": [
+        "Roblox",
+        "Online"
+      ],
+      "path": "skills/other-engines/roblox-networking"
+    },
+    {
+      "skill": "roblox-physics",
+      "title": "Física no Roblox",
+      "summary": "Cuida de peças, batidas e veículos.",
+      "tags": [
+        "Roblox",
+        "Física"
+      ],
+      "path": "skills/other-engines/roblox-physics"
+    },
+    {
+      "skill": "roblox-simulator-economy",
+      "title": "Moedas e melhorias",
+      "summary": "Equilibra preços, ganhos e recomeços do jogo.",
+      "tags": [
+        "Roblox",
+        "Estilos de jogo"
+      ],
+      "path": "skills/other-engines/roblox-simulator-economy"
+    },
+    {
+      "skill": "roblox-studio-workflow",
+      "title": "Organizar no Roblox Studio",
+      "summary": "Coloca cada parte no lugar certo e testa o jogo.",
+      "tags": [
+        "Roblox",
+        "Programação"
+      ],
+      "path": "skills/other-engines/roblox-studio-workflow"
+    },
+    {
+      "skill": "roblox-ui",
+      "title": "Menus no Roblox",
+      "summary": "Cria botões, lojas e placares que cabem no celular.",
+      "tags": [
+        "Roblox",
+        "Menus e telas"
+      ],
+      "path": "skills/other-engines/roblox-ui"
+    }
+  ]
 }

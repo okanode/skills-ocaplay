@@ -12,5 +12,18 @@
     "path": "skills/web-engines",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "pixijs-rendering",
+      "title": "Jogo 2D com PixiJS",
+      "summary": "Monta um jogo 2D rápido que abre no navegador.",
+      "tags": [
+        "PixiJS",
+        "2D",
+        "Programação"
+      ],
+      "path": "skills/web-engines/pixijs-rendering"
+    }
+  ]
 }

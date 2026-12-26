@@ -12,5 +12,16 @@
     "path": "skills/workflows",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "game-jam",
+      "title": "Jogo com prazo curto",
+      "summary": "Ajuda a terminar um jogo a tempo de um desafio com data marcada.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/workflows/game-jam"
+    }
+  ]
 }

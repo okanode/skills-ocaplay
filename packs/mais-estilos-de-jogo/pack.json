@@ -12,5 +12,81 @@
     "path": "skills/genres",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "card-game",
+      "title": "Jogo de cartas",
+      "summary": "Cria cartas, baralhos e regras que funcionam juntas.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/genres/card-game"
+    },
+    {
+      "skill": "fps-shooter",
+      "title": "Jogo de tiro",
+      "summary": "Ajusta mira, armas e dano de um jogo em primeira pessoa.",
+      "tags": [
+        "Estilos de jogo",
+        "3D"
+      ],
+      "path": "skills/genres/fps-shooter"
+    },
+    {
+      "skill": "puzzle",
+      "title": "Quebra-cabeça",
+      "summary": "Cria desafios de lógica que sempre têm solução.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/genres/puzzle"
+    },
+    {
+      "skill": "roguelike",
+      "title": "Cada partida é diferente",
+      "summary": "Cria jogos em que a pessoa perde, recomeça e fica mais forte.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/genres/roguelike"
+    },
+    {
+      "skill": "rpg",
+      "title": "RPG",
+      "summary": "Cuida de níveis, pontos, itens e força das lutas.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/genres/rpg"
+    },
+    {
+      "skill": "survival-crafting",
+      "title": "Sobreviver e construir",
+      "summary": "Cuida de coletar, criar objetos, fome e frio.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/genres/survival-crafting"
+    },
+    {
+      "skill": "tower-defense",
+      "title": "Defesa de torres",
+      "summary": "Cria caminhos, torres e ondas de inimigos.",
+      "tags": [
+        "Estilos de jogo",
+        "Inimigos"
+      ],
+      "path": "skills/genres/tower-defense"
+    },
+    {
+      "skill": "visual-novel",
+      "title": "História com escolhas",
+      "summary": "Cria histórias em que as escolhas mudam o final.",
+      "tags": [
+        "Estilos de jogo"
+      ],
+      "path": "skills/genres/visual-novel"
+    }
+  ]
 }

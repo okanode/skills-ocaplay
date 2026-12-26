@@ -12,5 +12,61 @@
     "path": "skills",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "bevy-ecs",
+      "title": "Jogo com Bevy",
+      "summary": "Cria jogos na linguagem Rust.",
+      "tags": [
+        "Bevy",
+        "Programação"
+      ],
+      "path": "skills/other-engines/bevy-ecs"
+    },
+    {
+      "skill": "defold-core",
+      "title": "Jogo com Defold",
+      "summary": "Cria jogos leves com o Defold.",
+      "tags": [
+        "Defold",
+        "2D",
+        "Programação"
+      ],
+      "path": "skills/other-engines/defold-core"
+    },
+    {
+      "skill": "ebitengine-game",
+      "title": "Jogo com Ebitengine",
+      "summary": "Cria jogos 2D na linguagem Go.",
+      "tags": [
+        "Ebitengine",
+        "2D",
+        "Programação"
+      ],
+      "path": "skills/ebitengine/ebitengine-game"
+    },
+    {
+      "skill": "love2d-core",
+      "title": "Jogo com LÖVE",
+      "summary": "Cria jogos 2D na linguagem Lua.",
+      "tags": [
+        "LÖVE",
+        "2D",
+        "Programação"
+      ],
+      "path": "skills/other-engines/love2d-core"
+    },
+    {
+      "skill": "pygame-core",
+      "title": "Jogo com Pygame",
+      "summary": "Cria jogos 2D na linguagem Python.",
+      "tags": [
+        "Pygame",
+        "2D",
+        "Programação"
+      ],
+      "path": "skills/other-engines/pygame-core"
+    }
+  ]
 }

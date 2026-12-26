@@ -12,5 +12,300 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "blender-addon-development",
+      "title": "Criar botões no Blender",
+      "summary": "Cria ferramentas novas dentro do Blender.",
+      "tags": [
+        "Blender",
+        "Programação"
+      ],
+      "path": "skills/blender-addon-development"
+    },
+    {
+      "skill": "blender-animation",
+      "title": "Animar no Blender",
+      "summary": "Faz personagens e objetos se mexerem, com movimentos prontos ou novos.",
+      "tags": [
+        "Blender",
+        "Animação",
+        "Personagens"
+      ],
+      "path": "skills/blender-animation"
+    },
+    {
+      "skill": "blender-asset-qa",
+      "title": "Achar defeitos no modelo",
+      "summary": "Procura buracos, partes soltas e imagens que faltam no modelo.",
+      "tags": [
+        "Blender",
+        "Modelos 3D",
+        "Testar"
+      ],
+      "path": "skills/blender-asset-qa"
+    },
+    {
+      "skill": "blender-camera-framing",
+      "title": "Enquadrar a câmera",
+      "summary": "Posiciona a câmera para nada importante ficar cortado.",
+      "tags": [
+        "Blender",
+        "3D"
+      ],
+      "path": "skills/blender-camera-framing"
+    },
+    {
+      "skill": "blender-character-rigging",
+      "title": "Esqueleto do personagem",
+      "summary": "Coloca os ossos que fazem o personagem dobrar braços e pernas.",
+      "tags": [
+        "Blender",
+        "Personagens",
+        "Animação"
+      ],
+      "path": "skills/blender-character-rigging"
+    },
+    {
+      "skill": "blender-clothing",
+      "title": "Roupas do personagem",
+      "summary": "Faz a roupa acompanhar o corpo sem atravessar.",
+      "tags": [
+        "Blender",
+        "Personagens"
+      ],
+      "path": "skills/blender-clothing"
+    },
+    {
+      "skill": "blender-compositing",
+      "title": "Acabamento da imagem",
+      "summary": "Ajusta cores, fundo e efeitos da imagem pronta.",
+      "tags": [
+        "Blender",
+        "Luz e cores",
+        "Efeitos"
+      ],
+      "path": "skills/blender-compositing"
+    },
+    {
+      "skill": "blender-core",
+      "title": "Usar o Blender",
+      "summary": "Abre o Blender e faz o que você pede dentro dele.",
+      "tags": [
+        "Blender",
+        "Programação"
+      ],
+      "path": "skills/blender-core"
+    },
+    {
+      "skill": "blender-environment-kits",
+      "title": "Terrenos e natureza",
+      "summary": "Cria montanhas e espalha árvores e pedras.",
+      "tags": [
+        "Blender",
+        "Cenários"
+      ],
+      "path": "skills/blender-environment-kits"
+    },
+    {
+      "skill": "blender-export-pipelines",
+      "title": "Levar o modelo para o jogo",
+      "summary": "Salva o modelo no formato certo para Unity, Godot, Roblox e outros.",
+      "tags": [
+        "Blender",
+        "Modelos 3D"
+      ],
+      "path": "skills/blender-export-pipelines"
+    },
+    {
+      "skill": "blender-facial-shapekeys",
+      "title": "Expressões do rosto",
+      "summary": "Faz o rosto sorrir, piscar e falar.",
+      "tags": [
+        "Blender",
+        "Personagens",
+        "Animação"
+      ],
+      "path": "skills/blender-facial-shapekeys"
+    },
+    {
+      "skill": "blender-game-optimization",
+      "title": "Modelos mais leves",
+      "summary": "Diminui o peso dos modelos para o jogo não travar.",
+      "tags": [
+        "Blender",
+        "Modelos 3D",
+        "Jogo mais leve"
+      ],
+      "path": "skills/blender-game-optimization"
+    },
+    {
+      "skill": "blender-gaussian-splats",
+      "title": "Cenas escaneadas",
+      "summary": "Abre no Blender lugares reais escaneados em 3D.",
+      "tags": [
+        "Blender",
+        "Cenários"
+      ],
+      "path": "skills/blender-gaussian-splats"
+    },
+    {
+      "skill": "blender-geometry-nodes",
+      "title": "Peças que se repetem",
+      "summary": "Cria objetos que se repetem e mudam com poucos ajustes.",
+      "tags": [
+        "Blender",
+        "Modelos 3D",
+        "Cenários"
+      ],
+      "path": "skills/blender-geometry-nodes"
+    },
+    {
+      "skill": "blender-hair-grooming",
+      "title": "Cabelo e pelo",
+      "summary": "Cria cabelo, barba e pelo de animais.",
+      "tags": [
+        "Blender",
+        "Personagens"
+      ],
+      "path": "skills/blender-hair-grooming"
+    },
+    {
+      "skill": "blender-hardsurface-modeling",
+      "title": "Carros, móveis e máquinas",
+      "summary": "Modela objetos duros, como carros, armas e móveis.",
+      "tags": [
+        "Blender",
+        "Modelos 3D"
+      ],
+      "path": "skills/blender-hardsurface-modeling"
+    },
+    {
+      "skill": "blender-lighting-lookdev",
+      "title": "Luz de estúdio",
+      "summary": "Ilumina o modelo para ele aparecer bonito na foto.",
+      "tags": [
+        "Blender",
+        "Luz e cores"
+      ],
+      "path": "skills/blender-lighting-lookdev"
+    },
+    {
+      "skill": "blender-pbr-materials",
+      "title": "Materiais realistas",
+      "summary": "Faz o objeto parecer metal, madeira, vidro ou tecido.",
+      "tags": [
+        "Blender",
+        "Luz e cores"
+      ],
+      "path": "skills/blender-pbr-materials"
+    },
+    {
+      "skill": "blender-pipeline-automation",
+      "title": "Converter muitos modelos",
+      "summary": "Converte uma pasta inteira de modelos de uma vez.",
+      "tags": [
+        "Blender",
+        "Modelos 3D"
+      ],
+      "path": "skills/blender-pipeline-automation"
+    },
+    {
+      "skill": "blender-rendering",
+      "title": "Fotos e vídeos do modelo",
+      "summary": "Gera imagens e animações prontas a partir da cena.",
+      "tags": [
+        "Blender",
+        "Luz e cores"
+      ],
+      "path": "skills/blender-rendering"
+    },
+    {
+      "skill": "blender-retopology-uv",
+      "title": "Arrumar a malha do modelo",
+      "summary": "Refaz o modelo com menos partes e prepara para receber imagens.",
+      "tags": [
+        "Blender",
+        "Modelos 3D",
+        "Jogo mais leve"
+      ],
+      "path": "skills/blender-retopology-uv"
+    },
+    {
+      "skill": "blender-scene-setup",
+      "title": "Organizar o arquivo",
+      "summary": "Arruma nomes, tamanhos e arquivos que faltam na cena.",
+      "tags": [
+        "Blender",
+        "Modelos 3D"
+      ],
+      "path": "skills/blender-scene-setup"
+    },
+    {
+      "skill": "blender-sculpting",
+      "title": "Esculpir criaturas",
+      "summary": "Esculpe monstros, rostos e formas naturais, como argila.",
+      "tags": [
+        "Blender",
+        "Modelos 3D",
+        "Personagens"
+      ],
+      "path": "skills/blender-sculpting"
+    },
+    {
+      "skill": "blender-simulation",
+      "title": "Tecido, água e fumaça",
+      "summary": "Simula pano caindo, coisas batendo, água e fumaça.",
+      "tags": [
+        "Blender",
+        "Física",
+        "Efeitos"
+      ],
+      "path": "skills/blender-simulation"
+    },
+    {
+      "skill": "blender-stylized-npr",
+      "title": "Estilo desenho animado",
+      "summary": "Deixa o modelo com cara de anime, com contorno e cores chapadas.",
+      "tags": [
+        "Blender",
+        "Luz e cores",
+        "Efeitos"
+      ],
+      "path": "skills/blender-stylized-npr"
+    },
+    {
+      "skill": "blender-texture-baking",
+      "title": "Detalhe sem peso",
+      "summary": "Passa os detalhes de um modelo pesado para um leve.",
+      "tags": [
+        "Blender",
+        "Modelos 3D",
+        "Jogo mais leve"
+      ],
+      "path": "skills/blender-texture-baking"
+    },
+    {
+      "skill": "blender-video-editing",
+      "title": "Editar vídeo",
+      "summary": "Junta cenas, música e títulos em um vídeo.",
+      "tags": [
+        "Blender",
+        "Animação"
+      ],
+      "path": "skills/blender-video-editing"
+    },
+    {
+      "skill": "blender-weather-fx",
+      "title": "Céu, chuva e neblina",
+      "summary": "Cria amanhecer, pôr do sol, noite e clima.",
+      "tags": [
+        "Blender",
+        "Cenários",
+        "Efeitos"
+      ],
+      "path": "skills/blender-weather-fx"
+    }
+  ]
 }

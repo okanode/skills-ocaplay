@@ -12,5 +12,27 @@
     "path": "skills/disciplines",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "dialogue-systems",
+      "title": "Conversas com personagens",
+      "summary": "Cria falas com escolhas e respostas diferentes.",
+      "tags": [
+        "Personagens",
+        "Programação"
+      ],
+      "path": "skills/disciplines/dialogue-systems"
+    },
+    {
+      "skill": "save-systems",
+      "title": "Salvar o jogo",
+      "summary": "Guarda o progresso para a pessoa continuar depois.",
+      "tags": [
+        "Salvar",
+        "Programação"
+      ],
+      "path": "skills/disciplines/save-systems"
+    }
+  ]
 }

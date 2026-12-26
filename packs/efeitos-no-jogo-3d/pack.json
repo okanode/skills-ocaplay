@@ -12,5 +12,30 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "threejs-postprocessing",
+      "title": "Brilho e desfoque na tela",
+      "summary": "Coloca brilho, desfoque e outros efeitos na tela toda.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Efeitos"
+      ],
+      "path": "skills/threejs-postprocessing"
+    },
+    {
+      "skill": "threejs-shaders",
+      "title": "Efeitos próprios em 3D",
+      "summary": "Cria efeitos e materiais que não vêm prontos no Three.js.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Efeitos",
+        "Programação"
+      ],
+      "path": "skills/threejs-shaders"
+    }
+  ]
 }

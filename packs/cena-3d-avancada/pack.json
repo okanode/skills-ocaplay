@@ -12,5 +12,93 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "threejs-fundamentals",
+      "title": "Começar uma cena 3D",
+      "summary": "Monta a base de um jogo 3D que abre no navegador.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Programação"
+      ],
+      "path": "skills/threejs-fundamentals"
+    },
+    {
+      "skill": "threejs-geometry",
+      "title": "Formas 3D",
+      "summary": "Cria caixas, esferas, textos e outras formas em 3D.",
+      "tags": [
+        "Three.js",
+        "Modelos 3D"
+      ],
+      "path": "skills/threejs-geometry"
+    },
+    {
+      "skill": "threejs-interaction",
+      "title": "Clicar e arrastar em 3D",
+      "summary": "Deixa o jogador clicar, arrastar e escolher objetos da cena.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Controles"
+      ],
+      "path": "skills/threejs-interaction"
+    },
+    {
+      "skill": "threejs-labels",
+      "title": "Nomes em cima dos objetos",
+      "summary": "Mostra nomes, dicas e placas que seguem os objetos.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Menus e telas"
+      ],
+      "path": "skills/threejs-labels"
+    },
+    {
+      "skill": "threejs-lighting",
+      "title": "Luz e sombra em 3D",
+      "summary": "Coloca sol, lâmpadas e sombras na cena.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Luz e cores"
+      ],
+      "path": "skills/threejs-lighting"
+    },
+    {
+      "skill": "threejs-loaders",
+      "title": "Abrir modelos e fotos",
+      "summary": "Traz para o jogo modelos e imagens feitos em outros programas.",
+      "tags": [
+        "Three.js",
+        "Modelos 3D"
+      ],
+      "path": "skills/threejs-loaders"
+    },
+    {
+      "skill": "threejs-materials",
+      "title": "Metal, vidro e plástico",
+      "summary": "Escolhe do que cada objeto parece ser feito.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Luz e cores"
+      ],
+      "path": "skills/threejs-materials"
+    },
+    {
+      "skill": "threejs-textures",
+      "title": "Imagens sobre os objetos",
+      "summary": "Cobre os objetos com imagens, como madeira, grama e pedra.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Luz e cores"
+      ],
+      "path": "skills/threejs-textures"
+    }
+  ]
 }

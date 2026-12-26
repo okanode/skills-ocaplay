@@ -12,5 +12,171 @@
     "path": "skills/godot",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "godot-2d-movement",
+      "title": "Andar e pular em 2D",
+      "summary": "Faz o personagem andar, pular e subir rampas.",
+      "tags": [
+        "Godot",
+        "2D",
+        "Personagens",
+        "Controles"
+      ],
+      "path": "skills/godot/godot-2d-movement"
+    },
+    {
+      "skill": "godot-3d-essentials",
+      "title": "Cena 3D no Godot",
+      "summary": "Monta câmera, luz, céu e chão de um jogo 3D.",
+      "tags": [
+        "Godot",
+        "3D",
+        "Luz e cores"
+      ],
+      "path": "skills/godot/godot-3d-essentials"
+    },
+    {
+      "skill": "godot-animation",
+      "title": "Animação no Godot",
+      "summary": "Anima personagens, menus e objetos.",
+      "tags": [
+        "Godot",
+        "Animação"
+      ],
+      "path": "skills/godot/godot-animation"
+    },
+    {
+      "skill": "godot-audio",
+      "title": "Som no Godot",
+      "summary": "Toca músicas e efeitos e controla o volume.",
+      "tags": [
+        "Godot",
+        "Som"
+      ],
+      "path": "skills/godot/godot-audio"
+    },
+    {
+      "skill": "godot-csharp",
+      "title": "C# no Godot",
+      "summary": "Escreve o jogo na linguagem C#.",
+      "tags": [
+        "Godot",
+        "Programação"
+      ],
+      "path": "skills/godot/godot-csharp"
+    },
+    {
+      "skill": "godot-export",
+      "title": "Gerar o jogo no Godot",
+      "summary": "Gera o jogo para computador, navegador e Android.",
+      "tags": [
+        "Godot",
+        "Publicar"
+      ],
+      "path": "skills/godot/godot-export"
+    },
+    {
+      "skill": "godot-gdscript",
+      "title": "Código do Godot",
+      "summary": "Escreve e conserta o código do jogo.",
+      "tags": [
+        "Godot",
+        "Programação"
+      ],
+      "path": "skills/godot/godot-gdscript"
+    },
+    {
+      "skill": "godot-gdscript-headless-testing",
+      "title": "Testes no Godot",
+      "summary": "Confere sozinho se o código do jogo continua funcionando.",
+      "tags": [
+        "Godot",
+        "Testar"
+      ],
+      "path": "skills/godot/godot-gdscript-headless-testing"
+    },
+    {
+      "skill": "godot-multiplayer",
+      "title": "Jogar com amigos no Godot",
+      "summary": "Faz várias pessoas jogarem juntas pela internet.",
+      "tags": [
+        "Godot",
+        "Online"
+      ],
+      "path": "skills/godot/godot-multiplayer"
+    },
+    {
+      "skill": "godot-nodes-scenes",
+      "title": "Organizar as cenas",
+      "summary": "Divide o jogo em partes que dá para usar de novo.",
+      "tags": [
+        "Godot",
+        "Programação"
+      ],
+      "path": "skills/godot/godot-nodes-scenes"
+    },
+    {
+      "skill": "godot-physics",
+      "title": "Física no Godot",
+      "summary": "Cuida de batidas, quedas e áreas que percebem o jogador.",
+      "tags": [
+        "Godot",
+        "Física"
+      ],
+      "path": "skills/godot/godot-physics"
+    },
+    {
+      "skill": "godot-resources",
+      "title": "Itens e dados do jogo",
+      "summary": "Guarda itens, armas e inimigos em arquivos fáceis de mudar.",
+      "tags": [
+        "Godot",
+        "Programação"
+      ],
+      "path": "skills/godot/godot-resources"
+    },
+    {
+      "skill": "godot-shaders",
+      "title": "Efeitos no Godot",
+      "summary": "Cria água, brilho e outros efeitos de imagem.",
+      "tags": [
+        "Godot",
+        "Efeitos"
+      ],
+      "path": "skills/godot/godot-shaders"
+    },
+    {
+      "skill": "godot-signals-groups",
+      "title": "Avisos entre objetos",
+      "summary": "Faz um objeto avisar os outros, como uma porta que abre com um botão.",
+      "tags": [
+        "Godot",
+        "Programação"
+      ],
+      "path": "skills/godot/godot-signals-groups"
+    },
+    {
+      "skill": "godot-tilemap",
+      "title": "Mapas de blocos no Godot",
+      "summary": "Monta fases 2D com peças que se encaixam.",
+      "tags": [
+        "Godot",
+        "2D",
+        "Cenários"
+      ],
+      "path": "skills/godot/godot-tilemap"
+    },
+    {
+      "skill": "godot-ui-control",
+      "title": "Menus no Godot",
+      "summary": "Cria menus e placares que cabem em qualquer tela.",
+      "tags": [
+        "Godot",
+        "Menus e telas"
+      ],
+      "path": "skills/godot/godot-ui-control"
+    }
+  ]
 }

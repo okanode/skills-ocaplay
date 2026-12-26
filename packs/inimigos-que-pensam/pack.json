@@ -12,5 +12,26 @@
     "path": "skills/disciplines",
     "license": "Apache-2.0"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "ai-behavior-trees-utility-ai",
+      "title": "Decisões dos inimigos",
+      "summary": "Faz cada inimigo escolher o que fazer em cada momento.",
+      "tags": [
+        "Inimigos",
+        "Programação"
+      ],
+      "path": "skills/disciplines/ai-behavior-trees-utility-ai"
+    },
+    {
+      "skill": "game-ai",
+      "title": "Inimigos espertos",
+      "summary": "Faz inimigos verem, perseguirem e desviarem de paredes.",
+      "tags": [
+        "Inimigos"
+      ],
+      "path": "skills/disciplines/game-ai"
+    }
+  ]
 }

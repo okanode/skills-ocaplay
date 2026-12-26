@@ -12,5 +12,18 @@
     "path": "skills",
     "license": "MIT"
   },
-  "reviewedAt": "2026-12-25"
+  "reviewedAt": "2026-12-25",
+  "details": [
+    {
+      "skill": "threejs-audio",
+      "title": "Som em 3D",
+      "summary": "Faz o som vir do lugar certo e mudar com a distância.",
+      "tags": [
+        "Three.js",
+        "3D",
+        "Som"
+      ],
+      "path": "skills/threejs-audio"
+    }
+  ]
 }
