@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "Som no jogo 3D",
+  "description": "Música e sons que vêm do lugar certo.",
+  "topic": "visual",
+  "needs": null,
+  "source": {
+    "name": "threejs-skills",
+    "author": "CloudAI-X",
+    "url": "https://github.com/CloudAI-X/threejs-skills",
+    "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+    "path": "skills",
+    "license": "MIT"
+  },
+  "reviewedAt": "2026-12-25"
+}

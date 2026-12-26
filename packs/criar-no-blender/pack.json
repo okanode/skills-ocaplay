@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "Criar no Blender",
+  "description": "Modelos, personagens, cenários, luz, animação e vídeo, prontos para levar ao jogo.",
+  "topic": "arte",
+  "needs": "Precisa do Blender 5.2 ou mais novo",
+  "source": {
+    "name": "blender-skills",
+    "author": "EL4CTEO",
+    "url": "https://github.com/EL4CTEO/blender-skills",
+    "commit": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+    "path": "skills",
+    "license": "MIT"
+  },
+  "reviewedAt": "2026-12-25"
+}

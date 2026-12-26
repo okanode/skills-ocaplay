@@ -1,0 +1,4 @@
+Criar no Blender, pacote do Ocaplay
+Cópia de blender-skills (https://github.com/EL4CTEO/blender-skills), Copyright (c) 2026 EL4CTEO, licença MIT (veja LICENSE).
+
+Mudança feita pelo Ocaplay: em skills/blender-core/scripts/run_in_blender.py, a função catalog() também procura as ferramentas nas pastas em que o app guarda cada skill. O resto é igual ao original.
