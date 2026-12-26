@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "Salvar e conversar",
+  "description": "Jogo salvo sem perder nada e diálogos com escolhas.",
+  "topic": "criar",
+  "needs": null,
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-25"
+}

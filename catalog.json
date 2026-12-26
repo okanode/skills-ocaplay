@@ -2,6 +2,48 @@
   "format": 1,
   "packs": [
     {
+      "id": "efeitos-especiais",
+      "version": 1,
+      "title": "Efeitos especiais",
+      "description": "Brilho, contorno, personagem que se desfaz e filtros de tela.",
+      "topic": "visual",
+      "needs": null,
+      "source": {
+        "name": "gamedev-skills",
+        "author": "Abhishek Barali and contributors",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "commit": "2edd54a2af7234030770e862b155057df79988be",
+        "path": "skills/disciplines",
+        "license": "Apache-2.0"
+      },
+      "reviewedAt": "2026-12-25",
+      "skills": [
+        "shader-programming"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11395,
+          "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+        },
+        {
+          "path": "NOTICE",
+          "size": 883,
+          "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+        },
+        {
+          "path": "skills/shader-programming/SKILL.md",
+          "size": 10019,
+          "sha256": "52e73b0acc33eeb0d3cf5b07c6686da16054decb7852792cc43d356b7b848d3f"
+        },
+        {
+          "path": "skills/shader-programming/references/effects.md",
+          "size": 8050,
+          "sha256": "fd09ebb75d6f740665aea14cdc8a3ad22fc12e77adf4d3259d3ece38391a94d5"
+        }
+      ]
+    },
+    {
       "id": "inimigos-que-pensam",
       "version": 1,
       "title": "Inimigos que pensam",
@@ -71,6 +113,277 @@
           "path": "skills/game-ai/references/pathfinding.md",
           "size": 7667,
           "sha256": "e4cc932af6bbd1ccff845caff97db3371a33538ba125288a96b2216ee0a72628"
+        }
+      ]
+    },
+    {
+      "id": "jogo-2d-com-pixijs",
+      "version": 1,
+      "title": "Jogo 2D com PixiJS",
+      "description": "Outro jeito de desenhar jogo 2D no navegador.",
+      "topic": "visual",
+      "needs": null,
+      "source": {
+        "name": "gamedev-skills",
+        "author": "Abhishek Barali and contributors",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "commit": "2edd54a2af7234030770e862b155057df79988be",
+        "path": "skills/web-engines",
+        "license": "Apache-2.0"
+      },
+      "reviewedAt": "2026-12-25",
+      "skills": [
+        "pixijs-rendering"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11395,
+          "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+        },
+        {
+          "path": "NOTICE",
+          "size": 883,
+          "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+        },
+        {
+          "path": "skills/pixijs-rendering/SKILL.md",
+          "size": 12721,
+          "sha256": "743a410003325b3513f3cf98566ca2695ce8cc85e0c7149faaa314da25953814"
+        },
+        {
+          "path": "skills/pixijs-rendering/references/assets-and-display.md",
+          "size": 6402,
+          "sha256": "e9a5708ec9febec5be8fddb1cd28714740cb803660e4bfbfef9daac395939735"
+        }
+      ]
+    },
+    {
+      "id": "mais-estilos-de-jogo",
+      "version": 1,
+      "title": "Mais estilos de jogo",
+      "description": "RPG, tiro, cartas, quebra-cabeça e outros 4.",
+      "topic": "criar",
+      "needs": null,
+      "source": {
+        "name": "gamedev-skills",
+        "author": "Abhishek Barali and contributors",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "commit": "2edd54a2af7234030770e862b155057df79988be",
+        "path": "skills/genres",
+        "license": "Apache-2.0"
+      },
+      "reviewedAt": "2026-12-25",
+      "skills": [
+        "card-game",
+        "fps-shooter",
+        "puzzle",
+        "roguelike",
+        "rpg",
+        "survival-crafting",
+        "tower-defense",
+        "visual-novel"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11395,
+          "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+        },
+        {
+          "path": "NOTICE",
+          "size": 883,
+          "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+        },
+        {
+          "path": "skills/card-game/SKILL.md",
+          "size": 9256,
+          "sha256": "d1e7eeddf0467aeb644b8f8f3d4c4763c282f035269da337915a6b36b10ff632"
+        },
+        {
+          "path": "skills/card-game/references/effect-resolution.md",
+          "size": 6850,
+          "sha256": "5963b6d1f859acf9770045bd64021e0c7e614e4af204a3e06b88b4adc75759f1"
+        },
+        {
+          "path": "skills/fps-shooter/SKILL.md",
+          "size": 7625,
+          "sha256": "d8650c874bb25651c57d8fa12c6421a83c1f4dcbac7fe3db7e09c95cca2215d7"
+        },
+        {
+          "path": "skills/fps-shooter/references/shooting-and-feel.md",
+          "size": 6473,
+          "sha256": "c230d1df708bc679feea6fb58d401e9087d8edf0e4f522bb0c4289293b8f0f60"
+        },
+        {
+          "path": "skills/puzzle/SKILL.md",
+          "size": 6684,
+          "sha256": "c361d9b010c4ad74c72391e1f36f7433d96f88b2b6f75ebfc5726feeb11a30ba"
+        },
+        {
+          "path": "skills/puzzle/references/board-and-resolution.md",
+          "size": 6149,
+          "sha256": "92d09fce733b6860db4c3f1b50ab9004a3abaff5ca7e5312b0de8e34ae388359"
+        },
+        {
+          "path": "skills/roguelike/SKILL.md",
+          "size": 7295,
+          "sha256": "3eb0d258f59cb4e3af989b5b7c4d2b295916e426373a1323cb7f4dbb313070a2"
+        },
+        {
+          "path": "skills/roguelike/references/run-seeds-fov.md",
+          "size": 6867,
+          "sha256": "1cc42ed7536cfd5136e1757d09ead7fb1cd748d691625f59bbec78709e9e8b20"
+        },
+        {
+          "path": "skills/rpg/SKILL.md",
+          "size": 7483,
+          "sha256": "d62e3327dba436b697bfbecf34e7af022e54d3eca451d9fea5d814fe6f791caa"
+        },
+        {
+          "path": "skills/rpg/references/stats-combat-quests.md",
+          "size": 5382,
+          "sha256": "70046613fef9a3e7715eb28027293e6922c6a74517a5b3e280bef491cbf55200"
+        },
+        {
+          "path": "skills/survival-crafting/SKILL.md",
+          "size": 7259,
+          "sha256": "371227f620b439b0047355bd7b3cccd22f965574bc25ab89dc671ce5857b4601"
+        },
+        {
+          "path": "skills/survival-crafting/references/needs-and-crafting.md",
+          "size": 5267,
+          "sha256": "e05334fab40276fdd5978cbeb432d145211393a8796364dec976575441d00333"
+        },
+        {
+          "path": "skills/tower-defense/SKILL.md",
+          "size": 6701,
+          "sha256": "ade7127027da298197a7c19552e93c4ccaa7e0f0465dee92ea252b0be3c82a6f"
+        },
+        {
+          "path": "skills/tower-defense/references/balancing.md",
+          "size": 6230,
+          "sha256": "cce7c67432a8e7eb91504335fb0888a0d04a63cb6c0d12d361a6d57e393b3246"
+        },
+        {
+          "path": "skills/tower-defense/scripts/td_curve_check.py",
+          "size": 10943,
+          "sha256": "e8d40b14af5bc510f6dc40a7d38017708e069239c667384f166352d999ed4cba"
+        },
+        {
+          "path": "skills/visual-novel/SKILL.md",
+          "size": 8183,
+          "sha256": "f8267b369877820309fda4bbd0a2f0e96f2702fc33aea0ee47e90d9f3958a520"
+        },
+        {
+          "path": "skills/visual-novel/references/script-and-flow.md",
+          "size": 5576,
+          "sha256": "41f25cf2f080828d6de25f815a19720c03352f688f82906ff99c5415b1923bb8"
+        }
+      ]
+    },
+    {
+      "id": "mundos-gerados",
+      "version": 1,
+      "title": "Mundos gerados",
+      "description": "Mapas e fases que mudam a cada partida.",
+      "topic": "criar",
+      "needs": null,
+      "source": {
+        "name": "gamedev-skills",
+        "author": "Abhishek Barali and contributors",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "commit": "2edd54a2af7234030770e862b155057df79988be",
+        "path": "skills/disciplines",
+        "license": "Apache-2.0"
+      },
+      "reviewedAt": "2026-12-25",
+      "skills": [
+        "procedural-gen"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11395,
+          "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+        },
+        {
+          "path": "NOTICE",
+          "size": 883,
+          "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+        },
+        {
+          "path": "skills/procedural-gen/SKILL.md",
+          "size": 10503,
+          "sha256": "ae40eb327e8c98db26a2831c6a343e2b6093a88413cb806af47d5f7ec538080d"
+        },
+        {
+          "path": "skills/procedural-gen/references/dungeon-generation.md",
+          "size": 9013,
+          "sha256": "167638d8e79ad215256d52954f971bd30784960a2f1c1e7b1096d15d77aef933"
+        },
+        {
+          "path": "skills/procedural-gen/references/noise.md",
+          "size": 4610,
+          "sha256": "14ae3940650dafaef366de01a6fd9c62632d45c198bda737ac2a4b90834053f5"
+        }
+      ]
+    },
+    {
+      "id": "salvar-e-conversar",
+      "version": 1,
+      "title": "Salvar e conversar",
+      "description": "Jogo salvo sem perder nada e diálogos com escolhas.",
+      "topic": "criar",
+      "needs": null,
+      "source": {
+        "name": "gamedev-skills",
+        "author": "Abhishek Barali and contributors",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "commit": "2edd54a2af7234030770e862b155057df79988be",
+        "path": "skills/disciplines",
+        "license": "Apache-2.0"
+      },
+      "reviewedAt": "2026-12-25",
+      "skills": [
+        "dialogue-systems",
+        "save-systems"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 11395,
+          "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+        },
+        {
+          "path": "NOTICE",
+          "size": 883,
+          "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+        },
+        {
+          "path": "skills/dialogue-systems/SKILL.md",
+          "size": 10715,
+          "sha256": "261e011e1b75a7cabaf7f88e609d41b72cccd4b1daf1cc6482280ca7bbb3d24f"
+        },
+        {
+          "path": "skills/dialogue-systems/references/ink-and-yarn.md",
+          "size": 6223,
+          "sha256": "498a8704056a482fb34234133967d1c6f130724610f9c9fa8f3195206e5ba0e4"
+        },
+        {
+          "path": "skills/dialogue-systems/references/runner.md",
+          "size": 7964,
+          "sha256": "ce5e5985865dcf4aaf08f3f461ba0f51c5e56c935c7277300050c65e8a24af81"
+        },
+        {
+          "path": "skills/save-systems/SKILL.md",
+          "size": 11765,
+          "sha256": "38d5dbe0a58cedd4fbcb81eb51cdd2eae46696b27837d145285a68297d323ebb"
+        },
+        {
+          "path": "skills/save-systems/references/versioning-and-migration.md",
+          "size": 6822,
+          "sha256": "f648f75adcf0c3028f350f07ea4202ff433ab170da4859748e2a675092c71768"
         }
       ]
     }
