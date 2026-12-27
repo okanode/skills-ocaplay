@@ -2,7 +2,7 @@
 
 Pacotes de skills que a pessoa pode adicionar no Ocaplay. Cada skill é uma cópia da versão que conferimos, sem mudanças além das listadas abaixo, com a licença e o crédito de quem fez.
 
-- `catalog.json`: a lista que o app lê, com o tamanho e o sha256 de cada arquivo.
+- `catalog.json`: a lista que o app lê, com o tamanho e o sha256 de cada arquivo. Em `installs`, quantas vezes cada skill foi instalada segundo o [skills.sh](https://skills.sh) e o dia em que o número foi lido.
 - `packs/<pacote>/pack.json`: nome, descrição, origem e versão do pacote, e em `details` o nome, a explicação, as tags e a pasta de origem de cada skill.
 - `packs/<pacote>/skills/`: as skills.
 
@@ -32,6 +32,8 @@ Diferenças das cópias:
 
 - `blender-core`: em `scripts/run_in_blender.py`, a busca de ferramentas também olha as pastas em que o app guarda cada skill.
 
-Mudou um pacote? Aumente `version` no `pack.json` e rode `node scripts/catalog.mjs --write`.
+Mudou um pacote? Aumente `version` no `pack.json`.
+
+Antes de publicar, rode sempre `node scripts/catalog.mjs --write`: ele gera a lista e lê de novo as instalações.
 
 Os autores originais não têm ligação com o Ocaplay.
