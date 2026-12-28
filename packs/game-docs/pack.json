@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Plano do jogo",
+  "description": "Deixa escrito a ideia, as regras e o que foi decidido.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Game plan",
+    "description": "Writes down the idea, the rules and what was decided."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/workflows",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "game-docs",
+      "title": "Plano do jogo",
+      "summary": "Deixa escrito a ideia, as regras e o que foi decidido.",
+      "en": {
+        "title": "Game plan",
+        "summary": "Writes down the idea, the rules and what was decided."
+      },
+      "use": "write or update the game's design notes",
+      "tags": [
+        "Programação"
+      ],
+      "path": "skills/workflows/game-docs"
+    }
+  ]
+}

@@ -4,6 +4,10 @@
   "description": "Mede o que pesa e deixa o jogo e os modelos mais rápidos.",
   "topic": "testar",
   "needs": null,
+  "en": {
+    "title": "Lightweight 3D game",
+    "description": "Measures what is heavy and makes the game and its models faster."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -18,6 +22,10 @@
       "skill": "threejs-asset-pipeline",
       "title": "Diminuir os modelos",
       "summary": "Reduz o tamanho dos modelos para o jogo abrir mais rápido.",
+      "en": {
+        "title": "Shrink the models",
+        "summary": "Makes the models smaller so the game opens faster."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D",
@@ -29,6 +37,10 @@
       "skill": "threejs-performance",
       "title": "Jogo 3D sem travar",
       "summary": "Descobre o que deixa a cena lenta e conserta.",
+      "en": {
+        "title": "3D game without freezing",
+        "summary": "Finds what makes the scene slow and fixes it."
+      },
       "tags": [
         "Three.js",
         "3D",

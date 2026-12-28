@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Jogo mais leve",
+  "description": "Mede o que está lento antes de mudar.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Lighter game",
+    "description": "Measures what is slow before changing it."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "performance-optimization",
+      "title": "Jogo mais leve",
+      "summary": "Mede o que está lento antes de mudar.",
+      "en": {
+        "title": "Lighter game",
+        "summary": "Measures what is slow before changing it."
+      },
+      "use": "the game is slow or stutters",
+      "tags": [
+        "Jogo mais leve"
+      ],
+      "path": "skills/disciplines/performance-optimization"
+    }
+  ]
+}

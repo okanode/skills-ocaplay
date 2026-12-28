@@ -4,6 +4,10 @@
   "description": "Inimigos que veem, perseguem, fogem e escolhem.",
   "topic": "criar",
   "needs": null,
+  "en": {
+    "title": "Enemies that think",
+    "description": "Enemies that see, chase, run away and choose."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +22,10 @@
       "skill": "ai-behavior-trees-utility-ai",
       "title": "Decisões dos inimigos",
       "summary": "Faz cada inimigo escolher o que fazer em cada momento.",
+      "en": {
+        "title": "Enemy decisions",
+        "summary": "Makes each enemy choose what to do at each moment."
+      },
       "tags": [
         "Inimigos",
         "Programação"
@@ -28,6 +36,10 @@
       "skill": "game-ai",
       "title": "Inimigos espertos",
       "summary": "Faz inimigos verem, perseguirem e desviarem de paredes.",
+      "en": {
+        "title": "Smart enemies",
+        "summary": "Makes enemies see, chase and go around walls."
+      },
       "tags": [
         "Inimigos"
       ],

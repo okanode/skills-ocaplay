@@ -4,6 +4,10 @@
   "description": "Brilho, desfoque e efeitos próprios na cena 3D.",
   "topic": "visual",
   "needs": null,
+  "en": {
+    "title": "Effects in the 3D game",
+    "description": "Glow, blur and custom effects in the 3D scene."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -18,6 +22,10 @@
       "skill": "threejs-postprocessing",
       "title": "Brilho e desfoque na tela",
       "summary": "Coloca brilho, desfoque e outros efeitos na tela toda.",
+      "en": {
+        "title": "Glow and blur on screen",
+        "summary": "Puts glow, blur and other effects on the whole screen."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -29,6 +37,10 @@
       "skill": "threejs-shaders",
       "title": "Efeitos próprios em 3D",
       "summary": "Cria efeitos e materiais que não vêm prontos no Three.js.",
+      "en": {
+        "title": "Custom 3D effects",
+        "summary": "Creates effects and materials that do not come with Three.js."
+      },
       "tags": [
         "Three.js",
         "3D",

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Som e música",
+  "description": "Efeitos e música que acompanham o que acontece no jogo.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Sound and music",
+    "description": "Effects and music that follow what happens in the game."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "audio-design",
+      "title": "Som e música",
+      "summary": "Efeitos e música que acompanham o que acontece no jogo.",
+      "en": {
+        "title": "Sound and music",
+        "summary": "Effects and music that follow what happens in the game."
+      },
+      "use": "sound effects, music and volume",
+      "tags": [
+        "Som"
+      ],
+      "path": "skills/disciplines/audio-design"
+    }
+  ]
+}

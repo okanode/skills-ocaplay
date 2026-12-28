@@ -4,6 +4,10 @@
   "description": "Jogo salvo sem perder nada e diálogos com escolhas.",
   "topic": "criar",
   "needs": null,
+  "en": {
+    "title": "Save and talk",
+    "description": "Saved games that lose nothing and dialogues with choices."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +22,10 @@
       "skill": "dialogue-systems",
       "title": "Conversas com personagens",
       "summary": "Cria falas com escolhas e respostas diferentes.",
+      "en": {
+        "title": "Conversations with characters",
+        "summary": "Creates dialogue with choices and different answers."
+      },
       "tags": [
         "Personagens",
         "Programação"
@@ -28,6 +36,10 @@
       "skill": "save-systems",
       "title": "Salvar o jogo",
       "summary": "Guarda o progresso para a pessoa continuar depois.",
+      "en": {
+        "title": "Save the game",
+        "summary": "Keeps the progress so the person can continue later."
+      },
       "tags": [
         "Salvar",
         "Programação"

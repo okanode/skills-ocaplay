@@ -4,6 +4,10 @@
   "description": "Personagem animado, quedas, batidas e empurrões.",
   "topic": "visual",
   "needs": null,
+  "en": {
+    "title": "3D movement and physics",
+    "description": "Animated character, falls, collisions and pushes."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -18,6 +22,10 @@
       "skill": "threejs-animation",
       "title": "Animação em 3D",
       "summary": "Faz personagens e objetos se mexerem e mudarem de movimento sem pulo.",
+      "en": {
+        "title": "Animation in 3D",
+        "summary": "Makes characters and objects move and switch movements smoothly."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -29,6 +37,10 @@
       "skill": "threejs-physics",
       "title": "Física em 3D",
       "summary": "Faz objetos caírem, baterem e empurrarem uns aos outros.",
+      "en": {
+        "title": "Physics in 3D",
+        "summary": "Makes objects fall, hit and push each other."
+      },
       "tags": [
         "Three.js",
         "3D",

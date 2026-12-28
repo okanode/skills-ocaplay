@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "Base 2D",
+  "description": "Monta as telas, as imagens e o ciclo de um jogo 2D.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "2D base",
+    "description": "Sets up the screens, the images and the loop of a 2D game."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/web-engines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "phaser-core",
+      "title": "Base 2D",
+      "summary": "Monta as telas, as imagens e o ciclo de um jogo 2D.",
+      "en": {
+        "title": "2D base",
+        "summary": "Sets up the screens, the images and the loop of a 2D game."
+      },
+      "use": "start or fix a Phaser game",
+      "tags": [
+        "Phaser",
+        "2D",
+        "Programação"
+      ],
+      "path": "skills/web-engines/phaser-core"
+    }
+  ]
+}

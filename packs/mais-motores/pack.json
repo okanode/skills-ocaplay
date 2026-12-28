@@ -4,6 +4,11 @@
   "description": "Bevy, Defold, LÖVE, pygame e Ebitengine.",
   "topic": "motor",
   "needs": "Precisa do motor escolhido",
+  "en": {
+    "title": "More engines",
+    "description": "Bevy, Defold, LÖVE, pygame and Ebitengine.",
+    "needs": "Needs the engine you choose"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +23,10 @@
       "skill": "bevy-ecs",
       "title": "Jogo com Bevy",
       "summary": "Cria jogos na linguagem Rust.",
+      "en": {
+        "title": "Game with Bevy",
+        "summary": "Creates games in the Rust language."
+      },
       "tags": [
         "Bevy",
         "Programação"
@@ -28,6 +37,10 @@
       "skill": "defold-core",
       "title": "Jogo com Defold",
       "summary": "Cria jogos leves com o Defold.",
+      "en": {
+        "title": "Game with Defold",
+        "summary": "Creates lightweight games with Defold."
+      },
       "tags": [
         "Defold",
         "2D",
@@ -39,6 +52,10 @@
       "skill": "ebitengine-game",
       "title": "Jogo com Ebitengine",
       "summary": "Cria jogos 2D na linguagem Go.",
+      "en": {
+        "title": "Game with Ebitengine",
+        "summary": "Creates 2D games in the Go language."
+      },
       "tags": [
         "Ebitengine",
         "2D",
@@ -50,6 +67,10 @@
       "skill": "love2d-core",
       "title": "Jogo com LÖVE",
       "summary": "Cria jogos 2D na linguagem Lua.",
+      "en": {
+        "title": "Game with LÖVE",
+        "summary": "Creates 2D games in the Lua language."
+      },
       "tags": [
         "LÖVE",
         "2D",
@@ -61,6 +82,10 @@
       "skill": "pygame-core",
       "title": "Jogo com Pygame",
       "summary": "Cria jogos 2D na linguagem Python.",
+      "en": {
+        "title": "Game with Pygame",
+        "summary": "Creates 2D games in the Python language."
+      },
       "tags": [
         "Pygame",
         "2D",

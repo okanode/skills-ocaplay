@@ -4,6 +4,10 @@
   "description": "Realidade virtual, React e modelos para baixar.",
   "topic": "visual",
   "needs": null,
+  "en": {
+    "title": "3D in other places",
+    "description": "Virtual reality, React and models to download."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -18,6 +22,10 @@
       "skill": "threejs-exporters",
       "title": "Salvar modelo em arquivo",
       "summary": "Salva o que está na cena 3D em um arquivo, até para impressão 3D.",
+      "en": {
+        "title": "Save a model to a file",
+        "summary": "Saves what is in the 3D scene to a file, even for 3D printing."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D"
@@ -28,6 +36,10 @@
       "skill": "threejs-react-three-fiber",
       "title": "3D em site com React",
       "summary": "Monta cenas 3D dentro de um site feito com React.",
+      "en": {
+        "title": "3D in a React site",
+        "summary": "Builds 3D scenes inside a website made with React."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -39,6 +51,10 @@
       "skill": "threejs-webxr",
       "title": "Óculos de realidade virtual",
       "summary": "Faz o jogo funcionar em óculos de realidade virtual e aumentada.",
+      "en": {
+        "title": "Virtual reality headsets",
+        "summary": "Makes the game work in virtual and augmented reality headsets."
+      },
       "tags": [
         "Three.js",
         "3D",

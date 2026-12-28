@@ -4,6 +4,10 @@
   "description": "Música e sons que vêm do lugar certo.",
   "topic": "visual",
   "needs": null,
+  "en": {
+    "title": "Sound in the 3D game",
+    "description": "Music and sounds that come from the right place."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -18,6 +22,10 @@
       "skill": "threejs-audio",
       "title": "Som em 3D",
       "summary": "Faz o som vir do lugar certo e mudar com a distância.",
+      "en": {
+        "title": "Sound in 3D",
+        "summary": "Makes sound come from the right place and change with distance."
+      },
       "tags": [
         "Three.js",
         "3D",

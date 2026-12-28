@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Menus e telas",
+  "description": "Placar, menus e avisos fáceis de ler.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Menus and screens",
+    "description": "Score, menus and warnings that are easy to read."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "game-ui-ux",
+      "title": "Menus e telas",
+      "summary": "Placar, menus e avisos fáceis de ler.",
+      "en": {
+        "title": "Menus and screens",
+        "summary": "Score, menus and warnings that are easy to read."
+      },
+      "use": "menus, score and on-screen text",
+      "tags": [
+        "Menus e telas"
+      ],
+      "path": "skills/disciplines/game-ui-ux"
+    }
+  ]
+}

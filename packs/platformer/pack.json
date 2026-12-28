@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "title": "Pulo de plataforma",
+  "description": "Pulo gostoso de controlar e plataformas que se mexem.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Platform jump",
+    "description": "A jump that is good to control, with moving platforms."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/genres",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "platformer",
+      "title": "Pulo de plataforma",
+      "summary": "Pulo gostoso de controlar e plataformas que se mexem.",
+      "en": {
+        "title": "Platform jump",
+        "summary": "A jump that is good to control, with moving platforms."
+      },
+      "use": "jumps, gaps and movement in a platform game",
+      "tags": [
+        "Estilos de jogo",
+        "Controles"
+      ],
+      "path": "skills/genres/platformer"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Pacotes de skills que a pessoa pode adicionar no Ocaplay. Cada skill é uma cópia da versão que conferimos, sem mudanças além das listadas abaixo, com a licença e o crédito de quem fez.
 
 - `catalog.json`: a lista que o app lê, com o tamanho e o sha256 de cada arquivo. Em `installs`, quantas vezes cada skill foi instalada segundo o [skills.sh](https://skills.sh) e o dia em que o número foi lido.
-- `packs/<pacote>/pack.json`: nome, descrição, origem e versão do pacote, e em `details` o nome, a explicação, as tags e a pasta de origem de cada skill.
+- `packs/<pacote>/pack.json`: nome, descrição, origem e versão do pacote, e em `details` o nome, a explicação, as tags e a pasta de origem de cada skill. Os textos ficam em português, e em inglês dentro de `en`. `use` é a frase em inglês, com até 60 letras, que diz à IA quando abrir a skill.
 - `packs/<pacote>/skills/`: as skills.
 
 | Pacote | Skills | Origem | Licença |
@@ -27,12 +27,34 @@ Pacotes de skills que a pessoa pode adicionar no Ocaplay. Cada skill é uma cóp
 | Roblox | `roblox-characters`, `roblox-datastores`, `roblox-luau`, `roblox-networking`, `roblox-physics`, `roblox-simulator-economy`, `roblox-studio-workflow`, `roblox-ui` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/other-engines) | Apache 2.0 |
 | Mais motores | `bevy-ecs`, `defold-core`, `love2d-core`, `pygame-core`, `ebitengine-game` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills) | Apache 2.0 |
 | Unreal | `unreal-behavior-trees`, `unreal-blueprints`, `unreal-cpp-gameplay`, `unreal-enhanced-input`, `unreal-niagara`, `unreal-packaging` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/unreal) | Apache 2.0 |
+| Som e música | `audio-design` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Câmera | `camera-systems` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Imagens | `create-game-assets` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Plano do jogo | `game-docs` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows) | Apache 2.0 |
+| Impacto | `game-feel` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Passo a passo | `game-loop` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows) | Apache 2.0 |
+| Menus e telas | `game-ui-ux` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Luz e efeitos | `game-visuals` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Controles | `input-systems` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Fases | `level-design` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Jogo mais leve | `performance-optimization` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Colisão 2D | `phaser-arcade-physics` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/web-engines) | Apache 2.0 |
+| Base 2D | `phaser-core` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/web-engines) | Apache 2.0 |
+| Física | `physics-tuning` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/disciplines) | Apache 2.0 |
+| Pulo de plataforma | `platformer` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/genres) | Apache 2.0 |
+| Teste rápido | `prototype-fast` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/workflows) | Apache 2.0 |
+| Modelos 3D | `threejs-gltf-loading` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/web-engines) | Apache 2.0 |
+| Luz e materiais | `threejs-materials-lighting` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/web-engines) | Apache 2.0 |
+| Mundo 3D | `threejs-scene-setup` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/web-engines) | Apache 2.0 |
+| Jogar e conferir | `web-game-playtest` | [gamedev-skills, versão `2edd54a`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be/skills/web-engines) | Apache 2.0 |
 
 Diferenças das cópias:
 
 - `blender-core`: em `scripts/run_in_blender.py`, a busca de ferramentas também olha as pastas em que o app guarda cada skill.
 
-Mudou um pacote? Aumente `version` no `pack.json`.
+Mudou um arquivo de uma skill? Aumente `version` no `pack.json`. Se mudaram só os textos, deixe como está: o aviso de versão nova é só para arquivos.
+
+Os pacotes de uma skill com o nome dela, como `platformer`, são cópias das que já vêm no Ocaplay. O app não as oferece enquanto a pessoa as tiver.
 
 Antes de publicar, rode sempre `node scripts/catalog.mjs --write`: ele gera a lista e lê de novo as instalações.
 

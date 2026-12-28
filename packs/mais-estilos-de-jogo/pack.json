@@ -4,6 +4,10 @@
   "description": "RPG, tiro, cartas, quebra-cabeça e outros 4.",
   "topic": "criar",
   "needs": null,
+  "en": {
+    "title": "More game styles",
+    "description": "RPG, shooter, cards, puzzle and 4 others."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +22,10 @@
       "skill": "card-game",
       "title": "Jogo de cartas",
       "summary": "Cria cartas, baralhos e regras que funcionam juntas.",
+      "en": {
+        "title": "Card game",
+        "summary": "Creates cards, decks and rules that work together."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -27,6 +35,10 @@
       "skill": "fps-shooter",
       "title": "Jogo de tiro",
       "summary": "Ajusta mira, armas e dano de um jogo em primeira pessoa.",
+      "en": {
+        "title": "Shooter",
+        "summary": "Tunes the aim, weapons and damage of a first-person game."
+      },
       "tags": [
         "Estilos de jogo",
         "3D"
@@ -37,6 +49,10 @@
       "skill": "puzzle",
       "title": "Quebra-cabeça",
       "summary": "Cria desafios de lógica que sempre têm solução.",
+      "en": {
+        "title": "Puzzle",
+        "summary": "Creates logic challenges that always have a solution."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -46,6 +62,10 @@
       "skill": "roguelike",
       "title": "Cada partida é diferente",
       "summary": "Cria jogos em que a pessoa perde, recomeça e fica mais forte.",
+      "en": {
+        "title": "Every run is different",
+        "summary": "Creates games where you lose, start again and get stronger."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -55,6 +75,10 @@
       "skill": "rpg",
       "title": "RPG",
       "summary": "Cuida de níveis, pontos, itens e força das lutas.",
+      "en": {
+        "title": "RPG",
+        "summary": "Handles levels, points, items and how hard fights are."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -64,6 +88,10 @@
       "skill": "survival-crafting",
       "title": "Sobreviver e construir",
       "summary": "Cuida de coletar, criar objetos, fome e frio.",
+      "en": {
+        "title": "Survive and build",
+        "summary": "Handles gathering, making objects, hunger and cold."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -73,6 +101,10 @@
       "skill": "tower-defense",
       "title": "Defesa de torres",
       "summary": "Cria caminhos, torres e ondas de inimigos.",
+      "en": {
+        "title": "Tower defense",
+        "summary": "Creates paths, towers and waves of enemies."
+      },
       "tags": [
         "Estilos de jogo",
         "Inimigos"
@@ -83,6 +115,10 @@
       "skill": "visual-novel",
       "title": "História com escolhas",
       "summary": "Cria histórias em que as escolhas mudam o final.",
+      "en": {
+        "title": "Story with choices",
+        "summary": "Creates stories where your choices change the ending."
+      },
       "tags": [
         "Estilos de jogo"
       ],

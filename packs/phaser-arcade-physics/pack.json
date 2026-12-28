@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "title": "Colisão 2D",
+  "description": "Personagem que corre, pula e bate sem travar.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "2D collisions",
+    "description": "Characters that run, jump and hit without getting stuck."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/web-engines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "phaser-arcade-physics",
+      "title": "Colisão 2D",
+      "summary": "Personagem que corre, pula e bate sem travar.",
+      "en": {
+        "title": "2D collisions",
+        "summary": "Characters that run, jump and hit without getting stuck."
+      },
+      "use": "movement and collisions in Phaser",
+      "tags": [
+        "Phaser",
+        "2D",
+        "Física"
+      ],
+      "path": "skills/web-engines/phaser-arcade-physics"
+    }
+  ]
+}

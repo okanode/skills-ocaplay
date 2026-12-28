@@ -4,6 +4,11 @@
   "description": "Código, telas, dados salvos e economia.",
   "topic": "motor",
   "needs": "Precisa do Roblox Studio",
+  "en": {
+    "title": "Roblox",
+    "description": "Code, screens, saved data and economy.",
+    "needs": "Needs Roblox Studio"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +23,10 @@
       "skill": "roblox-characters",
       "title": "Personagens no Roblox",
       "summary": "Cuida do corpo, das ferramentas e da volta do jogador.",
+      "en": {
+        "title": "Characters in Roblox",
+        "summary": "Handles the player's body, tools and respawning."
+      },
       "tags": [
         "Roblox",
         "Personagens"
@@ -28,6 +37,10 @@
       "skill": "roblox-datastores",
       "title": "Salvar no Roblox",
       "summary": "Guarda o progresso do jogador sem perder nada.",
+      "en": {
+        "title": "Save in Roblox",
+        "summary": "Keeps the player's progress without losing anything."
+      },
       "tags": [
         "Roblox",
         "Salvar"
@@ -38,6 +51,10 @@
       "skill": "roblox-luau",
       "title": "Código do Roblox",
       "summary": "Escreve e conserta o código do jogo.",
+      "en": {
+        "title": "Roblox code",
+        "summary": "Writes and fixes the game's code."
+      },
       "tags": [
         "Roblox",
         "Programação"
@@ -48,6 +65,10 @@
       "skill": "roblox-networking",
       "title": "Proteger contra trapaça",
       "summary": "Faz o jogo online conferir o que cada jogador manda.",
+      "en": {
+        "title": "Protect against cheating",
+        "summary": "Makes the online game check what each player sends."
+      },
       "tags": [
         "Roblox",
         "Online"
@@ -58,6 +79,10 @@
       "skill": "roblox-physics",
       "title": "Física no Roblox",
       "summary": "Cuida de peças, batidas e veículos.",
+      "en": {
+        "title": "Physics in Roblox",
+        "summary": "Handles parts, collisions and vehicles."
+      },
       "tags": [
         "Roblox",
         "Física"
@@ -68,6 +93,10 @@
       "skill": "roblox-simulator-economy",
       "title": "Moedas e melhorias",
       "summary": "Equilibra preços, ganhos e recomeços do jogo.",
+      "en": {
+        "title": "Coins and upgrades",
+        "summary": "Balances the game's prices, earnings and restarts."
+      },
       "tags": [
         "Roblox",
         "Estilos de jogo"
@@ -78,6 +107,10 @@
       "skill": "roblox-studio-workflow",
       "title": "Organizar no Roblox Studio",
       "summary": "Coloca cada parte no lugar certo e testa o jogo.",
+      "en": {
+        "title": "Organize in Roblox Studio",
+        "summary": "Puts each part in the right place and tests the game."
+      },
       "tags": [
         "Roblox",
         "Programação"
@@ -88,6 +121,10 @@
       "skill": "roblox-ui",
       "title": "Menus no Roblox",
       "summary": "Cria botões, lojas e placares que cabem no celular.",
+      "en": {
+        "title": "Menus in Roblox",
+        "summary": "Creates buttons, shops and scoreboards that fit on a phone."
+      },
       "tags": [
         "Roblox",
         "Menus e telas"

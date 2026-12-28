@@ -4,6 +4,11 @@
   "description": "Modelos, personagens, cenários, luz, animação e vídeo, prontos para levar ao jogo.",
   "topic": "arte",
   "needs": "Precisa do Blender 5.2 ou mais novo",
+  "en": {
+    "title": "Create in Blender",
+    "description": "Models, characters, scenery, light, animation and video, ready to take into the game.",
+    "needs": "Needs Blender 5.2 or newer"
+  },
   "source": {
     "name": "blender-skills",
     "author": "EL4CTEO",
@@ -18,6 +23,10 @@
       "skill": "blender-addon-development",
       "title": "Criar botões no Blender",
       "summary": "Cria ferramentas novas dentro do Blender.",
+      "en": {
+        "title": "Create buttons in Blender",
+        "summary": "Creates new tools inside Blender."
+      },
       "tags": [
         "Blender",
         "Programação"
@@ -28,6 +37,10 @@
       "skill": "blender-animation",
       "title": "Animar no Blender",
       "summary": "Faz personagens e objetos se mexerem, com movimentos prontos ou novos.",
+      "en": {
+        "title": "Animate in Blender",
+        "summary": "Makes characters and objects move, with ready-made or new movements."
+      },
       "tags": [
         "Blender",
         "Animação",
@@ -39,6 +52,10 @@
       "skill": "blender-asset-qa",
       "title": "Achar defeitos no modelo",
       "summary": "Procura buracos, partes soltas e imagens que faltam no modelo.",
+      "en": {
+        "title": "Find flaws in the model",
+        "summary": "Looks for holes, loose parts and missing images in the model."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -50,6 +67,10 @@
       "skill": "blender-camera-framing",
       "title": "Enquadrar a câmera",
       "summary": "Posiciona a câmera para nada importante ficar cortado.",
+      "en": {
+        "title": "Frame the camera",
+        "summary": "Places the camera so nothing important gets cut off."
+      },
       "tags": [
         "Blender",
         "3D"
@@ -60,6 +81,10 @@
       "skill": "blender-character-rigging",
       "title": "Esqueleto do personagem",
       "summary": "Coloca os ossos que fazem o personagem dobrar braços e pernas.",
+      "en": {
+        "title": "Character skeleton",
+        "summary": "Adds the bones that let the character bend arms and legs."
+      },
       "tags": [
         "Blender",
         "Personagens",
@@ -71,6 +96,10 @@
       "skill": "blender-clothing",
       "title": "Roupas do personagem",
       "summary": "Faz a roupa acompanhar o corpo sem atravessar.",
+      "en": {
+        "title": "Character clothes",
+        "summary": "Makes clothes follow the body without going through it."
+      },
       "tags": [
         "Blender",
         "Personagens"
@@ -81,6 +110,10 @@
       "skill": "blender-compositing",
       "title": "Acabamento da imagem",
       "summary": "Ajusta cores, fundo e efeitos da imagem pronta.",
+      "en": {
+        "title": "Finish the image",
+        "summary": "Adjusts the colors, background and effects of the finished image."
+      },
       "tags": [
         "Blender",
         "Luz e cores",
@@ -92,6 +125,10 @@
       "skill": "blender-core",
       "title": "Usar o Blender",
       "summary": "Abre o Blender e faz o que você pede dentro dele.",
+      "en": {
+        "title": "Use Blender",
+        "summary": "Opens Blender and does what you ask inside it."
+      },
       "tags": [
         "Blender",
         "Programação"
@@ -102,6 +139,10 @@
       "skill": "blender-environment-kits",
       "title": "Terrenos e natureza",
       "summary": "Cria montanhas e espalha árvores e pedras.",
+      "en": {
+        "title": "Land and nature",
+        "summary": "Creates mountains and spreads trees and rocks."
+      },
       "tags": [
         "Blender",
         "Cenários"
@@ -112,6 +153,10 @@
       "skill": "blender-export-pipelines",
       "title": "Levar o modelo para o jogo",
       "summary": "Salva o modelo no formato certo para Unity, Godot, Roblox e outros.",
+      "en": {
+        "title": "Take the model into the game",
+        "summary": "Saves the model in the right format for Unity, Godot, Roblox and others."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -122,6 +167,10 @@
       "skill": "blender-facial-shapekeys",
       "title": "Expressões do rosto",
       "summary": "Faz o rosto sorrir, piscar e falar.",
+      "en": {
+        "title": "Facial expressions",
+        "summary": "Makes the face smile, blink and talk."
+      },
       "tags": [
         "Blender",
         "Personagens",
@@ -133,6 +182,10 @@
       "skill": "blender-game-optimization",
       "title": "Modelos mais leves",
       "summary": "Diminui o peso dos modelos para o jogo não travar.",
+      "en": {
+        "title": "Lighter models",
+        "summary": "Makes models lighter so the game does not freeze."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -144,6 +197,10 @@
       "skill": "blender-gaussian-splats",
       "title": "Cenas escaneadas",
       "summary": "Abre no Blender lugares reais escaneados em 3D.",
+      "en": {
+        "title": "Scanned places",
+        "summary": "Opens real places scanned in 3D in Blender."
+      },
       "tags": [
         "Blender",
         "Cenários"
@@ -154,6 +211,10 @@
       "skill": "blender-geometry-nodes",
       "title": "Peças que se repetem",
       "summary": "Cria objetos que se repetem e mudam com poucos ajustes.",
+      "en": {
+        "title": "Repeating pieces",
+        "summary": "Creates objects that repeat and change with a few adjustments."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -165,6 +226,10 @@
       "skill": "blender-hair-grooming",
       "title": "Cabelo e pelo",
       "summary": "Cria cabelo, barba e pelo de animais.",
+      "en": {
+        "title": "Hair and fur",
+        "summary": "Creates hair, beards and animal fur."
+      },
       "tags": [
         "Blender",
         "Personagens"
@@ -175,6 +240,10 @@
       "skill": "blender-hardsurface-modeling",
       "title": "Carros, móveis e máquinas",
       "summary": "Modela objetos duros, como carros, armas e móveis.",
+      "en": {
+        "title": "Cars, furniture and machines",
+        "summary": "Models hard objects, such as cars, weapons and furniture."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -185,6 +254,10 @@
       "skill": "blender-lighting-lookdev",
       "title": "Luz de estúdio",
       "summary": "Ilumina o modelo para ele aparecer bonito na foto.",
+      "en": {
+        "title": "Studio light",
+        "summary": "Lights the model so it looks good in the picture."
+      },
       "tags": [
         "Blender",
         "Luz e cores"
@@ -195,6 +268,10 @@
       "skill": "blender-pbr-materials",
       "title": "Materiais realistas",
       "summary": "Faz o objeto parecer metal, madeira, vidro ou tecido.",
+      "en": {
+        "title": "Realistic materials",
+        "summary": "Makes the object look like metal, wood, glass or fabric."
+      },
       "tags": [
         "Blender",
         "Luz e cores"
@@ -205,6 +282,10 @@
       "skill": "blender-pipeline-automation",
       "title": "Converter muitos modelos",
       "summary": "Converte uma pasta inteira de modelos de uma vez.",
+      "en": {
+        "title": "Convert many models",
+        "summary": "Converts a whole folder of models at once."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -215,6 +296,10 @@
       "skill": "blender-rendering",
       "title": "Fotos e vídeos do modelo",
       "summary": "Gera imagens e animações prontas a partir da cena.",
+      "en": {
+        "title": "Pictures and videos of the model",
+        "summary": "Makes finished images and animations from the scene."
+      },
       "tags": [
         "Blender",
         "Luz e cores"
@@ -225,6 +310,10 @@
       "skill": "blender-retopology-uv",
       "title": "Arrumar a malha do modelo",
       "summary": "Refaz o modelo com menos partes e prepara para receber imagens.",
+      "en": {
+        "title": "Clean up the model's mesh",
+        "summary": "Rebuilds the model with fewer parts and prepares it for images."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -236,6 +325,10 @@
       "skill": "blender-scene-setup",
       "title": "Organizar o arquivo",
       "summary": "Arruma nomes, tamanhos e arquivos que faltam na cena.",
+      "en": {
+        "title": "Tidy up the file",
+        "summary": "Fixes names, sizes and missing files in the scene."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -246,6 +339,10 @@
       "skill": "blender-sculpting",
       "title": "Esculpir criaturas",
       "summary": "Esculpe monstros, rostos e formas naturais, como argila.",
+      "en": {
+        "title": "Sculpt creatures",
+        "summary": "Sculpts monsters, faces and natural shapes, like clay."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -257,6 +354,10 @@
       "skill": "blender-simulation",
       "title": "Tecido, água e fumaça",
       "summary": "Simula pano caindo, coisas batendo, água e fumaça.",
+      "en": {
+        "title": "Cloth, water and smoke",
+        "summary": "Simulates falling cloth, things hitting each other, water and smoke."
+      },
       "tags": [
         "Blender",
         "Física",
@@ -268,6 +369,10 @@
       "skill": "blender-stylized-npr",
       "title": "Estilo desenho animado",
       "summary": "Deixa o modelo com cara de anime, com contorno e cores chapadas.",
+      "en": {
+        "title": "Cartoon style",
+        "summary": "Gives the model an anime look, with outlines and flat colors."
+      },
       "tags": [
         "Blender",
         "Luz e cores",
@@ -279,6 +384,10 @@
       "skill": "blender-texture-baking",
       "title": "Detalhe sem peso",
       "summary": "Passa os detalhes de um modelo pesado para um leve.",
+      "en": {
+        "title": "Detail without weight",
+        "summary": "Moves the details of a heavy model to a light one."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -290,6 +399,10 @@
       "skill": "blender-video-editing",
       "title": "Editar vídeo",
       "summary": "Junta cenas, música e títulos em um vídeo.",
+      "en": {
+        "title": "Edit video",
+        "summary": "Joins scenes, music and titles in one video."
+      },
       "tags": [
         "Blender",
         "Animação"
@@ -300,6 +413,10 @@
       "skill": "blender-weather-fx",
       "title": "Céu, chuva e neblina",
       "summary": "Cria amanhecer, pôr do sol, noite e clima.",
+      "en": {
+        "title": "Sky, rain and fog",
+        "summary": "Creates sunrise, sunset, night and weather."
+      },
       "tags": [
         "Blender",
         "Cenários",

@@ -4,6 +4,10 @@
   "description": "Escolhe uma ideia pequena e termina a tempo, como numa game jam.",
   "topic": "criar",
   "needs": null,
+  "en": {
+    "title": "Game on a short deadline",
+    "description": "Picks a small idea and finishes on time, like in a game jam."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +22,10 @@
       "skill": "game-jam",
       "title": "Jogo com prazo curto",
       "summary": "Ajuda a terminar um jogo a tempo de um desafio com data marcada.",
+      "en": {
+        "title": "Game on a short deadline",
+        "summary": "Helps you finish a game in time for a challenge with a set date."
+      },
       "tags": [
         "Estilos de jogo"
       ],

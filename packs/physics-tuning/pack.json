@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Física",
+  "description": "Batidas certas, sem objeto atravessando parede.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Physics",
+    "description": "Hits that land right, with no object going through walls."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "physics-tuning",
+      "title": "Física",
+      "summary": "Batidas certas, sem objeto atravessando parede.",
+      "en": {
+        "title": "Physics",
+        "summary": "Hits that land right, with no object going through walls."
+      },
+      "use": "things jitter, float or pass through walls",
+      "tags": [
+        "Física"
+      ],
+      "path": "skills/disciplines/physics-tuning"
+    }
+  ]
+}

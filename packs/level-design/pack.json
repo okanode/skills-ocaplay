@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Fases",
+  "description": "Decide onde ficam os desafios e as pausas.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Levels",
+    "description": "Decides where the challenges and the rests go."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "level-design",
+      "title": "Fases",
+      "summary": "Decide onde ficam os desafios e as pausas.",
+      "en": {
+        "title": "Levels",
+        "summary": "Decides where the challenges and the rests go."
+      },
+      "use": "lay out levels and their difficulty",
+      "tags": [
+        "Cenários"
+      ],
+      "path": "skills/disciplines/level-design"
+    }
+  ]
+}

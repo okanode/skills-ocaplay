@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "title": "Impacto",
+  "description": "Tremor, pausa curta e objetos que esticam e encolhem.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Impact",
+    "description": "Shake, short pauses and objects that stretch and squash."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "game-feel",
+      "title": "Impacto",
+      "summary": "Tremor, pausa curta e objetos que esticam e encolhem.",
+      "en": {
+        "title": "Impact",
+        "summary": "Shake, short pauses and objects that stretch and squash."
+      },
+      "use": "hits, jumps or actions feel weak or flat",
+      "tags": [
+        "Efeitos",
+        "Animação"
+      ],
+      "path": "skills/disciplines/game-feel"
+    }
+  ]
+}

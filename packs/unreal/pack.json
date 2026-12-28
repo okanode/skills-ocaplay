@@ -4,6 +4,11 @@
   "description": "Blueprints, C++, inimigos e efeitos.",
   "topic": "motor",
   "needs": "Precisa do Unreal",
+  "en": {
+    "title": "Unreal",
+    "description": "Blueprints, C++, enemies and effects.",
+    "needs": "Needs Unreal"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +23,10 @@
       "skill": "unreal-behavior-trees",
       "title": "Inimigos no Unreal",
       "summary": "Faz inimigos escolherem o que fazer e aonde ir.",
+      "en": {
+        "title": "Enemies in Unreal",
+        "summary": "Makes enemies choose what to do and where to go."
+      },
       "tags": [
         "Unreal",
         "Inimigos"
@@ -28,6 +37,10 @@
       "skill": "unreal-blueprints",
       "title": "Blocos do Unreal",
       "summary": "Monta as regras do jogo ligando blocos.",
+      "en": {
+        "title": "Unreal blocks",
+        "summary": "Builds the game's rules by connecting blocks."
+      },
       "tags": [
         "Unreal",
         "Programação"
@@ -38,6 +51,10 @@
       "skill": "unreal-cpp-gameplay",
       "title": "Código do Unreal",
       "summary": "Escreve as regras do jogo na linguagem C++.",
+      "en": {
+        "title": "Unreal code",
+        "summary": "Writes the game's rules in the C++ language."
+      },
       "tags": [
         "Unreal",
         "Programação"
@@ -48,6 +65,10 @@
       "skill": "unreal-enhanced-input",
       "title": "Controles no Unreal",
       "summary": "Liga teclado, mouse e controle ao jogo.",
+      "en": {
+        "title": "Controls in Unreal",
+        "summary": "Connects keyboard, mouse and gamepad to the game."
+      },
       "tags": [
         "Unreal",
         "Controles"
@@ -58,6 +79,10 @@
       "skill": "unreal-niagara",
       "title": "Efeitos no Unreal",
       "summary": "Cria fogo, fumaça, faíscas e explosões.",
+      "en": {
+        "title": "Effects in Unreal",
+        "summary": "Creates fire, smoke, sparks and explosions."
+      },
       "tags": [
         "Unreal",
         "Efeitos"
@@ -68,6 +93,10 @@
       "skill": "unreal-packaging",
       "title": "Gerar o jogo no Unreal",
       "summary": "Gera a versão final do jogo.",
+      "en": {
+        "title": "Export the game from Unreal",
+        "summary": "Creates the final version of the game."
+      },
       "tags": [
         "Unreal",
         "Publicar"

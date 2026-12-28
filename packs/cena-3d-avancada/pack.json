@@ -4,6 +4,10 @@
   "description": "Formas, materiais, texturas, luz, câmera e textos na cena.",
   "topic": "visual",
   "needs": null,
+  "en": {
+    "title": "Advanced 3D scene",
+    "description": "Shapes, materials, textures, light, camera and text in the scene."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -18,6 +22,10 @@
       "skill": "threejs-fundamentals",
       "title": "Começar uma cena 3D",
       "summary": "Monta a base de um jogo 3D que abre no navegador.",
+      "en": {
+        "title": "Start a 3D scene",
+        "summary": "Sets up the base of a 3D game that opens in the browser."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -29,6 +37,10 @@
       "skill": "threejs-geometry",
       "title": "Formas 3D",
       "summary": "Cria caixas, esferas, textos e outras formas em 3D.",
+      "en": {
+        "title": "3D shapes",
+        "summary": "Creates boxes, spheres, text and other shapes in 3D."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D"
@@ -39,6 +51,10 @@
       "skill": "threejs-interaction",
       "title": "Clicar e arrastar em 3D",
       "summary": "Deixa o jogador clicar, arrastar e escolher objetos da cena.",
+      "en": {
+        "title": "Click and drag in 3D",
+        "summary": "Lets the player click, drag and pick objects in the scene."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -50,6 +66,10 @@
       "skill": "threejs-labels",
       "title": "Nomes em cima dos objetos",
       "summary": "Mostra nomes, dicas e placas que seguem os objetos.",
+      "en": {
+        "title": "Names above objects",
+        "summary": "Shows names, hints and signs that follow the objects."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -61,6 +81,10 @@
       "skill": "threejs-lighting",
       "title": "Luz e sombra em 3D",
       "summary": "Coloca sol, lâmpadas e sombras na cena.",
+      "en": {
+        "title": "Light and shadow in 3D",
+        "summary": "Puts sun, lamps and shadows in the scene."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -72,6 +96,10 @@
       "skill": "threejs-loaders",
       "title": "Abrir modelos e fotos",
       "summary": "Traz para o jogo modelos e imagens feitos em outros programas.",
+      "en": {
+        "title": "Open models and photos",
+        "summary": "Brings models and images made in other programs into the game."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D"
@@ -82,6 +110,10 @@
       "skill": "threejs-materials",
       "title": "Metal, vidro e plástico",
       "summary": "Escolhe do que cada objeto parece ser feito.",
+      "en": {
+        "title": "Metal, glass and plastic",
+        "summary": "Chooses what each object looks like it is made of."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -93,6 +125,10 @@
       "skill": "threejs-textures",
       "title": "Imagens sobre os objetos",
       "summary": "Cobre os objetos com imagens, como madeira, grama e pedra.",
+      "en": {
+        "title": "Images on objects",
+        "summary": "Covers objects with images, such as wood, grass and stone."
+      },
       "tags": [
         "Three.js",
         "3D",

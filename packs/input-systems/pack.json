@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Controles",
+  "description": "Teclado, controle e toque, com troca de teclas.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Controls",
+    "description": "Keyboard, gamepad and touch, with keys you can change."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/disciplines",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "input-systems",
+      "title": "Controles",
+      "summary": "Teclado, controle e toque, com troca de teclas.",
+      "en": {
+        "title": "Controls",
+        "summary": "Keyboard, gamepad and touch, with keys you can change."
+      },
+      "use": "keyboard, controller or touch, and changing keys",
+      "tags": [
+        "Controles"
+      ],
+      "path": "skills/disciplines/input-systems"
+    }
+  ]
+}

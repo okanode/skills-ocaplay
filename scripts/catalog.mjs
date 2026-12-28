@@ -72,6 +72,27 @@ async function readInstalls(packs) {
   return { readOn: new Date().toLocaleDateString('sv'), repositories }
 }
 
+/** Os tamanhos que o app lê. Um texto maior some da tela, e às vezes leva os outros do pacote. */
+function checkText(where, text, max) {
+  if (typeof text !== 'string' || !text.trim()) throw new Error(`Falta ${where}`)
+  if (text.length > max) throw new Error(`${where} tem ${text.length} letras; o máximo é ${max}`)
+}
+
+function checkWords(id, { title, description, needs, en, details }) {
+  for (const [language, words] of Object.entries({ português: { title, description, needs }, inglês: en })) {
+    checkText(`title de ${id} em ${language}`, words?.title, 80)
+    checkText(`description de ${id} em ${language}`, words.description, 300)
+    if (needs) checkText(`needs de ${id} em ${language}`, words.needs, 80)
+  }
+  for (const { skill, title, summary, en, use } of details) {
+    for (const [language, words] of Object.entries({ português: { title, summary }, inglês: en })) {
+      checkText(`title de ${skill} em ${language}`, words?.title, 60)
+      checkText(`summary de ${skill} em ${language}`, words.summary, 200)
+    }
+    if (use !== undefined) checkText(`use de ${skill}`, use, 60)
+  }
+}
+
 const packs = readdirSync(PACKS)
   .sort()
   .map((id) => {
@@ -80,6 +101,7 @@ const packs = readdirSync(PACKS)
     const skills = readdirSync(join(folder, 'skills')).sort()
     const missing = skills.filter((name) => !pack.details?.some(({ skill }) => skill === name))
     if (missing.length > 0) throw new Error(`Falta details em ${id}: ${missing.join(', ')}`)
+    checkWords(id, pack)
     return {
       id,
       ...pack,
@@ -87,6 +109,11 @@ const packs = readdirSync(PACKS)
       files: listFiles(folder)
     }
   })
+// O app recusa um pacote com uma skill que já está no computador.
+const names = packs.flatMap(({ skills }) => skills)
+const repeated = names.filter((name, index) => names.indexOf(name) !== index)
+if (repeated.length > 0) throw new Error(`Skill em mais de um pacote: ${repeated.join(', ')}`)
+
 const write = process.argv.includes('--write')
 const published = readFileSync(OUTPUT, 'utf8')
 const installs = write ? await readInstalls(packs) : JSON.parse(published).installs

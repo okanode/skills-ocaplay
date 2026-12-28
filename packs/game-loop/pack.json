@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "Passo a passo",
+  "description": "Constrói, joga e melhora o jogo, uma rodada por vez.",
+  "topic": "criar",
+  "needs": null,
+  "en": {
+    "title": "Step by step",
+    "description": "Builds, plays and improves the game one round at a time."
+  },
+  "source": {
+    "name": "gamedev-skills",
+    "author": "Abhishek Barali and contributors",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "path": "skills/workflows",
+    "license": "Apache-2.0"
+  },
+  "reviewedAt": "2026-12-27",
+  "details": [
+    {
+      "skill": "game-loop",
+      "title": "Passo a passo",
+      "summary": "Constrói, joga e melhora o jogo, uma rodada por vez.",
+      "en": {
+        "title": "Step by step",
+        "summary": "Builds, plays and improves the game one round at a time."
+      },
+      "use": "make a whole game from a short idea, or keep improving one",
+      "tags": [
+        "Programação"
+      ],
+      "path": "skills/workflows/game-loop"
+    }
+  ]
+}

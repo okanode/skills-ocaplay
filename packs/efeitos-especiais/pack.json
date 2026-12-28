@@ -4,6 +4,10 @@
   "description": "Brilho, contorno, personagem que se desfaz e filtros de tela.",
   "topic": "visual",
   "needs": null,
+  "en": {
+    "title": "Special effects",
+    "description": "Glow, outlines, a character that dissolves and screen filters."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +22,10 @@
       "skill": "shader-programming",
       "title": "Efeitos na imagem",
       "summary": "Cria brilho, contorno e objetos que somem aos poucos.",
+      "en": {
+        "title": "Image effects",
+        "summary": "Creates glow, outlines and objects that slowly disappear."
+      },
       "tags": [
         "Efeitos",
         "Luz e cores",

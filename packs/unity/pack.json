@@ -4,6 +4,11 @@
   "description": "Código, física, animação e versão final.",
   "topic": "motor",
   "needs": "Precisa do Unity",
+  "en": {
+    "title": "Unity",
+    "description": "Code, physics, animation and final version.",
+    "needs": "Needs Unity"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -18,6 +23,10 @@
       "skill": "unity-animation",
       "title": "Animação no Unity",
       "summary": "Troca entre andar, correr e pular sem parecer travado.",
+      "en": {
+        "title": "Animation in Unity",
+        "summary": "Switches between walking, running and jumping without looking stiff."
+      },
       "tags": [
         "Unity",
         "Animação",
@@ -29,6 +38,10 @@
       "skill": "unity-build-pipeline",
       "title": "Gerar o jogo no Unity",
       "summary": "Gera a versão final do jogo.",
+      "en": {
+        "title": "Export the game from Unity",
+        "summary": "Creates the final version of the game."
+      },
       "tags": [
         "Unity",
         "Publicar"
@@ -39,6 +52,10 @@
       "skill": "unity-build-size",
       "title": "Diminuir o jogo no Unity",
       "summary": "Descobre o que deixa o jogo grande e diminui.",
+      "en": {
+        "title": "Shrink the game in Unity",
+        "summary": "Finds what makes the game big and makes it smaller."
+      },
       "tags": [
         "Unity",
         "Jogo mais leve",
@@ -50,6 +67,10 @@
       "skill": "unity-csharp-scripting",
       "title": "Código do Unity",
       "summary": "Escreve e conserta o código do jogo.",
+      "en": {
+        "title": "Unity code",
+        "summary": "Writes and fixes the game's code."
+      },
       "tags": [
         "Unity",
         "Programação"
@@ -60,6 +81,10 @@
       "skill": "unity-input-system",
       "title": "Controles no Unity",
       "summary": "Liga teclado, controle e toque ao jogo.",
+      "en": {
+        "title": "Controls in Unity",
+        "summary": "Connects keyboard, gamepad and touch to the game."
+      },
       "tags": [
         "Unity",
         "Controles"
@@ -70,6 +95,10 @@
       "skill": "unity-navmesh",
       "title": "Inimigos que acham o caminho",
       "summary": "Faz personagens andarem até um lugar sem bater nas coisas.",
+      "en": {
+        "title": "Enemies that find their way",
+        "summary": "Makes characters walk to a place without bumping into things."
+      },
       "tags": [
         "Unity",
         "Inimigos"
@@ -80,6 +109,10 @@
       "skill": "unity-physics",
       "title": "Física no Unity",
       "summary": "Conserta objetos que atravessam o chão ou não batem.",
+      "en": {
+        "title": "Physics in Unity",
+        "summary": "Fixes objects that go through the floor or do not hit each other."
+      },
       "tags": [
         "Unity",
         "Física"
@@ -90,6 +123,10 @@
       "skill": "unity-scriptableobjects",
       "title": "Itens e dados no Unity",
       "summary": "Guarda armas, itens e ajustes em arquivos fáceis de mudar.",
+      "en": {
+        "title": "Items and data in Unity",
+        "summary": "Keeps weapons, items and settings in files that are easy to change."
+      },
       "tags": [
         "Unity",
         "Programação"
@@ -100,6 +137,10 @@
       "skill": "unity-tilemap-2d",
       "title": "Mapas de blocos no Unity",
       "summary": "Monta fases 2D com peças que se encaixam.",
+      "en": {
+        "title": "Tile maps in Unity",
+        "summary": "Builds 2D levels with pieces that fit together."
+      },
       "tags": [
         "Unity",
         "2D",
