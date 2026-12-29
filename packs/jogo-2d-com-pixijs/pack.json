@@ -8,6 +8,14 @@
     "title": "2D game with PixiJS",
     "description": "Another way to draw a 2D game in the browser."
   },
+  "es": {
+    "title": "Juego 2D con PixiJS",
+    "description": "Otra forma de dibujar un juego 2D en el navegador."
+  },
+  "fr": {
+    "title": "Jeu 2D avec PixiJS",
+    "description": "Une autre façon de dessiner un jeu 2D dans le navigateur."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "2D game with PixiJS",
         "summary": "Builds a fast 2D game that opens in the browser."
+      },
+      "es": {
+        "title": "Juego 2D con PixiJS",
+        "summary": "Crea un juego 2D rápido que se abre en el navegador."
+      },
+      "fr": {
+        "title": "Jeu 2D avec PixiJS",
+        "summary": "Crée un jeu 2D rapide qui s’ouvre dans le navigateur."
       },
       "tags": [
         "PixiJS",

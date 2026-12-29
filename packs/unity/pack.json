@@ -9,6 +9,16 @@
     "description": "Code, physics, animation and final version.",
     "needs": "Needs Unity"
   },
+  "es": {
+    "title": "Unity",
+    "description": "Código, física, animación y versión final.",
+    "needs": "Necesita Unity"
+  },
+  "fr": {
+    "title": "Unity",
+    "description": "Code, physique, animation et version finale.",
+    "needs": "Nécessite Unity"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -27,6 +37,14 @@
         "title": "Animation in Unity",
         "summary": "Switches between walking, running and jumping without looking stiff."
       },
+      "es": {
+        "title": "Animación en Unity",
+        "summary": "Cambia entre caminar, correr y saltar sin verse rígido."
+      },
+      "fr": {
+        "title": "Animation dans Unity",
+        "summary": "Passe de la marche à la course et au saut sans raideur."
+      },
       "tags": [
         "Unity",
         "Animação",
@@ -42,6 +60,14 @@
         "title": "Export the game from Unity",
         "summary": "Creates the final version of the game."
       },
+      "es": {
+        "title": "Exportar el juego desde Unity",
+        "summary": "Crea la versión final del juego."
+      },
+      "fr": {
+        "title": "Exporter le jeu depuis Unity",
+        "summary": "Crée la version finale du jeu."
+      },
       "tags": [
         "Unity",
         "Publicar"
@@ -55,6 +81,14 @@
       "en": {
         "title": "Shrink the game in Unity",
         "summary": "Finds what makes the game big and makes it smaller."
+      },
+      "es": {
+        "title": "Achicar el juego en Unity",
+        "summary": "Encuentra qué hace grande al juego y lo reduce."
+      },
+      "fr": {
+        "title": "Réduire le jeu dans Unity",
+        "summary": "Trouve ce qui alourdit le jeu et le réduit."
       },
       "tags": [
         "Unity",
@@ -71,6 +105,14 @@
         "title": "Unity code",
         "summary": "Writes and fixes the game's code."
       },
+      "es": {
+        "title": "Código de Unity",
+        "summary": "Escribe y corrige el código del juego."
+      },
+      "fr": {
+        "title": "Code Unity",
+        "summary": "Écrit et corrige le code du jeu."
+      },
       "tags": [
         "Unity",
         "Programação"
@@ -84,6 +126,14 @@
       "en": {
         "title": "Controls in Unity",
         "summary": "Connects keyboard, gamepad and touch to the game."
+      },
+      "es": {
+        "title": "Controles en Unity",
+        "summary": "Conecta teclado, mando y pantalla táctil al juego."
+      },
+      "fr": {
+        "title": "Commandes dans Unity",
+        "summary": "Relie le clavier, la manette et l’écran tactile au jeu."
       },
       "tags": [
         "Unity",
@@ -99,6 +149,14 @@
         "title": "Enemies that find their way",
         "summary": "Makes characters walk to a place without bumping into things."
       },
+      "es": {
+        "title": "Enemigos que encuentran el camino",
+        "summary": "Hace que los personajes vayan a un lugar sin chocar con nada."
+      },
+      "fr": {
+        "title": "Des ennemis qui trouvent leur chemin",
+        "summary": "Fait aller les personnages quelque part sans rien heurter."
+      },
       "tags": [
         "Unity",
         "Inimigos"
@@ -112,6 +170,14 @@
       "en": {
         "title": "Physics in Unity",
         "summary": "Fixes objects that go through the floor or do not hit each other."
+      },
+      "es": {
+        "title": "Física en Unity",
+        "summary": "Corrige objetos que atraviesan el suelo o que no chocan entre sí."
+      },
+      "fr": {
+        "title": "Physique dans Unity",
+        "summary": "Corrige les objets qui traversent le sol ou ne se heurtent pas."
       },
       "tags": [
         "Unity",
@@ -127,6 +193,14 @@
         "title": "Items and data in Unity",
         "summary": "Keeps weapons, items and settings in files that are easy to change."
       },
+      "es": {
+        "title": "Objetos y datos en Unity",
+        "summary": "Guarda armas, objetos y ajustes en archivos fáciles de cambiar."
+      },
+      "fr": {
+        "title": "Objets et données dans Unity",
+        "summary": "Garde les armes, les objets et les réglages dans des fichiers faciles à modifier."
+      },
       "tags": [
         "Unity",
         "Programação"
@@ -140,6 +214,14 @@
       "en": {
         "title": "Tile maps in Unity",
         "summary": "Builds 2D levels with pieces that fit together."
+      },
+      "es": {
+        "title": "Mapas de piezas en Unity",
+        "summary": "Arma niveles 2D con piezas que encajan."
+      },
+      "fr": {
+        "title": "Cartes en tuiles dans Unity",
+        "summary": "Construit des niveaux 2D avec des pièces qui s’emboîtent."
       },
       "tags": [
         "Unity",

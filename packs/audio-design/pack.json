@@ -8,6 +8,14 @@
     "title": "Sound and music",
     "description": "Effects and music that follow what happens in the game."
   },
+  "es": {
+    "title": "Sonido y música",
+    "description": "Efectos y música que siguen lo que pasa en el juego."
+  },
+  "fr": {
+    "title": "Son et musique",
+    "description": "Des effets et une musique qui suivent ce qui se passe dans le jeu."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Sound and music",
         "summary": "Effects and music that follow what happens in the game."
+      },
+      "es": {
+        "title": "Sonido y música",
+        "summary": "Efectos y música que siguen lo que pasa en el juego."
+      },
+      "fr": {
+        "title": "Son et musique",
+        "summary": "Des effets et une musique qui suivent ce qui se passe dans le jeu."
       },
       "use": "sound effects, music and volume",
       "tags": [

@@ -8,6 +8,14 @@
     "title": "3D models",
     "description": "Brings models and their animations into the game."
   },
+  "es": {
+    "title": "Modelos 3D",
+    "description": "Trae al juego modelos y sus animaciones."
+  },
+  "fr": {
+    "title": "Modèles 3D",
+    "description": "Importe dans le jeu des modèles et leurs animations."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "3D models",
         "summary": "Brings models and their animations into the game."
+      },
+      "es": {
+        "title": "Modelos 3D",
+        "summary": "Trae al juego modelos y sus animaciones."
+      },
+      "fr": {
+        "title": "Modèles 3D",
+        "summary": "Importe dans le jeu des modèles et leurs animations."
       },
       "use": "load 3D models and animations in three.js",
       "tags": [

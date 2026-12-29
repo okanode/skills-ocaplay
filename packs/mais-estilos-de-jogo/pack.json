@@ -8,6 +8,14 @@
     "title": "More game styles",
     "description": "RPG, shooter, cards, puzzle and 4 others."
   },
+  "es": {
+    "title": "Más estilos de juego",
+    "description": "RPG, disparos, cartas, puzle y otros 4."
+  },
+  "fr": {
+    "title": "Plus de styles de jeu",
+    "description": "RPG, tir, cartes, puzzle et 4 autres."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -26,6 +34,14 @@
         "title": "Card game",
         "summary": "Creates cards, decks and rules that work together."
       },
+      "es": {
+        "title": "Juego de cartas",
+        "summary": "Crea cartas, mazos y reglas que funcionan juntos."
+      },
+      "fr": {
+        "title": "Jeu de cartes",
+        "summary": "Crée des cartes, des decks et des règles qui vont ensemble."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -38,6 +54,14 @@
       "en": {
         "title": "Shooter",
         "summary": "Tunes the aim, weapons and damage of a first-person game."
+      },
+      "es": {
+        "title": "Juego de disparos",
+        "summary": "Ajusta la puntería, las armas y el daño de un juego en primera persona."
+      },
+      "fr": {
+        "title": "Jeu de tir",
+        "summary": "Règle la visée, les armes et les dégâts d’un jeu à la première personne."
       },
       "tags": [
         "Estilos de jogo",
@@ -53,6 +77,14 @@
         "title": "Puzzle",
         "summary": "Creates logic challenges that always have a solution."
       },
+      "es": {
+        "title": "Puzle",
+        "summary": "Crea retos de lógica que siempre tienen solución."
+      },
+      "fr": {
+        "title": "Puzzle",
+        "summary": "Crée des défis de logique qui ont toujours une solution."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -65,6 +97,14 @@
       "en": {
         "title": "Every run is different",
         "summary": "Creates games where you lose, start again and get stronger."
+      },
+      "es": {
+        "title": "Cada partida es distinta",
+        "summary": "Crea juegos en los que pierdes, vuelves a empezar y te haces más fuerte."
+      },
+      "fr": {
+        "title": "Chaque partie est différente",
+        "summary": "Crée des jeux où l’on perd, recommence et devient plus fort."
       },
       "tags": [
         "Estilos de jogo"
@@ -79,6 +119,14 @@
         "title": "RPG",
         "summary": "Handles levels, points, items and how hard fights are."
       },
+      "es": {
+        "title": "RPG",
+        "summary": "Se encarga de niveles, puntos, objetos y dificultad de los combates."
+      },
+      "fr": {
+        "title": "RPG",
+        "summary": "Gère les niveaux, les points, les objets et la difficulté des combats."
+      },
       "tags": [
         "Estilos de jogo"
       ],
@@ -91,6 +139,14 @@
       "en": {
         "title": "Survive and build",
         "summary": "Handles gathering, making objects, hunger and cold."
+      },
+      "es": {
+        "title": "Sobrevivir y construir",
+        "summary": "Se encarga de recolectar, fabricar objetos, el hambre y el frío."
+      },
+      "fr": {
+        "title": "Survivre et construire",
+        "summary": "Gère la récolte, la fabrication d’objets, la faim et le froid."
       },
       "tags": [
         "Estilos de jogo"
@@ -105,6 +161,14 @@
         "title": "Tower defense",
         "summary": "Creates paths, towers and waves of enemies."
       },
+      "es": {
+        "title": "Defensa de torres",
+        "summary": "Crea caminos, torres y oleadas de enemigos."
+      },
+      "fr": {
+        "title": "Défense de tours",
+        "summary": "Crée des chemins, des tours et des vagues d’ennemis."
+      },
       "tags": [
         "Estilos de jogo",
         "Inimigos"
@@ -118,6 +182,14 @@
       "en": {
         "title": "Story with choices",
         "summary": "Creates stories where your choices change the ending."
+      },
+      "es": {
+        "title": "Historia con decisiones",
+        "summary": "Crea historias en las que tus decisiones cambian el final."
+      },
+      "fr": {
+        "title": "Histoire à choix",
+        "summary": "Crée des histoires où vos choix changent la fin."
       },
       "tags": [
         "Estilos de jogo"

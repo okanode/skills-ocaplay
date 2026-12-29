@@ -8,6 +8,14 @@
     "title": "Sound in the 3D game",
     "description": "Music and sounds that come from the right place."
   },
+  "es": {
+    "title": "Sonido en el juego 3D",
+    "description": "Música y sonidos que vienen del lugar correcto."
+  },
+  "fr": {
+    "title": "Son dans le jeu 3D",
+    "description": "Une musique et des sons qui viennent du bon endroit."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Sound in 3D",
         "summary": "Makes sound come from the right place and change with distance."
+      },
+      "es": {
+        "title": "Sonido en 3D",
+        "summary": "Hace que el sonido venga del lugar correcto y cambie con la distancia."
+      },
+      "fr": {
+        "title": "Son en 3D",
+        "summary": "Fait venir le son du bon endroit et le fait varier avec la distance."
       },
       "tags": [
         "Three.js",

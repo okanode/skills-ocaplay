@@ -8,6 +8,14 @@
     "title": "3D movement and physics",
     "description": "Animated character, falls, collisions and pushes."
   },
+  "es": {
+    "title": "Movimiento y física 3D",
+    "description": "Personaje animado, caídas, choques y empujones."
+  },
+  "fr": {
+    "title": "Mouvement et physique 3D",
+    "description": "Personnage animé, chutes, collisions et poussées."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -26,6 +34,14 @@
         "title": "Animation in 3D",
         "summary": "Makes characters and objects move and switch movements smoothly."
       },
+      "es": {
+        "title": "Animación en 3D",
+        "summary": "Mueve personajes y objetos y cambia de movimiento con suavidad."
+      },
+      "fr": {
+        "title": "Animation en 3D",
+        "summary": "Fait bouger les personnages et les objets et enchaîne les mouvements en douceur."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -40,6 +56,14 @@
       "en": {
         "title": "Physics in 3D",
         "summary": "Makes objects fall, hit and push each other."
+      },
+      "es": {
+        "title": "Física en 3D",
+        "summary": "Hace que los objetos caigan, choquen y se empujen."
+      },
+      "fr": {
+        "title": "Physique en 3D",
+        "summary": "Fait tomber, se heurter et se pousser les objets."
       },
       "tags": [
         "Three.js",

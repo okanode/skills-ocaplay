@@ -8,6 +8,14 @@
     "title": "Menus and screens",
     "description": "Score, menus and warnings that are easy to read."
   },
+  "es": {
+    "title": "Menús y pantallas",
+    "description": "Marcador, menús y avisos fáciles de leer."
+  },
+  "fr": {
+    "title": "Menus et écrans",
+    "description": "Score, menus et messages faciles à lire."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Menus and screens",
         "summary": "Score, menus and warnings that are easy to read."
+      },
+      "es": {
+        "title": "Menús y pantallas",
+        "summary": "Marcador, menús y avisos fáciles de leer."
+      },
+      "fr": {
+        "title": "Menus et écrans",
+        "summary": "Score, menus et messages faciles à lire."
       },
       "use": "menus, score and on-screen text",
       "tags": [

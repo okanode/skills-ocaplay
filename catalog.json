@@ -1,145 +1,145 @@
 {
   "format": 1,
   "installs": {
-    "readOn": "2026-12-27",
+    "readOn": "2026-12-29",
     "repositories": {
       "https://github.com/CloudAI-X/threejs-skills": {
-        "threejs-animation": 55300,
-        "threejs-fundamentals": 51700,
-        "threejs-shaders": 48900,
-        "threejs-materials": 48500,
-        "threejs-geometry": 46300,
-        "threejs-lighting": 46300,
-        "threejs-postprocessing": 45700,
-        "threejs-interaction": 44900,
-        "threejs-loaders": 43000,
-        "threejs-textures": 42400,
-        "threejs-performance": 32500,
-        "threejs-react-three-fiber": 31700,
-        "threejs-asset-pipeline": 30300,
-        "threejs-labels": 3700,
-        "threejs-physics": 3700,
-        "threejs-audio": 3700,
-        "threejs-exporters": 3700,
-        "threejs-webxr": 3600
+        "threejs-animation": 56600,
+        "threejs-fundamentals": 53000,
+        "threejs-shaders": 50200,
+        "threejs-materials": 49900,
+        "threejs-lighting": 47600,
+        "threejs-geometry": 47500,
+        "threejs-postprocessing": 46900,
+        "threejs-interaction": 46100,
+        "threejs-loaders": 44100,
+        "threejs-textures": 43600,
+        "threejs-performance": 33700,
+        "threejs-react-three-fiber": 32800,
+        "threejs-asset-pipeline": 31400,
+        "threejs-physics": 4800,
+        "threejs-labels": 4800,
+        "threejs-audio": 4800,
+        "threejs-exporters": 4700,
+        "threejs-webxr": 4700
       },
       "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": {
-        "game-feel": 45100,
-        "game-ui-ux": 44800,
-        "level-design": 38600,
-        "audio-design": 38000,
-        "create-game-assets": 37700,
-        "performance-optimization": 37600,
-        "camera-systems": 37200,
-        "save-systems": 37000,
-        "game-ai": 37000,
-        "input-systems": 36200,
-        "shader-programming": 35700,
-        "procedural-gen": 35600,
-        "godot-ui-control": 35400,
-        "physics-tuning": 35200,
-        "godot-gdscript": 35100,
-        "router": 35000,
-        "godot-animation": 34900,
-        "dialogue-systems": 34600,
-        "godot-nodes-scenes": 34600,
-        "godot-shaders": 34500,
-        "roblox-luau": 34200,
-        "godot-3d-essentials": 33800,
-        "godot-physics": 33800,
-        "godot-resources": 33700,
-        "godot-signals-groups": 33700,
-        "prototype-fast": 33600,
-        "godot-export": 33600,
-        "rpg": 33600,
-        "godot-audio": 33500,
-        "godot-2d-movement": 33000,
-        "roguelike": 32800,
-        "godot-tilemap": 32700,
-        "fps-shooter": 32600,
-        "unity-csharp-scripting": 32600,
-        "puzzle": 32400,
-        "platformer": 32400,
-        "roblox-datastores": 32400,
-        "ai-behavior-trees-utility-ai": 32400,
-        "card-game": 32300,
-        "survival-crafting": 32300,
-        "godot-multiplayer": 32200,
-        "steam-publish": 32200,
-        "tower-defense": 32100,
-        "godot-csharp": 32000,
-        "visual-novel": 31900,
-        "unity-animation": 31900,
-        "itch-publish": 31700,
-        "unity-input-system": 31600,
-        "game-jam": 31600,
-        "phaser-core": 31600,
-        "unity-scriptableobjects": 31500,
-        "roblox-ui": 31500,
-        "threejs-gltf-loading": 31400,
-        "threejs-materials-lighting": 31300,
-        "unity-physics": 31300,
-        "threejs-scene-setup": 31300,
-        "unity-build-pipeline": 31200,
-        "godot-gdscript-headless-testing": 31000,
-        "phaser-arcade-physics": 30900,
-        "unity-navmesh": 30800,
-        "unity-tilemap-2d": 30600,
-        "pixijs-rendering": 30500,
-        "roblox-studio-workflow": 30300,
-        "unreal-blueprints": 30200,
-        "unreal-cpp-gameplay": 30200,
-        "roblox-networking": 30200,
-        "unreal-niagara": 30100,
-        "roblox-characters": 30000,
-        "unreal-enhanced-input": 30000,
-        "unreal-packaging": 30000,
-        "unreal-behavior-trees": 29900,
-        "bevy-ecs": 29700,
-        "pygame-core": 29600,
-        "roblox-physics": 29600,
-        "love2d-core": 29400,
-        "roblox-simulator-economy": 25700,
-        "ebitengine-game": 25400,
-        "defold-core": 25000,
-        "game-docs": 23600,
-        "unity-build-size": 21700,
-        "game-visuals": 11300,
-        "game-loop": 10800,
-        "web-game-playtest": 10800
+        "game-feel": 46900,
+        "game-ui-ux": 46500,
+        "level-design": 40200,
+        "audio-design": 39600,
+        "create-game-assets": 39300,
+        "performance-optimization": 39200,
+        "camera-systems": 38800,
+        "save-systems": 38600,
+        "game-ai": 38500,
+        "input-systems": 37700,
+        "shader-programming": 37200,
+        "procedural-gen": 37100,
+        "godot-ui-control": 36900,
+        "physics-tuning": 36800,
+        "godot-gdscript": 36600,
+        "router": 36500,
+        "godot-animation": 36400,
+        "dialogue-systems": 36100,
+        "godot-nodes-scenes": 36100,
+        "godot-shaders": 36100,
+        "roblox-luau": 35700,
+        "godot-3d-essentials": 35400,
+        "godot-physics": 35300,
+        "godot-resources": 35200,
+        "godot-signals-groups": 35200,
+        "godot-export": 35100,
+        "prototype-fast": 35100,
+        "rpg": 35100,
+        "godot-audio": 35000,
+        "godot-2d-movement": 34500,
+        "roguelike": 34300,
+        "godot-tilemap": 34200,
+        "fps-shooter": 34100,
+        "unity-csharp-scripting": 34100,
+        "puzzle": 33900,
+        "platformer": 33900,
+        "roblox-datastores": 33900,
+        "ai-behavior-trees-utility-ai": 33800,
+        "card-game": 33800,
+        "survival-crafting": 33700,
+        "godot-multiplayer": 33700,
+        "steam-publish": 33600,
+        "tower-defense": 33600,
+        "godot-csharp": 33400,
+        "visual-novel": 33400,
+        "unity-animation": 33300,
+        "itch-publish": 33100,
+        "unity-input-system": 33100,
+        "phaser-core": 33000,
+        "game-jam": 33000,
+        "roblox-ui": 33000,
+        "unity-scriptableobjects": 33000,
+        "threejs-gltf-loading": 32900,
+        "threejs-materials-lighting": 32800,
+        "unity-physics": 32800,
+        "threejs-scene-setup": 32800,
+        "unity-build-pipeline": 32700,
+        "godot-gdscript-headless-testing": 32600,
+        "phaser-arcade-physics": 32400,
+        "unity-navmesh": 32300,
+        "unity-tilemap-2d": 32100,
+        "pixijs-rendering": 32000,
+        "roblox-studio-workflow": 31800,
+        "roblox-networking": 31700,
+        "unreal-blueprints": 31700,
+        "unreal-cpp-gameplay": 31700,
+        "roblox-characters": 31500,
+        "unreal-niagara": 31500,
+        "unreal-enhanced-input": 31500,
+        "unreal-packaging": 31400,
+        "unreal-behavior-trees": 31400,
+        "bevy-ecs": 31200,
+        "roblox-physics": 31000,
+        "pygame-core": 31000,
+        "love2d-core": 30900,
+        "roblox-simulator-economy": 27200,
+        "ebitengine-game": 26800,
+        "defold-core": 26400,
+        "game-docs": 25100,
+        "unity-build-size": 23100,
+        "game-visuals": 12900,
+        "game-loop": 12400,
+        "web-game-playtest": 12300
       },
       "https://github.com/EL4CTEO/blender-skills": {
-        "blender-core": 5100,
-        "blender-character-rigging": 4300,
-        "blender-asset-qa": 4200,
-        "blender-animation": 4000,
-        "blender-export-pipelines": 3800,
-        "blender-pbr-materials": 3800,
-        "blender-hardsurface-modeling": 3700,
-        "blender-lighting-lookdev": 3600,
-        "blender-game-optimization": 3500,
-        "blender-retopology-uv": 3400,
-        "blender-rendering": 3400,
-        "blender-texture-baking": 3300,
-        "blender-stylized-npr": 3300,
-        "blender-geometry-nodes": 3100,
-        "blender-sculpting": 3100,
-        "blender-facial-shapekeys": 3100,
-        "blender-scene-setup": 3100,
-        "blender-environment-kits": 3100,
-        "blender-simulation": 2900,
-        "blender-clothing": 2800,
-        "blender-pipeline-automation": 2800,
-        "blender-weather-fx": 2800,
-        "blender-hair-grooming": 2700,
-        "blender-video-editing": 2600,
-        "blender-addon-development": 2600,
+        "blender-core": 5300,
+        "blender-character-rigging": 4500,
+        "blender-asset-qa": 4400,
+        "blender-animation": 4200,
+        "blender-pbr-materials": 4000,
+        "blender-export-pipelines": 4000,
+        "blender-hardsurface-modeling": 3900,
+        "blender-lighting-lookdev": 3800,
+        "blender-game-optimization": 3700,
+        "blender-retopology-uv": 3600,
+        "blender-rendering": 3600,
+        "blender-texture-baking": 3500,
+        "blender-stylized-npr": 3500,
+        "blender-geometry-nodes": 3300,
+        "blender-sculpting": 3300,
+        "blender-facial-shapekeys": 3300,
+        "blender-environment-kits": 3200,
+        "blender-scene-setup": 3200,
+        "blender-simulation": 3000,
+        "blender-clothing": 3000,
+        "blender-weather-fx": 2900,
+        "blender-pipeline-automation": 2900,
+        "blender-hair-grooming": 2800,
+        "blender-video-editing": 2800,
+        "blender-addon-development": 2700,
         "blender-workflow-recipes": 2200,
         "blender-texturing": 2100,
         "blender-time-of-day": 2000,
-        "blender-camera-framing": 1200,
-        "blender-compositing": 1000,
-        "blender-gaussian-splats": 861,
+        "blender-camera-framing": 1300,
+        "blender-compositing": 1200,
+        "blender-gaussian-splats": 995,
         "blender-interchange-qa": 226
       }
     }
@@ -155,6 +155,14 @@
       "en": {
         "title": "3D in other places",
         "description": "Virtual reality, React and models to download."
+      },
+      "es": {
+        "title": "3D en otros lugares",
+        "description": "Realidad virtual, React y modelos para descargar."
+      },
+      "fr": {
+        "title": "La 3D ailleurs",
+        "description": "Réalité virtuelle, React et modèles à télécharger."
       },
       "source": {
         "name": "threejs-skills",
@@ -174,6 +182,14 @@
             "title": "Save a model to a file",
             "summary": "Saves what is in the 3D scene to a file, even for 3D printing."
           },
+          "es": {
+            "title": "Guardar un modelo en un archivo",
+            "summary": "Guarda en un archivo lo que hay en la escena 3D, incluso para impresión 3D."
+          },
+          "fr": {
+            "title": "Enregistrer un modèle dans un fichier",
+            "summary": "Enregistre le contenu de la scène 3D dans un fichier, même pour l’impression 3D."
+          },
           "tags": [
             "Three.js",
             "Modelos 3D"
@@ -187,6 +203,14 @@
           "en": {
             "title": "3D in a React site",
             "summary": "Builds 3D scenes inside a website made with React."
+          },
+          "es": {
+            "title": "3D en un sitio con React",
+            "summary": "Crea escenas 3D dentro de un sitio web hecho con React."
+          },
+          "fr": {
+            "title": "La 3D dans un site React",
+            "summary": "Crée des scènes 3D dans un site web fait avec React."
           },
           "tags": [
             "Three.js",
@@ -202,6 +226,14 @@
           "en": {
             "title": "Virtual reality headsets",
             "summary": "Makes the game work in virtual and augmented reality headsets."
+          },
+          "es": {
+            "title": "Visores de realidad virtual",
+            "summary": "Hace que el juego funcione en visores de realidad virtual y aumentada."
+          },
+          "fr": {
+            "title": "Casques de réalité virtuelle",
+            "summary": "Fait fonctionner le jeu dans les casques de réalité virtuelle et augmentée."
           },
           "tags": [
             "Three.js",
@@ -250,6 +282,14 @@
         "title": "Sound and music",
         "description": "Effects and music that follow what happens in the game."
       },
+      "es": {
+        "title": "Sonido y música",
+        "description": "Efectos y música que siguen lo que pasa en el juego."
+      },
+      "fr": {
+        "title": "Son et musique",
+        "description": "Des effets et une musique qui suivent ce qui se passe dans le jeu."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -267,6 +307,14 @@
           "en": {
             "title": "Sound and music",
             "summary": "Effects and music that follow what happens in the game."
+          },
+          "es": {
+            "title": "Sonido y música",
+            "summary": "Efectos y música que siguen lo que pasa en el juego."
+          },
+          "fr": {
+            "title": "Son et musique",
+            "summary": "Des effets et une musique qui suivent ce qui se passe dans le jeu."
           },
           "use": "sound effects, music and volume",
           "tags": [
@@ -312,6 +360,14 @@
         "title": "Camera",
         "description": "Follows the player without shaking or going through walls."
       },
+      "es": {
+        "title": "Cámara",
+        "description": "Sigue al jugador sin temblar ni atravesar paredes."
+      },
+      "fr": {
+        "title": "Caméra",
+        "description": "Suit le joueur sans trembler ni traverser les murs."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -329,6 +385,14 @@
           "en": {
             "title": "Camera",
             "summary": "Follows the player without shaking or going through walls."
+          },
+          "es": {
+            "title": "Cámara",
+            "summary": "Sigue al jugador sin temblar ni atravesar paredes."
+          },
+          "fr": {
+            "title": "Caméra",
+            "summary": "Suit le joueur sans trembler ni traverser les murs."
           },
           "use": "the camera follows badly, shakes or clips",
           "tags": [
@@ -374,6 +438,14 @@
         "title": "Advanced 3D scene",
         "description": "Shapes, materials, textures, light, camera and text in the scene."
       },
+      "es": {
+        "title": "Escena 3D avanzada",
+        "description": "Formas, materiales, texturas, luz, cámara y texto en la escena."
+      },
+      "fr": {
+        "title": "Scène 3D avancée",
+        "description": "Formes, matériaux, textures, lumière, caméra et texte dans la scène."
+      },
       "source": {
         "name": "threejs-skills",
         "author": "CloudAI-X",
@@ -392,6 +464,14 @@
             "title": "Start a 3D scene",
             "summary": "Sets up the base of a 3D game that opens in the browser."
           },
+          "es": {
+            "title": "Empezar una escena 3D",
+            "summary": "Prepara la base de un juego 3D que se abre en el navegador."
+          },
+          "fr": {
+            "title": "Démarrer une scène 3D",
+            "summary": "Prépare la base d’un jeu 3D qui s’ouvre dans le navigateur."
+          },
           "tags": [
             "Three.js",
             "3D",
@@ -407,6 +487,14 @@
             "title": "3D shapes",
             "summary": "Creates boxes, spheres, text and other shapes in 3D."
           },
+          "es": {
+            "title": "Formas 3D",
+            "summary": "Crea cajas, esferas, textos y otras formas en 3D."
+          },
+          "fr": {
+            "title": "Formes 3D",
+            "summary": "Crée des boîtes, des sphères, du texte et d’autres formes en 3D."
+          },
           "tags": [
             "Three.js",
             "Modelos 3D"
@@ -420,6 +508,14 @@
           "en": {
             "title": "Click and drag in 3D",
             "summary": "Lets the player click, drag and pick objects in the scene."
+          },
+          "es": {
+            "title": "Clic y arrastre en 3D",
+            "summary": "Permite al jugador hacer clic, arrastrar y elegir objetos de la escena."
+          },
+          "fr": {
+            "title": "Cliquer et glisser en 3D",
+            "summary": "Permet au joueur de cliquer, de faire glisser et de choisir des objets de la scène."
           },
           "tags": [
             "Three.js",
@@ -436,6 +532,14 @@
             "title": "Names above objects",
             "summary": "Shows names, hints and signs that follow the objects."
           },
+          "es": {
+            "title": "Nombres sobre los objetos",
+            "summary": "Muestra nombres, pistas y carteles que siguen a los objetos."
+          },
+          "fr": {
+            "title": "Noms au-dessus des objets",
+            "summary": "Affiche des noms, des indices et des panneaux qui suivent les objets."
+          },
           "tags": [
             "Three.js",
             "3D",
@@ -450,6 +554,14 @@
           "en": {
             "title": "Light and shadow in 3D",
             "summary": "Puts sun, lamps and shadows in the scene."
+          },
+          "es": {
+            "title": "Luz y sombra en 3D",
+            "summary": "Pone sol, lámparas y sombras en la escena."
+          },
+          "fr": {
+            "title": "Lumière et ombre en 3D",
+            "summary": "Place le soleil, les lampes et les ombres dans la scène."
           },
           "tags": [
             "Three.js",
@@ -466,6 +578,14 @@
             "title": "Open models and photos",
             "summary": "Brings models and images made in other programs into the game."
           },
+          "es": {
+            "title": "Abrir modelos y fotos",
+            "summary": "Trae al juego modelos e imágenes hechos en otros programas."
+          },
+          "fr": {
+            "title": "Ouvrir des modèles et des photos",
+            "summary": "Importe dans le jeu des modèles et des images créés dans d’autres logiciels."
+          },
           "tags": [
             "Three.js",
             "Modelos 3D"
@@ -479,6 +599,14 @@
           "en": {
             "title": "Metal, glass and plastic",
             "summary": "Chooses what each object looks like it is made of."
+          },
+          "es": {
+            "title": "Metal, vidrio y plástico",
+            "summary": "Elige de qué parece estar hecho cada objeto."
+          },
+          "fr": {
+            "title": "Métal, verre et plastique",
+            "summary": "Choisit la matière apparente de chaque objet."
           },
           "tags": [
             "Three.js",
@@ -494,6 +622,14 @@
           "en": {
             "title": "Images on objects",
             "summary": "Covers objects with images, such as wood, grass and stone."
+          },
+          "es": {
+            "title": "Imágenes en los objetos",
+            "summary": "Cubre los objetos con imágenes, como madera, césped y piedra."
+          },
+          "fr": {
+            "title": "Images sur les objets",
+            "summary": "Recouvre les objets d’images, comme du bois, de l’herbe et de la pierre."
           },
           "tags": [
             "Three.js",
@@ -572,6 +708,14 @@
         "title": "Images",
         "description": "Characters, scenery and icons in the same style."
       },
+      "es": {
+        "title": "Imágenes",
+        "description": "Personajes, escenarios e íconos con el mismo estilo."
+      },
+      "fr": {
+        "title": "Images",
+        "description": "Personnages, décors et icônes dans le même style."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -589,6 +733,14 @@
           "en": {
             "title": "Images",
             "summary": "Characters, scenery and icons in the same style."
+          },
+          "es": {
+            "title": "Imágenes",
+            "summary": "Personajes, escenarios e íconos con el mismo estilo."
+          },
+          "fr": {
+            "title": "Images",
+            "summary": "Personnages, décors et icônes dans le même style."
           },
           "use": "make or find sprites, textures and icons",
           "tags": [
@@ -681,6 +833,16 @@
         "description": "Models, characters, scenery, light, animation and video, ready to take into the game.",
         "needs": "Needs Blender 5.2 or newer"
       },
+      "es": {
+        "title": "Crear en Blender",
+        "description": "Modelos, personajes, escenarios, luz, animación y video, listos para llevar al juego.",
+        "needs": "Necesita Blender 5.2 o más nuevo"
+      },
+      "fr": {
+        "title": "Créer dans Blender",
+        "description": "Modèles, personnages, décors, lumière, animation et vidéo, prêts pour le jeu.",
+        "needs": "Nécessite Blender 5.2 ou plus récent"
+      },
       "source": {
         "name": "blender-skills",
         "author": "EL4CTEO",
@@ -699,6 +861,14 @@
             "title": "Create buttons in Blender",
             "summary": "Creates new tools inside Blender."
           },
+          "es": {
+            "title": "Crear botones en Blender",
+            "summary": "Crea herramientas nuevas dentro de Blender."
+          },
+          "fr": {
+            "title": "Créer des boutons dans Blender",
+            "summary": "Crée de nouveaux outils dans Blender."
+          },
           "tags": [
             "Blender",
             "Programação"
@@ -712,6 +882,14 @@
           "en": {
             "title": "Animate in Blender",
             "summary": "Makes characters and objects move, with ready-made or new movements."
+          },
+          "es": {
+            "title": "Animar en Blender",
+            "summary": "Mueve personajes y objetos, con movimientos listos o nuevos."
+          },
+          "fr": {
+            "title": "Animer dans Blender",
+            "summary": "Fait bouger les personnages et les objets, avec des mouvements prêts ou nouveaux."
           },
           "tags": [
             "Blender",
@@ -728,6 +906,14 @@
             "title": "Find flaws in the model",
             "summary": "Looks for holes, loose parts and missing images in the model."
           },
+          "es": {
+            "title": "Encontrar fallas en el modelo",
+            "summary": "Busca agujeros, partes sueltas e imágenes que faltan en el modelo."
+          },
+          "fr": {
+            "title": "Trouver les défauts du modèle",
+            "summary": "Cherche les trous, les parties détachées et les images manquantes du modèle."
+          },
           "tags": [
             "Blender",
             "Modelos 3D",
@@ -743,6 +929,14 @@
             "title": "Frame the camera",
             "summary": "Places the camera so nothing important gets cut off."
           },
+          "es": {
+            "title": "Encuadrar la cámara",
+            "summary": "Coloca la cámara para que no se corte nada importante."
+          },
+          "fr": {
+            "title": "Cadrer la caméra",
+            "summary": "Place la caméra pour que rien d’important ne soit coupé."
+          },
           "tags": [
             "Blender",
             "3D"
@@ -756,6 +950,14 @@
           "en": {
             "title": "Character skeleton",
             "summary": "Adds the bones that let the character bend arms and legs."
+          },
+          "es": {
+            "title": "Esqueleto del personaje",
+            "summary": "Pone los huesos que permiten al personaje doblar brazos y piernas."
+          },
+          "fr": {
+            "title": "Squelette du personnage",
+            "summary": "Ajoute les os qui permettent au personnage de plier les bras et les jambes."
           },
           "tags": [
             "Blender",
@@ -772,6 +974,14 @@
             "title": "Character clothes",
             "summary": "Makes clothes follow the body without going through it."
           },
+          "es": {
+            "title": "Ropa del personaje",
+            "summary": "Hace que la ropa siga al cuerpo sin atravesarlo."
+          },
+          "fr": {
+            "title": "Vêtements du personnage",
+            "summary": "Fait suivre le corps par les vêtements sans qu’ils le traversent."
+          },
           "tags": [
             "Blender",
             "Personagens"
@@ -785,6 +995,14 @@
           "en": {
             "title": "Finish the image",
             "summary": "Adjusts the colors, background and effects of the finished image."
+          },
+          "es": {
+            "title": "Terminar la imagen",
+            "summary": "Ajusta los colores, el fondo y los efectos de la imagen final."
+          },
+          "fr": {
+            "title": "Finaliser l’image",
+            "summary": "Ajuste les couleurs, le fond et les effets de l’image finale."
           },
           "tags": [
             "Blender",
@@ -801,6 +1019,14 @@
             "title": "Use Blender",
             "summary": "Opens Blender and does what you ask inside it."
           },
+          "es": {
+            "title": "Usar Blender",
+            "summary": "Abre Blender y hace dentro de él lo que pidas."
+          },
+          "fr": {
+            "title": "Utiliser Blender",
+            "summary": "Ouvre Blender et y fait ce que vous demandez."
+          },
           "tags": [
             "Blender",
             "Programação"
@@ -814,6 +1040,14 @@
           "en": {
             "title": "Land and nature",
             "summary": "Creates mountains and spreads trees and rocks."
+          },
+          "es": {
+            "title": "Terreno y naturaleza",
+            "summary": "Crea montañas y reparte árboles y rocas."
+          },
+          "fr": {
+            "title": "Terrain et nature",
+            "summary": "Crée des montagnes et répartit des arbres et des rochers."
           },
           "tags": [
             "Blender",
@@ -829,6 +1063,14 @@
             "title": "Take the model into the game",
             "summary": "Saves the model in the right format for Unity, Godot, Roblox and others."
           },
+          "es": {
+            "title": "Llevar el modelo al juego",
+            "summary": "Guarda el modelo en el formato correcto para Unity, Godot, Roblox y otros."
+          },
+          "fr": {
+            "title": "Mettre le modèle dans le jeu",
+            "summary": "Enregistre le modèle au bon format pour Unity, Godot, Roblox et d’autres."
+          },
           "tags": [
             "Blender",
             "Modelos 3D"
@@ -842,6 +1084,14 @@
           "en": {
             "title": "Facial expressions",
             "summary": "Makes the face smile, blink and talk."
+          },
+          "es": {
+            "title": "Expresiones de la cara",
+            "summary": "Hace que la cara sonría, parpadee y hable."
+          },
+          "fr": {
+            "title": "Expressions du visage",
+            "summary": "Fait sourire, cligner des yeux et parler le visage."
           },
           "tags": [
             "Blender",
@@ -858,6 +1108,14 @@
             "title": "Lighter models",
             "summary": "Makes models lighter so the game does not freeze."
           },
+          "es": {
+            "title": "Modelos más livianos",
+            "summary": "Aligera los modelos para que el juego no se trabe."
+          },
+          "fr": {
+            "title": "Modèles plus légers",
+            "summary": "Allège les modèles pour que le jeu ne rame pas."
+          },
           "tags": [
             "Blender",
             "Modelos 3D",
@@ -873,6 +1131,14 @@
             "title": "Scanned places",
             "summary": "Opens real places scanned in 3D in Blender."
           },
+          "es": {
+            "title": "Lugares escaneados",
+            "summary": "Abre en Blender lugares reales escaneados en 3D."
+          },
+          "fr": {
+            "title": "Lieux numérisés",
+            "summary": "Ouvre dans Blender des lieux réels numérisés en 3D."
+          },
           "tags": [
             "Blender",
             "Cenários"
@@ -886,6 +1152,14 @@
           "en": {
             "title": "Repeating pieces",
             "summary": "Creates objects that repeat and change with a few adjustments."
+          },
+          "es": {
+            "title": "Piezas que se repiten",
+            "summary": "Crea objetos que se repiten y cambian con pocos ajustes."
+          },
+          "fr": {
+            "title": "Pièces qui se répètent",
+            "summary": "Crée des objets qui se répètent et changent en quelques réglages."
           },
           "tags": [
             "Blender",
@@ -902,6 +1176,14 @@
             "title": "Hair and fur",
             "summary": "Creates hair, beards and animal fur."
           },
+          "es": {
+            "title": "Cabello y pelo",
+            "summary": "Crea cabello, barbas y pelo de animales."
+          },
+          "fr": {
+            "title": "Cheveux et pelage",
+            "summary": "Crée des cheveux, des barbes et du pelage."
+          },
           "tags": [
             "Blender",
             "Personagens"
@@ -915,6 +1197,14 @@
           "en": {
             "title": "Cars, furniture and machines",
             "summary": "Models hard objects, such as cars, weapons and furniture."
+          },
+          "es": {
+            "title": "Autos, muebles y máquinas",
+            "summary": "Modela objetos duros, como autos, armas y muebles."
+          },
+          "fr": {
+            "title": "Voitures, meubles et machines",
+            "summary": "Modélise des objets durs, comme des voitures, des armes et des meubles."
           },
           "tags": [
             "Blender",
@@ -930,6 +1220,14 @@
             "title": "Studio light",
             "summary": "Lights the model so it looks good in the picture."
           },
+          "es": {
+            "title": "Luz de estudio",
+            "summary": "Ilumina el modelo para que se vea bien en la imagen."
+          },
+          "fr": {
+            "title": "Lumière de studio",
+            "summary": "Éclaire le modèle pour qu’il soit beau à l’image."
+          },
           "tags": [
             "Blender",
             "Luz e cores"
@@ -943,6 +1241,14 @@
           "en": {
             "title": "Realistic materials",
             "summary": "Makes the object look like metal, wood, glass or fabric."
+          },
+          "es": {
+            "title": "Materiales realistas",
+            "summary": "Hace que el objeto parezca de metal, madera, vidrio o tela."
+          },
+          "fr": {
+            "title": "Matériaux réalistes",
+            "summary": "Donne à l’objet l’aspect du métal, du bois, du verre ou du tissu."
           },
           "tags": [
             "Blender",
@@ -958,6 +1264,14 @@
             "title": "Convert many models",
             "summary": "Converts a whole folder of models at once."
           },
+          "es": {
+            "title": "Convertir muchos modelos",
+            "summary": "Convierte de una vez una carpeta entera de modelos."
+          },
+          "fr": {
+            "title": "Convertir de nombreux modèles",
+            "summary": "Convertit tout un dossier de modèles en une fois."
+          },
           "tags": [
             "Blender",
             "Modelos 3D"
@@ -972,6 +1286,14 @@
             "title": "Pictures and videos of the model",
             "summary": "Makes finished images and animations from the scene."
           },
+          "es": {
+            "title": "Fotos y videos del modelo",
+            "summary": "Crea imágenes y animaciones finales de la escena."
+          },
+          "fr": {
+            "title": "Photos et vidéos du modèle",
+            "summary": "Crée des images et des animations finales de la scène."
+          },
           "tags": [
             "Blender",
             "Luz e cores"
@@ -985,6 +1307,14 @@
           "en": {
             "title": "Clean up the model's mesh",
             "summary": "Rebuilds the model with fewer parts and prepares it for images."
+          },
+          "es": {
+            "title": "Limpiar la malla del modelo",
+            "summary": "Rehace el modelo con menos partes y lo prepara para recibir imágenes."
+          },
+          "fr": {
+            "title": "Nettoyer le maillage du modèle",
+            "summary": "Refait le modèle avec moins de parties et le prépare à recevoir des images."
           },
           "tags": [
             "Blender",
@@ -1001,6 +1331,14 @@
             "title": "Tidy up the file",
             "summary": "Fixes names, sizes and missing files in the scene."
           },
+          "es": {
+            "title": "Ordenar el archivo",
+            "summary": "Corrige nombres, tamaños y archivos que faltan en la escena."
+          },
+          "fr": {
+            "title": "Ranger le fichier",
+            "summary": "Corrige les noms, les tailles et les fichiers manquants de la scène."
+          },
           "tags": [
             "Blender",
             "Modelos 3D"
@@ -1014,6 +1352,14 @@
           "en": {
             "title": "Sculpt creatures",
             "summary": "Sculpts monsters, faces and natural shapes, like clay."
+          },
+          "es": {
+            "title": "Esculpir criaturas",
+            "summary": "Esculpe monstruos, caras y formas naturales, como con arcilla."
+          },
+          "fr": {
+            "title": "Sculpter des créatures",
+            "summary": "Sculpte des monstres, des visages et des formes naturelles, comme dans l’argile."
           },
           "tags": [
             "Blender",
@@ -1030,6 +1376,14 @@
             "title": "Cloth, water and smoke",
             "summary": "Simulates falling cloth, things hitting each other, water and smoke."
           },
+          "es": {
+            "title": "Tela, agua y humo",
+            "summary": "Simula telas que caen, objetos que chocan, agua y humo."
+          },
+          "fr": {
+            "title": "Tissu, eau et fumée",
+            "summary": "Simule des tissus qui tombent, des objets qui se heurtent, de l’eau et de la fumée."
+          },
           "tags": [
             "Blender",
             "Física",
@@ -1044,6 +1398,14 @@
           "en": {
             "title": "Cartoon style",
             "summary": "Gives the model an anime look, with outlines and flat colors."
+          },
+          "es": {
+            "title": "Estilo caricatura",
+            "summary": "Da al modelo un aspecto de anime, con contornos y colores planos."
+          },
+          "fr": {
+            "title": "Style dessin animé",
+            "summary": "Donne au modèle un look d’anime, avec des contours et des aplats de couleur."
           },
           "tags": [
             "Blender",
@@ -1060,6 +1422,14 @@
             "title": "Detail without weight",
             "summary": "Moves the details of a heavy model to a light one."
           },
+          "es": {
+            "title": "Detalle sin peso",
+            "summary": "Pasa los detalles de un modelo pesado a uno liviano."
+          },
+          "fr": {
+            "title": "Du détail sans le poids",
+            "summary": "Transfère les détails d’un modèle lourd vers un modèle léger."
+          },
           "tags": [
             "Blender",
             "Modelos 3D",
@@ -1075,6 +1445,14 @@
             "title": "Edit video",
             "summary": "Joins scenes, music and titles in one video."
           },
+          "es": {
+            "title": "Editar video",
+            "summary": "Une escenas, música y títulos en un solo video."
+          },
+          "fr": {
+            "title": "Monter une vidéo",
+            "summary": "Réunit des scènes, de la musique et des titres dans une vidéo."
+          },
           "tags": [
             "Blender",
             "Animação"
@@ -1088,6 +1466,14 @@
           "en": {
             "title": "Sky, rain and fog",
             "summary": "Creates sunrise, sunset, night and weather."
+          },
+          "es": {
+            "title": "Cielo, lluvia y niebla",
+            "summary": "Crea amanecer, atardecer, noche y clima."
+          },
+          "fr": {
+            "title": "Ciel, pluie et brouillard",
+            "summary": "Crée l’aube, le coucher du soleil, la nuit et la météo."
           },
           "tags": [
             "Blender",
@@ -1926,6 +2312,14 @@
         "title": "Special effects",
         "description": "Glow, outlines, a character that dissolves and screen filters."
       },
+      "es": {
+        "title": "Efectos especiales",
+        "description": "Brillo, contornos, un personaje que se deshace y filtros de pantalla."
+      },
+      "fr": {
+        "title": "Effets spéciaux",
+        "description": "Lueur, contours, personnage qui se dissout et filtres d’écran."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -1943,6 +2337,14 @@
           "en": {
             "title": "Image effects",
             "summary": "Creates glow, outlines and objects that slowly disappear."
+          },
+          "es": {
+            "title": "Efectos de imagen",
+            "summary": "Crea brillo, contornos y objetos que desaparecen poco a poco."
+          },
+          "fr": {
+            "title": "Effets d’image",
+            "summary": "Crée des lueurs, des contours et des objets qui disparaissent peu à peu."
           },
           "tags": [
             "Efeitos",
@@ -1989,6 +2391,14 @@
         "title": "Effects in the 3D game",
         "description": "Glow, blur and custom effects in the 3D scene."
       },
+      "es": {
+        "title": "Efectos en el juego 3D",
+        "description": "Brillo, desenfoque y efectos propios en la escena 3D."
+      },
+      "fr": {
+        "title": "Effets dans le jeu 3D",
+        "description": "Lueur, flou et effets sur mesure dans la scène 3D."
+      },
       "source": {
         "name": "threejs-skills",
         "author": "CloudAI-X",
@@ -2007,6 +2417,14 @@
             "title": "Glow and blur on screen",
             "summary": "Puts glow, blur and other effects on the whole screen."
           },
+          "es": {
+            "title": "Brillo y desenfoque en pantalla",
+            "summary": "Pone brillo, desenfoque y otros efectos en toda la pantalla."
+          },
+          "fr": {
+            "title": "Lueur et flou à l’écran",
+            "summary": "Applique une lueur, un flou et d’autres effets à tout l’écran."
+          },
           "tags": [
             "Three.js",
             "3D",
@@ -2021,6 +2439,14 @@
           "en": {
             "title": "Custom 3D effects",
             "summary": "Creates effects and materials that do not come with Three.js."
+          },
+          "es": {
+            "title": "Efectos 3D propios",
+            "summary": "Crea efectos y materiales que no vienen con Three.js."
+          },
+          "fr": {
+            "title": "Effets 3D sur mesure",
+            "summary": "Crée des effets et des matériaux absents de Three.js."
           },
           "tags": [
             "Three.js",
@@ -2064,6 +2490,14 @@
         "title": "Game plan",
         "description": "Writes down the idea, the rules and what was decided."
       },
+      "es": {
+        "title": "Plan del juego",
+        "description": "Anota la idea, las reglas y lo que se decidió."
+      },
+      "fr": {
+        "title": "Plan du jeu",
+        "description": "Note l’idée, les règles et ce qui a été décidé."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2081,6 +2515,14 @@
           "en": {
             "title": "Game plan",
             "summary": "Writes down the idea, the rules and what was decided."
+          },
+          "es": {
+            "title": "Plan del juego",
+            "summary": "Anota la idea, las reglas y lo que se decidió."
+          },
+          "fr": {
+            "title": "Plan du jeu",
+            "summary": "Note l’idée, les règles et ce qui a été décidé."
           },
           "use": "write or update the game's design notes",
           "tags": [
@@ -2156,6 +2598,14 @@
         "title": "Impact",
         "description": "Shake, short pauses and objects that stretch and squash."
       },
+      "es": {
+        "title": "Impacto",
+        "description": "Temblor, pausas cortas y objetos que se estiran y se aplastan."
+      },
+      "fr": {
+        "title": "Impact",
+        "description": "Secousses, courtes pauses et objets qui s’étirent et s’écrasent."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2173,6 +2623,14 @@
           "en": {
             "title": "Impact",
             "summary": "Shake, short pauses and objects that stretch and squash."
+          },
+          "es": {
+            "title": "Impacto",
+            "summary": "Temblor, pausas cortas y objetos que se estiran y se aplastan."
+          },
+          "fr": {
+            "title": "Impact",
+            "summary": "Secousses, courtes pauses et objets qui s’étirent et s’écrasent."
           },
           "use": "hits, jumps or actions feel weak or flat",
           "tags": [
@@ -2219,6 +2677,14 @@
         "title": "Step by step",
         "description": "Builds, plays and improves the game one round at a time."
       },
+      "es": {
+        "title": "Paso a paso",
+        "description": "Crea, juega y mejora el juego, una vuelta a la vez."
+      },
+      "fr": {
+        "title": "Pas à pas",
+        "description": "Crée, teste et améliore le jeu, un tour à la fois."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2236,6 +2702,14 @@
           "en": {
             "title": "Step by step",
             "summary": "Builds, plays and improves the game one round at a time."
+          },
+          "es": {
+            "title": "Paso a paso",
+            "summary": "Crea, juega y mejora el juego, una vuelta a la vez."
+          },
+          "fr": {
+            "title": "Pas à pas",
+            "summary": "Crée, teste et améliore le jeu, un tour à la fois."
           },
           "use": "make a whole game from a short idea, or keep improving one",
           "tags": [
@@ -2306,6 +2780,14 @@
         "title": "Menus and screens",
         "description": "Score, menus and warnings that are easy to read."
       },
+      "es": {
+        "title": "Menús y pantallas",
+        "description": "Marcador, menús y avisos fáciles de leer."
+      },
+      "fr": {
+        "title": "Menus et écrans",
+        "description": "Score, menus et messages faciles à lire."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2323,6 +2805,14 @@
           "en": {
             "title": "Menus and screens",
             "summary": "Score, menus and warnings that are easy to read."
+          },
+          "es": {
+            "title": "Menús y pantallas",
+            "summary": "Marcador, menús y avisos fáciles de leer."
+          },
+          "fr": {
+            "title": "Menus et écrans",
+            "summary": "Score, menus et messages faciles à lire."
           },
           "use": "menus, score and on-screen text",
           "tags": [
@@ -2368,6 +2858,14 @@
         "title": "Light and effects",
         "description": "Colors, light and effects that match the game."
       },
+      "es": {
+        "title": "Luz y efectos",
+        "description": "Colores, luz y efectos que combinan con el juego."
+      },
+      "fr": {
+        "title": "Lumière et effets",
+        "description": "Couleurs, lumière et effets assortis au jeu."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2385,6 +2883,14 @@
           "en": {
             "title": "Light and effects",
             "summary": "Colors, light and effects that match the game."
+          },
+          "es": {
+            "title": "Luz y efectos",
+            "summary": "Colores, luz y efectos que combinan con el juego."
+          },
+          "fr": {
+            "title": "Lumière et effets",
+            "summary": "Couleurs, lumière et effets assortis au jeu."
           },
           "use": "mood, light, weather and particles",
           "tags": [
@@ -2442,6 +2948,16 @@
         "description": "2D, 3D, sound, screens and playing with friends.",
         "needs": "Needs Godot"
       },
+      "es": {
+        "title": "Godot",
+        "description": "2D, 3D, sonido, pantallas y jugar con amigos.",
+        "needs": "Necesita Godot"
+      },
+      "fr": {
+        "title": "Godot",
+        "description": "2D, 3D, son, écrans et jeu entre amis.",
+        "needs": "Nécessite Godot"
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2460,6 +2976,14 @@
             "title": "Walk and jump in 2D",
             "summary": "Makes the character walk, jump and go up slopes."
           },
+          "es": {
+            "title": "Caminar y saltar en 2D",
+            "summary": "Hace que el personaje camine, salte y suba pendientes."
+          },
+          "fr": {
+            "title": "Marcher et sauter en 2D",
+            "summary": "Fait marcher, sauter et grimper le personnage."
+          },
           "tags": [
             "Godot",
             "2D",
@@ -2476,6 +3000,14 @@
             "title": "3D scene in Godot",
             "summary": "Sets up the camera, light, sky and floor of a 3D game."
           },
+          "es": {
+            "title": "Escena 3D en Godot",
+            "summary": "Prepara la cámara, la luz, el cielo y el suelo de un juego 3D."
+          },
+          "fr": {
+            "title": "Scène 3D dans Godot",
+            "summary": "Prépare la caméra, la lumière, le ciel et le sol d’un jeu 3D."
+          },
           "tags": [
             "Godot",
             "3D",
@@ -2491,6 +3023,14 @@
             "title": "Animation in Godot",
             "summary": "Animates characters, menus and objects."
           },
+          "es": {
+            "title": "Animación en Godot",
+            "summary": "Anima personajes, menús y objetos."
+          },
+          "fr": {
+            "title": "Animation dans Godot",
+            "summary": "Anime les personnages, les menus et les objets."
+          },
           "tags": [
             "Godot",
             "Animação"
@@ -2504,6 +3044,14 @@
           "en": {
             "title": "Sound in Godot",
             "summary": "Plays music and effects and controls the volume."
+          },
+          "es": {
+            "title": "Sonido en Godot",
+            "summary": "Reproduce música y efectos y controla el volumen."
+          },
+          "fr": {
+            "title": "Son dans Godot",
+            "summary": "Joue la musique et les effets, et règle le volume."
           },
           "tags": [
             "Godot",
@@ -2519,6 +3067,14 @@
             "title": "C# in Godot",
             "summary": "Writes the game in the C# language."
           },
+          "es": {
+            "title": "C# en Godot",
+            "summary": "Escribe el juego en el lenguaje C#."
+          },
+          "fr": {
+            "title": "C# dans Godot",
+            "summary": "Écrit le jeu en langage C#."
+          },
           "tags": [
             "Godot",
             "Programação"
@@ -2532,6 +3088,14 @@
           "en": {
             "title": "Export the game from Godot",
             "summary": "Exports the game for computers, browsers and Android."
+          },
+          "es": {
+            "title": "Exportar el juego desde Godot",
+            "summary": "Exporta el juego para computadoras, navegadores y Android."
+          },
+          "fr": {
+            "title": "Exporter le jeu depuis Godot",
+            "summary": "Exporte le jeu pour ordinateur, navigateur et Android."
           },
           "tags": [
             "Godot",
@@ -2547,6 +3111,14 @@
             "title": "Godot code",
             "summary": "Writes and fixes the game's code."
           },
+          "es": {
+            "title": "Código de Godot",
+            "summary": "Escribe y corrige el código del juego."
+          },
+          "fr": {
+            "title": "Code Godot",
+            "summary": "Écrit et corrige le code du jeu."
+          },
           "tags": [
             "Godot",
             "Programação"
@@ -2560,6 +3132,14 @@
           "en": {
             "title": "Tests in Godot",
             "summary": "Checks on its own that the game's code still works."
+          },
+          "es": {
+            "title": "Pruebas en Godot",
+            "summary": "Revisa por su cuenta que el código del juego siga funcionando."
+          },
+          "fr": {
+            "title": "Tests dans Godot",
+            "summary": "Vérifie tout seul que le code du jeu fonctionne toujours."
           },
           "tags": [
             "Godot",
@@ -2575,6 +3155,14 @@
             "title": "Play with friends in Godot",
             "summary": "Lets several people play together over the internet."
           },
+          "es": {
+            "title": "Jugar con amigos en Godot",
+            "summary": "Permite que varias personas jueguen juntas por internet."
+          },
+          "fr": {
+            "title": "Jouer entre amis dans Godot",
+            "summary": "Permet à plusieurs personnes de jouer ensemble sur Internet."
+          },
           "tags": [
             "Godot",
             "Online"
@@ -2588,6 +3176,14 @@
           "en": {
             "title": "Organize the scenes",
             "summary": "Splits the game into parts you can use again."
+          },
+          "es": {
+            "title": "Organizar las escenas",
+            "summary": "Divide el juego en partes que puedes volver a usar."
+          },
+          "fr": {
+            "title": "Organiser les scènes",
+            "summary": "Divise le jeu en parties réutilisables."
           },
           "tags": [
             "Godot",
@@ -2603,6 +3199,14 @@
             "title": "Physics in Godot",
             "summary": "Handles collisions, falls and areas that notice the player."
           },
+          "es": {
+            "title": "Física en Godot",
+            "summary": "Se encarga de choques, caídas y zonas que notan al jugador."
+          },
+          "fr": {
+            "title": "Physique dans Godot",
+            "summary": "Gère les collisions, les chutes et les zones qui détectent le joueur."
+          },
           "tags": [
             "Godot",
             "Física"
@@ -2616,6 +3220,14 @@
           "en": {
             "title": "Game items and data",
             "summary": "Keeps items, weapons and enemies in files that are easy to change."
+          },
+          "es": {
+            "title": "Objetos y datos del juego",
+            "summary": "Guarda objetos, armas y enemigos en archivos fáciles de cambiar."
+          },
+          "fr": {
+            "title": "Objets et données du jeu",
+            "summary": "Garde les objets, les armes et les ennemis dans des fichiers faciles à modifier."
           },
           "tags": [
             "Godot",
@@ -2631,6 +3243,14 @@
             "title": "Effects in Godot",
             "summary": "Creates water, glow and other image effects."
           },
+          "es": {
+            "title": "Efectos en Godot",
+            "summary": "Crea agua, brillo y otros efectos de imagen."
+          },
+          "fr": {
+            "title": "Effets dans Godot",
+            "summary": "Crée de l’eau, des lueurs et d’autres effets d’image."
+          },
           "tags": [
             "Godot",
             "Efeitos"
@@ -2644,6 +3264,14 @@
           "en": {
             "title": "Messages between objects",
             "summary": "Lets one object alert the others, like a door that opens with a button."
+          },
+          "es": {
+            "title": "Avisos entre objetos",
+            "summary": "Permite que un objeto avise a los demás, como una puerta que se abre con un botón."
+          },
+          "fr": {
+            "title": "Messages entre objets",
+            "summary": "Permet à un objet de prévenir les autres, comme une porte qui s’ouvre avec un bouton."
           },
           "tags": [
             "Godot",
@@ -2659,6 +3287,14 @@
             "title": "Tile maps in Godot",
             "summary": "Builds 2D levels with pieces that fit together."
           },
+          "es": {
+            "title": "Mapas de piezas en Godot",
+            "summary": "Arma niveles 2D con piezas que encajan."
+          },
+          "fr": {
+            "title": "Cartes en tuiles dans Godot",
+            "summary": "Construit des niveaux 2D avec des pièces qui s’emboîtent."
+          },
           "tags": [
             "Godot",
             "2D",
@@ -2673,6 +3309,14 @@
           "en": {
             "title": "Menus in Godot",
             "summary": "Creates menus and scoreboards that fit any screen."
+          },
+          "es": {
+            "title": "Menús en Godot",
+            "summary": "Crea menús y marcadores que caben en cualquier pantalla."
+          },
+          "fr": {
+            "title": "Menus dans Godot",
+            "summary": "Crée des menus et des scores adaptés à tous les écrans."
           },
           "tags": [
             "Godot",
@@ -2908,6 +3552,14 @@
         "title": "Enemies that think",
         "description": "Enemies that see, chase, run away and choose."
       },
+      "es": {
+        "title": "Enemigos que piensan",
+        "description": "Enemigos que ven, persiguen, huyen y eligen."
+      },
+      "fr": {
+        "title": "Des ennemis qui réfléchissent",
+        "description": "Des ennemis qui voient, poursuivent, fuient et choisissent."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -2926,6 +3578,14 @@
             "title": "Enemy decisions",
             "summary": "Makes each enemy choose what to do at each moment."
           },
+          "es": {
+            "title": "Decisiones de los enemigos",
+            "summary": "Hace que cada enemigo elija qué hacer en cada momento."
+          },
+          "fr": {
+            "title": "Décisions des ennemis",
+            "summary": "Fait choisir à chaque ennemi ce qu’il doit faire à chaque instant."
+          },
           "tags": [
             "Inimigos",
             "Programação"
@@ -2939,6 +3599,14 @@
           "en": {
             "title": "Smart enemies",
             "summary": "Makes enemies see, chase and go around walls."
+          },
+          "es": {
+            "title": "Enemigos inteligentes",
+            "summary": "Hace que los enemigos vean, persigan y rodeen paredes."
+          },
+          "fr": {
+            "title": "Ennemis intelligents",
+            "summary": "Permet aux ennemis de voir, de poursuivre et de contourner les murs."
           },
           "tags": [
             "Inimigos"
@@ -3014,6 +3682,14 @@
         "title": "Controls",
         "description": "Keyboard, gamepad and touch, with keys you can change."
       },
+      "es": {
+        "title": "Controles",
+        "description": "Teclado, mando y pantalla táctil, con teclas que puedes cambiar."
+      },
+      "fr": {
+        "title": "Commandes",
+        "description": "Clavier, manette et écran tactile, avec des touches modifiables."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3031,6 +3707,14 @@
           "en": {
             "title": "Controls",
             "summary": "Keyboard, gamepad and touch, with keys you can change."
+          },
+          "es": {
+            "title": "Controles",
+            "summary": "Teclado, mando y pantalla táctil, con teclas que puedes cambiar."
+          },
+          "fr": {
+            "title": "Commandes",
+            "summary": "Clavier, manette et écran tactile, avec des touches modifiables."
           },
           "use": "keyboard, controller or touch, and changing keys",
           "tags": [
@@ -3076,6 +3760,14 @@
         "title": "2D game with PixiJS",
         "description": "Another way to draw a 2D game in the browser."
       },
+      "es": {
+        "title": "Juego 2D con PixiJS",
+        "description": "Otra forma de dibujar un juego 2D en el navegador."
+      },
+      "fr": {
+        "title": "Jeu 2D avec PixiJS",
+        "description": "Une autre façon de dessiner un jeu 2D dans le navigateur."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3093,6 +3785,14 @@
           "en": {
             "title": "2D game with PixiJS",
             "summary": "Builds a fast 2D game that opens in the browser."
+          },
+          "es": {
+            "title": "Juego 2D con PixiJS",
+            "summary": "Crea un juego 2D rápido que se abre en el navegador."
+          },
+          "fr": {
+            "title": "Jeu 2D avec PixiJS",
+            "summary": "Crée un jeu 2D rapide qui s’ouvre dans le navigateur."
           },
           "tags": [
             "PixiJS",
@@ -3139,6 +3839,14 @@
         "title": "Lightweight 3D game",
         "description": "Measures what is heavy and makes the game and its models faster."
       },
+      "es": {
+        "title": "Juego 3D liviano",
+        "description": "Mide qué es lo pesado y hace más rápidos el juego y sus modelos."
+      },
+      "fr": {
+        "title": "Jeu 3D léger",
+        "description": "Mesure ce qui est lourd et rend le jeu et ses modèles plus rapides."
+      },
       "source": {
         "name": "threejs-skills",
         "author": "CloudAI-X",
@@ -3157,6 +3865,14 @@
             "title": "Shrink the models",
             "summary": "Makes the models smaller so the game opens faster."
           },
+          "es": {
+            "title": "Achicar los modelos",
+            "summary": "Reduce los modelos para que el juego se abra más rápido."
+          },
+          "fr": {
+            "title": "Réduire les modèles",
+            "summary": "Réduit les modèles pour que le jeu s’ouvre plus vite."
+          },
           "tags": [
             "Three.js",
             "Modelos 3D",
@@ -3171,6 +3887,14 @@
           "en": {
             "title": "3D game without freezing",
             "summary": "Finds what makes the scene slow and fixes it."
+          },
+          "es": {
+            "title": "Juego 3D sin trabas",
+            "summary": "Encuentra qué hace lenta la escena y lo corrige."
+          },
+          "fr": {
+            "title": "Jeu 3D fluide",
+            "summary": "Trouve ce qui ralentit la scène et le corrige."
           },
           "tags": [
             "Three.js",
@@ -3213,6 +3937,14 @@
         "title": "Game on a short deadline",
         "description": "Picks a small idea and finishes on time, like in a game jam."
       },
+      "es": {
+        "title": "Juego con poco tiempo",
+        "description": "Elige una idea pequeña y termina a tiempo, como en una game jam."
+      },
+      "fr": {
+        "title": "Jeu en temps limité",
+        "description": "Choisit une petite idée et finit à temps, comme dans une game jam."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3230,6 +3962,14 @@
           "en": {
             "title": "Game on a short deadline",
             "summary": "Helps you finish a game in time for a challenge with a set date."
+          },
+          "es": {
+            "title": "Juego con poco tiempo",
+            "summary": "Ayuda a terminar un juego a tiempo para un reto con fecha."
+          },
+          "fr": {
+            "title": "Jeu en temps limité",
+            "summary": "Aide à finir un jeu à temps pour un défi avec une date limite."
           },
           "tags": [
             "Estilos de jogo"
@@ -3269,6 +4009,14 @@
         "title": "Levels",
         "description": "Decides where the challenges and the rests go."
       },
+      "es": {
+        "title": "Niveles",
+        "description": "Decide dónde van los retos y los descansos."
+      },
+      "fr": {
+        "title": "Niveaux",
+        "description": "Décide où placer les défis et les pauses."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3286,6 +4034,14 @@
           "en": {
             "title": "Levels",
             "summary": "Decides where the challenges and the rests go."
+          },
+          "es": {
+            "title": "Niveles",
+            "summary": "Decide dónde van los retos y los descansos."
+          },
+          "fr": {
+            "title": "Niveaux",
+            "summary": "Décide où placer les défis et les pauses."
           },
           "use": "lay out levels and their difficulty",
           "tags": [
@@ -3331,6 +4087,14 @@
         "title": "More game styles",
         "description": "RPG, shooter, cards, puzzle and 4 others."
       },
+      "es": {
+        "title": "Más estilos de juego",
+        "description": "RPG, disparos, cartas, puzle y otros 4."
+      },
+      "fr": {
+        "title": "Plus de styles de jeu",
+        "description": "RPG, tir, cartes, puzzle et 4 autres."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3349,6 +4113,14 @@
             "title": "Card game",
             "summary": "Creates cards, decks and rules that work together."
           },
+          "es": {
+            "title": "Juego de cartas",
+            "summary": "Crea cartas, mazos y reglas que funcionan juntos."
+          },
+          "fr": {
+            "title": "Jeu de cartes",
+            "summary": "Crée des cartes, des decks et des règles qui vont ensemble."
+          },
           "tags": [
             "Estilos de jogo"
           ],
@@ -3361,6 +4133,14 @@
           "en": {
             "title": "Shooter",
             "summary": "Tunes the aim, weapons and damage of a first-person game."
+          },
+          "es": {
+            "title": "Juego de disparos",
+            "summary": "Ajusta la puntería, las armas y el daño de un juego en primera persona."
+          },
+          "fr": {
+            "title": "Jeu de tir",
+            "summary": "Règle la visée, les armes et les dégâts d’un jeu à la première personne."
           },
           "tags": [
             "Estilos de jogo",
@@ -3376,6 +4156,14 @@
             "title": "Puzzle",
             "summary": "Creates logic challenges that always have a solution."
           },
+          "es": {
+            "title": "Puzle",
+            "summary": "Crea retos de lógica que siempre tienen solución."
+          },
+          "fr": {
+            "title": "Puzzle",
+            "summary": "Crée des défis de logique qui ont toujours une solution."
+          },
           "tags": [
             "Estilos de jogo"
           ],
@@ -3388,6 +4176,14 @@
           "en": {
             "title": "Every run is different",
             "summary": "Creates games where you lose, start again and get stronger."
+          },
+          "es": {
+            "title": "Cada partida es distinta",
+            "summary": "Crea juegos en los que pierdes, vuelves a empezar y te haces más fuerte."
+          },
+          "fr": {
+            "title": "Chaque partie est différente",
+            "summary": "Crée des jeux où l’on perd, recommence et devient plus fort."
           },
           "tags": [
             "Estilos de jogo"
@@ -3402,6 +4198,14 @@
             "title": "RPG",
             "summary": "Handles levels, points, items and how hard fights are."
           },
+          "es": {
+            "title": "RPG",
+            "summary": "Se encarga de niveles, puntos, objetos y dificultad de los combates."
+          },
+          "fr": {
+            "title": "RPG",
+            "summary": "Gère les niveaux, les points, les objets et la difficulté des combats."
+          },
           "tags": [
             "Estilos de jogo"
           ],
@@ -3414,6 +4218,14 @@
           "en": {
             "title": "Survive and build",
             "summary": "Handles gathering, making objects, hunger and cold."
+          },
+          "es": {
+            "title": "Sobrevivir y construir",
+            "summary": "Se encarga de recolectar, fabricar objetos, el hambre y el frío."
+          },
+          "fr": {
+            "title": "Survivre et construire",
+            "summary": "Gère la récolte, la fabrication d’objets, la faim et le froid."
           },
           "tags": [
             "Estilos de jogo"
@@ -3428,6 +4240,14 @@
             "title": "Tower defense",
             "summary": "Creates paths, towers and waves of enemies."
           },
+          "es": {
+            "title": "Defensa de torres",
+            "summary": "Crea caminos, torres y oleadas de enemigos."
+          },
+          "fr": {
+            "title": "Défense de tours",
+            "summary": "Crée des chemins, des tours et des vagues d’ennemis."
+          },
           "tags": [
             "Estilos de jogo",
             "Inimigos"
@@ -3441,6 +4261,14 @@
           "en": {
             "title": "Story with choices",
             "summary": "Creates stories where your choices change the ending."
+          },
+          "es": {
+            "title": "Historia con decisiones",
+            "summary": "Crea historias en las que tus decisiones cambian el final."
+          },
+          "fr": {
+            "title": "Histoire à choix",
+            "summary": "Crée des histoires où vos choix changent la fin."
           },
           "tags": [
             "Estilos de jogo"
@@ -3568,6 +4396,16 @@
         "description": "Bevy, Defold, LÖVE, pygame and Ebitengine.",
         "needs": "Needs the engine you choose"
       },
+      "es": {
+        "title": "Más motores",
+        "description": "Bevy, Defold, LÖVE, pygame y Ebitengine.",
+        "needs": "Necesita el motor que elijas"
+      },
+      "fr": {
+        "title": "Plus de moteurs",
+        "description": "Bevy, Defold, LÖVE, pygame et Ebitengine.",
+        "needs": "Nécessite le moteur choisi"
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3586,6 +4424,14 @@
             "title": "Game with Bevy",
             "summary": "Creates games in the Rust language."
           },
+          "es": {
+            "title": "Juego con Bevy",
+            "summary": "Crea juegos en el lenguaje Rust."
+          },
+          "fr": {
+            "title": "Jeu avec Bevy",
+            "summary": "Crée des jeux en langage Rust."
+          },
           "tags": [
             "Bevy",
             "Programação"
@@ -3599,6 +4445,14 @@
           "en": {
             "title": "Game with Defold",
             "summary": "Creates lightweight games with Defold."
+          },
+          "es": {
+            "title": "Juego con Defold",
+            "summary": "Crea juegos livianos con Defold."
+          },
+          "fr": {
+            "title": "Jeu avec Defold",
+            "summary": "Crée des jeux légers avec Defold."
           },
           "tags": [
             "Defold",
@@ -3615,6 +4469,14 @@
             "title": "Game with Ebitengine",
             "summary": "Creates 2D games in the Go language."
           },
+          "es": {
+            "title": "Juego con Ebitengine",
+            "summary": "Crea juegos 2D en el lenguaje Go."
+          },
+          "fr": {
+            "title": "Jeu avec Ebitengine",
+            "summary": "Crée des jeux 2D en langage Go."
+          },
           "tags": [
             "Ebitengine",
             "2D",
@@ -3630,6 +4492,14 @@
             "title": "Game with LÖVE",
             "summary": "Creates 2D games in the Lua language."
           },
+          "es": {
+            "title": "Juego con LÖVE",
+            "summary": "Crea juegos 2D en el lenguaje Lua."
+          },
+          "fr": {
+            "title": "Jeu avec LÖVE",
+            "summary": "Crée des jeux 2D en langage Lua."
+          },
           "tags": [
             "LÖVE",
             "2D",
@@ -3644,6 +4514,14 @@
           "en": {
             "title": "Game with Pygame",
             "summary": "Creates 2D games in the Python language."
+          },
+          "es": {
+            "title": "Juego con Pygame",
+            "summary": "Crea juegos 2D en el lenguaje Python."
+          },
+          "fr": {
+            "title": "Jeu avec Pygame",
+            "summary": "Crée des jeux 2D en langage Python."
           },
           "tags": [
             "Pygame",
@@ -3894,6 +4772,14 @@
         "title": "3D movement and physics",
         "description": "Animated character, falls, collisions and pushes."
       },
+      "es": {
+        "title": "Movimiento y física 3D",
+        "description": "Personaje animado, caídas, choques y empujones."
+      },
+      "fr": {
+        "title": "Mouvement et physique 3D",
+        "description": "Personnage animé, chutes, collisions et poussées."
+      },
       "source": {
         "name": "threejs-skills",
         "author": "CloudAI-X",
@@ -3912,6 +4798,14 @@
             "title": "Animation in 3D",
             "summary": "Makes characters and objects move and switch movements smoothly."
           },
+          "es": {
+            "title": "Animación en 3D",
+            "summary": "Mueve personajes y objetos y cambia de movimiento con suavidad."
+          },
+          "fr": {
+            "title": "Animation en 3D",
+            "summary": "Fait bouger les personnages et les objets et enchaîne les mouvements en douceur."
+          },
           "tags": [
             "Three.js",
             "3D",
@@ -3926,6 +4820,14 @@
           "en": {
             "title": "Physics in 3D",
             "summary": "Makes objects fall, hit and push each other."
+          },
+          "es": {
+            "title": "Física en 3D",
+            "summary": "Hace que los objetos caigan, choquen y se empujen."
+          },
+          "fr": {
+            "title": "Physique en 3D",
+            "summary": "Fait tomber, se heurter et se pousser les objets."
           },
           "tags": [
             "Three.js",
@@ -3968,6 +4870,14 @@
         "title": "Generated worlds",
         "description": "Maps and levels that change every time you play."
       },
+      "es": {
+        "title": "Mundos generados",
+        "description": "Mapas y niveles que cambian en cada partida."
+      },
+      "fr": {
+        "title": "Mondes générés",
+        "description": "Des cartes et des niveaux qui changent à chaque partie."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -3985,6 +4895,14 @@
           "en": {
             "title": "Worlds that build themselves",
             "summary": "Creates different maps and levels every time you play."
+          },
+          "es": {
+            "title": "Mundos que se crean solos",
+            "summary": "Crea mapas y niveles distintos en cada partida."
+          },
+          "fr": {
+            "title": "Des mondes qui se créent tout seuls",
+            "summary": "Crée des cartes et des niveaux différents à chaque partie."
           },
           "tags": [
             "Cenários",
@@ -4035,6 +4953,14 @@
         "title": "Lighter game",
         "description": "Measures what is slow before changing it."
       },
+      "es": {
+        "title": "Juego más liviano",
+        "description": "Mide qué es lo lento antes de cambiarlo."
+      },
+      "fr": {
+        "title": "Jeu plus léger",
+        "description": "Mesure ce qui est lent avant de le modifier."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4052,6 +4978,14 @@
           "en": {
             "title": "Lighter game",
             "summary": "Measures what is slow before changing it."
+          },
+          "es": {
+            "title": "Juego más liviano",
+            "summary": "Mide qué es lo lento antes de cambiarlo."
+          },
+          "fr": {
+            "title": "Jeu plus léger",
+            "summary": "Mesure ce qui est lent avant de le modifier."
           },
           "use": "the game is slow or stutters",
           "tags": [
@@ -4102,6 +5036,14 @@
         "title": "2D collisions",
         "description": "Characters that run, jump and hit without getting stuck."
       },
+      "es": {
+        "title": "Choques en 2D",
+        "description": "Personajes que corren, saltan y chocan sin quedarse trabados."
+      },
+      "fr": {
+        "title": "Collisions 2D",
+        "description": "Des personnages qui courent, sautent et se heurtent sans rester bloqués."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4119,6 +5061,14 @@
           "en": {
             "title": "2D collisions",
             "summary": "Characters that run, jump and hit without getting stuck."
+          },
+          "es": {
+            "title": "Choques en 2D",
+            "summary": "Personajes que corren, saltan y chocan sin quedarse trabados."
+          },
+          "fr": {
+            "title": "Collisions 2D",
+            "summary": "Des personnages qui courent, sautent et se heurtent sans rester bloqués."
           },
           "use": "movement and collisions in Phaser",
           "tags": [
@@ -4166,6 +5116,14 @@
         "title": "2D base",
         "description": "Sets up the screens, the images and the loop of a 2D game."
       },
+      "es": {
+        "title": "Base 2D",
+        "description": "Prepara las pantallas, las imágenes y el ciclo de un juego 2D."
+      },
+      "fr": {
+        "title": "Base 2D",
+        "description": "Prépare les écrans, les images et la boucle d’un jeu 2D."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4183,6 +5141,14 @@
           "en": {
             "title": "2D base",
             "summary": "Sets up the screens, the images and the loop of a 2D game."
+          },
+          "es": {
+            "title": "Base 2D",
+            "summary": "Prepara las pantallas, las imágenes y el ciclo de un juego 2D."
+          },
+          "fr": {
+            "title": "Base 2D",
+            "summary": "Prépare les écrans, les images et la boucle d’un jeu 2D."
           },
           "use": "start or fix a Phaser game",
           "tags": [
@@ -4230,6 +5196,14 @@
         "title": "Physics",
         "description": "Hits that land right, with no object going through walls."
       },
+      "es": {
+        "title": "Física",
+        "description": "Golpes precisos, sin objetos que atraviesen paredes."
+      },
+      "fr": {
+        "title": "Physique",
+        "description": "Des chocs précis, sans objet qui traverse les murs."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4247,6 +5221,14 @@
           "en": {
             "title": "Physics",
             "summary": "Hits that land right, with no object going through walls."
+          },
+          "es": {
+            "title": "Física",
+            "summary": "Golpes precisos, sin objetos que atraviesen paredes."
+          },
+          "fr": {
+            "title": "Physique",
+            "summary": "Des chocs précis, sans objet qui traverse les murs."
           },
           "use": "things jitter, float or pass through walls",
           "tags": [
@@ -4292,6 +5274,14 @@
         "title": "Platform jump",
         "description": "A jump that is good to control, with moving platforms."
       },
+      "es": {
+        "title": "Salto de plataformas",
+        "description": "Un salto fácil de controlar, con plataformas que se mueven."
+      },
+      "fr": {
+        "title": "Saut de plateforme",
+        "description": "Un saut agréable à contrôler, avec des plateformes mobiles."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4309,6 +5299,14 @@
           "en": {
             "title": "Platform jump",
             "summary": "A jump that is good to control, with moving platforms."
+          },
+          "es": {
+            "title": "Salto de plataformas",
+            "summary": "Un salto fácil de controlar, con plataformas que se mueven."
+          },
+          "fr": {
+            "title": "Saut de plateforme",
+            "summary": "Un saut agréable à contrôler, avec des plateformes mobiles."
           },
           "use": "jumps, gaps and movement in a platform game",
           "tags": [
@@ -4360,6 +5358,14 @@
         "title": "Fast test",
         "description": "Makes the smallest version that shows if the idea is fun."
       },
+      "es": {
+        "title": "Prueba rápida",
+        "description": "Crea la versión más pequeña que muestra si la idea es divertida."
+      },
+      "fr": {
+        "title": "Test rapide",
+        "description": "Crée la plus petite version qui montre si l’idée est amusante."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4377,6 +5383,14 @@
           "en": {
             "title": "Fast test",
             "summary": "Makes the smallest version that shows if the idea is fun."
+          },
+          "es": {
+            "title": "Prueba rápida",
+            "summary": "Crea la versión más pequeña que muestra si la idea es divertida."
+          },
+          "fr": {
+            "title": "Test rapide",
+            "summary": "Crée la plus petite version qui montre si l’idée est amusante."
           },
           "use": "a quick test of one idea",
           "tags": [
@@ -4419,6 +5433,16 @@
         "description": "Code, screens, saved data and economy.",
         "needs": "Needs Roblox Studio"
       },
+      "es": {
+        "title": "Roblox",
+        "description": "Código, pantallas, datos guardados y economía.",
+        "needs": "Necesita Roblox Studio"
+      },
+      "fr": {
+        "title": "Roblox",
+        "description": "Code, écrans, données enregistrées et économie.",
+        "needs": "Nécessite Roblox Studio"
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4437,6 +5461,14 @@
             "title": "Characters in Roblox",
             "summary": "Handles the player's body, tools and respawning."
           },
+          "es": {
+            "title": "Personajes en Roblox",
+            "summary": "Se encarga del cuerpo del jugador, sus herramientas y su reaparición."
+          },
+          "fr": {
+            "title": "Personnages dans Roblox",
+            "summary": "Gère le corps du joueur, ses outils et sa réapparition."
+          },
           "tags": [
             "Roblox",
             "Personagens"
@@ -4450,6 +5482,14 @@
           "en": {
             "title": "Save in Roblox",
             "summary": "Keeps the player's progress without losing anything."
+          },
+          "es": {
+            "title": "Guardar en Roblox",
+            "summary": "Guarda el progreso del jugador sin perder nada."
+          },
+          "fr": {
+            "title": "Sauvegarder dans Roblox",
+            "summary": "Garde la progression du joueur sans rien perdre."
           },
           "tags": [
             "Roblox",
@@ -4465,6 +5505,14 @@
             "title": "Roblox code",
             "summary": "Writes and fixes the game's code."
           },
+          "es": {
+            "title": "Código de Roblox",
+            "summary": "Escribe y corrige el código del juego."
+          },
+          "fr": {
+            "title": "Code Roblox",
+            "summary": "Écrit et corrige le code du jeu."
+          },
           "tags": [
             "Roblox",
             "Programação"
@@ -4478,6 +5526,14 @@
           "en": {
             "title": "Protect against cheating",
             "summary": "Makes the online game check what each player sends."
+          },
+          "es": {
+            "title": "Protección contra trampas",
+            "summary": "Hace que el juego en línea revise lo que envía cada jugador."
+          },
+          "fr": {
+            "title": "Protection contre la triche",
+            "summary": "Fait vérifier par le jeu en ligne ce que chaque joueur envoie."
           },
           "tags": [
             "Roblox",
@@ -4493,6 +5549,14 @@
             "title": "Physics in Roblox",
             "summary": "Handles parts, collisions and vehicles."
           },
+          "es": {
+            "title": "Física en Roblox",
+            "summary": "Se encarga de piezas, choques y vehículos."
+          },
+          "fr": {
+            "title": "Physique dans Roblox",
+            "summary": "Gère les pièces, les collisions et les véhicules."
+          },
           "tags": [
             "Roblox",
             "Física"
@@ -4506,6 +5570,14 @@
           "en": {
             "title": "Coins and upgrades",
             "summary": "Balances the game's prices, earnings and restarts."
+          },
+          "es": {
+            "title": "Monedas y mejoras",
+            "summary": "Equilibra los precios, las ganancias y los reinicios del juego."
+          },
+          "fr": {
+            "title": "Pièces et améliorations",
+            "summary": "Équilibre les prix, les gains et les redémarrages du jeu."
           },
           "tags": [
             "Roblox",
@@ -4521,6 +5593,14 @@
             "title": "Organize in Roblox Studio",
             "summary": "Puts each part in the right place and tests the game."
           },
+          "es": {
+            "title": "Organizar en Roblox Studio",
+            "summary": "Pone cada parte en su lugar y prueba el juego."
+          },
+          "fr": {
+            "title": "Organiser dans Roblox Studio",
+            "summary": "Met chaque partie à sa place et teste le jeu."
+          },
           "tags": [
             "Roblox",
             "Programação"
@@ -4534,6 +5614,14 @@
           "en": {
             "title": "Menus in Roblox",
             "summary": "Creates buttons, shops and scoreboards that fit on a phone."
+          },
+          "es": {
+            "title": "Menús en Roblox",
+            "summary": "Crea botones, tiendas y marcadores que caben en un teléfono."
+          },
+          "fr": {
+            "title": "Menus dans Roblox",
+            "summary": "Crée des boutons, des boutiques et des scores adaptés au téléphone."
           },
           "tags": [
             "Roblox",
@@ -4726,6 +5814,14 @@
         "title": "Save and talk",
         "description": "Saved games that lose nothing and dialogues with choices."
       },
+      "es": {
+        "title": "Guardar y conversar",
+        "description": "Partidas guardadas sin perder nada y diálogos con opciones."
+      },
+      "fr": {
+        "title": "Sauvegarder et discuter",
+        "description": "Des parties sauvegardées sans rien perdre et des dialogues à choix."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4744,6 +5840,14 @@
             "title": "Conversations with characters",
             "summary": "Creates dialogue with choices and different answers."
           },
+          "es": {
+            "title": "Conversaciones con personajes",
+            "summary": "Crea diálogos con opciones y respuestas distintas."
+          },
+          "fr": {
+            "title": "Conversations avec les personnages",
+            "summary": "Crée des dialogues avec des choix et des réponses différentes."
+          },
           "tags": [
             "Personagens",
             "Programação"
@@ -4757,6 +5861,14 @@
           "en": {
             "title": "Save the game",
             "summary": "Keeps the progress so the person can continue later."
+          },
+          "es": {
+            "title": "Guardar la partida",
+            "summary": "Guarda el progreso para que la persona siga después."
+          },
+          "fr": {
+            "title": "Sauvegarder la partie",
+            "summary": "Garde la progression pour continuer plus tard."
           },
           "tags": [
             "Salvar",
@@ -4818,6 +5930,14 @@
         "title": "Sound in the 3D game",
         "description": "Music and sounds that come from the right place."
       },
+      "es": {
+        "title": "Sonido en el juego 3D",
+        "description": "Música y sonidos que vienen del lugar correcto."
+      },
+      "fr": {
+        "title": "Son dans le jeu 3D",
+        "description": "Une musique et des sons qui viennent du bon endroit."
+      },
       "source": {
         "name": "threejs-skills",
         "author": "CloudAI-X",
@@ -4835,6 +5955,14 @@
           "en": {
             "title": "Sound in 3D",
             "summary": "Makes sound come from the right place and change with distance."
+          },
+          "es": {
+            "title": "Sonido en 3D",
+            "summary": "Hace que el sonido venga del lugar correcto y cambie con la distancia."
+          },
+          "fr": {
+            "title": "Son en 3D",
+            "summary": "Fait venir le son du bon endroit et le fait varier avec la distance."
           },
           "tags": [
             "Three.js",
@@ -4871,6 +5999,14 @@
         "title": "3D models",
         "description": "Brings models and their animations into the game."
       },
+      "es": {
+        "title": "Modelos 3D",
+        "description": "Trae al juego modelos y sus animaciones."
+      },
+      "fr": {
+        "title": "Modèles 3D",
+        "description": "Importe dans le jeu des modèles et leurs animations."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4888,6 +6024,14 @@
           "en": {
             "title": "3D models",
             "summary": "Brings models and their animations into the game."
+          },
+          "es": {
+            "title": "Modelos 3D",
+            "summary": "Trae al juego modelos y sus animaciones."
+          },
+          "fr": {
+            "title": "Modèles 3D",
+            "summary": "Importe dans le jeu des modèles et leurs animations."
           },
           "use": "load 3D models and animations in three.js",
           "tags": [
@@ -4935,6 +6079,14 @@
         "title": "Light and materials",
         "description": "Metal, glass, shadow and light that look right."
       },
+      "es": {
+        "title": "Luz y materiales",
+        "description": "Metal, vidrio, sombra y luz que se ven bien."
+      },
+      "fr": {
+        "title": "Lumière et matériaux",
+        "description": "Du métal, du verre, des ombres et une lumière réussis."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -4952,6 +6104,14 @@
           "en": {
             "title": "Light and materials",
             "summary": "Metal, glass, shadow and light that look right."
+          },
+          "es": {
+            "title": "Luz y materiales",
+            "summary": "Metal, vidrio, sombra y luz que se ven bien."
+          },
+          "fr": {
+            "title": "Lumière et matériaux",
+            "summary": "Du métal, du verre, des ombres et une lumière réussis."
           },
           "use": "three.js materials, light and shadows",
           "tags": [
@@ -4999,6 +6159,14 @@
         "title": "3D world",
         "description": "Sets up the scene, the camera and what moves in it."
       },
+      "es": {
+        "title": "Mundo 3D",
+        "description": "Prepara la escena, la cámara y lo que se mueve en ella."
+      },
+      "fr": {
+        "title": "Monde 3D",
+        "description": "Prépare la scène, la caméra et ce qui y bouge."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -5016,6 +6184,14 @@
           "en": {
             "title": "3D world",
             "summary": "Sets up the scene, the camera and what moves in it."
+          },
+          "es": {
+            "title": "Mundo 3D",
+            "summary": "Prepara la escena, la cámara y lo que se mueve en ella."
+          },
+          "fr": {
+            "title": "Monde 3D",
+            "summary": "Prépare la scène, la caméra et ce qui y bouge."
           },
           "use": "start or fix a three.js scene",
           "tags": [
@@ -5063,6 +6239,16 @@
         "description": "Code, physics, animation and final version.",
         "needs": "Needs Unity"
       },
+      "es": {
+        "title": "Unity",
+        "description": "Código, física, animación y versión final.",
+        "needs": "Necesita Unity"
+      },
+      "fr": {
+        "title": "Unity",
+        "description": "Code, physique, animation et version finale.",
+        "needs": "Nécessite Unity"
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -5081,6 +6267,14 @@
             "title": "Animation in Unity",
             "summary": "Switches between walking, running and jumping without looking stiff."
           },
+          "es": {
+            "title": "Animación en Unity",
+            "summary": "Cambia entre caminar, correr y saltar sin verse rígido."
+          },
+          "fr": {
+            "title": "Animation dans Unity",
+            "summary": "Passe de la marche à la course et au saut sans raideur."
+          },
           "tags": [
             "Unity",
             "Animação",
@@ -5096,6 +6290,14 @@
             "title": "Export the game from Unity",
             "summary": "Creates the final version of the game."
           },
+          "es": {
+            "title": "Exportar el juego desde Unity",
+            "summary": "Crea la versión final del juego."
+          },
+          "fr": {
+            "title": "Exporter le jeu depuis Unity",
+            "summary": "Crée la version finale du jeu."
+          },
           "tags": [
             "Unity",
             "Publicar"
@@ -5109,6 +6311,14 @@
           "en": {
             "title": "Shrink the game in Unity",
             "summary": "Finds what makes the game big and makes it smaller."
+          },
+          "es": {
+            "title": "Achicar el juego en Unity",
+            "summary": "Encuentra qué hace grande al juego y lo reduce."
+          },
+          "fr": {
+            "title": "Réduire le jeu dans Unity",
+            "summary": "Trouve ce qui alourdit le jeu et le réduit."
           },
           "tags": [
             "Unity",
@@ -5125,6 +6335,14 @@
             "title": "Unity code",
             "summary": "Writes and fixes the game's code."
           },
+          "es": {
+            "title": "Código de Unity",
+            "summary": "Escribe y corrige el código del juego."
+          },
+          "fr": {
+            "title": "Code Unity",
+            "summary": "Écrit et corrige le code du jeu."
+          },
           "tags": [
             "Unity",
             "Programação"
@@ -5138,6 +6356,14 @@
           "en": {
             "title": "Controls in Unity",
             "summary": "Connects keyboard, gamepad and touch to the game."
+          },
+          "es": {
+            "title": "Controles en Unity",
+            "summary": "Conecta teclado, mando y pantalla táctil al juego."
+          },
+          "fr": {
+            "title": "Commandes dans Unity",
+            "summary": "Relie le clavier, la manette et l’écran tactile au jeu."
           },
           "tags": [
             "Unity",
@@ -5153,6 +6379,14 @@
             "title": "Enemies that find their way",
             "summary": "Makes characters walk to a place without bumping into things."
           },
+          "es": {
+            "title": "Enemigos que encuentran el camino",
+            "summary": "Hace que los personajes vayan a un lugar sin chocar con nada."
+          },
+          "fr": {
+            "title": "Des ennemis qui trouvent leur chemin",
+            "summary": "Fait aller les personnages quelque part sans rien heurter."
+          },
           "tags": [
             "Unity",
             "Inimigos"
@@ -5166,6 +6400,14 @@
           "en": {
             "title": "Physics in Unity",
             "summary": "Fixes objects that go through the floor or do not hit each other."
+          },
+          "es": {
+            "title": "Física en Unity",
+            "summary": "Corrige objetos que atraviesan el suelo o que no chocan entre sí."
+          },
+          "fr": {
+            "title": "Physique dans Unity",
+            "summary": "Corrige les objets qui traversent le sol ou ne se heurtent pas."
           },
           "tags": [
             "Unity",
@@ -5181,6 +6423,14 @@
             "title": "Items and data in Unity",
             "summary": "Keeps weapons, items and settings in files that are easy to change."
           },
+          "es": {
+            "title": "Objetos y datos en Unity",
+            "summary": "Guarda armas, objetos y ajustes en archivos fáciles de cambiar."
+          },
+          "fr": {
+            "title": "Objets et données dans Unity",
+            "summary": "Garde les armes, les objets et les réglages dans des fichiers faciles à modifier."
+          },
           "tags": [
             "Unity",
             "Programação"
@@ -5194,6 +6444,14 @@
           "en": {
             "title": "Tile maps in Unity",
             "summary": "Builds 2D levels with pieces that fit together."
+          },
+          "es": {
+            "title": "Mapas de piezas en Unity",
+            "summary": "Arma niveles 2D con piezas que encajan."
+          },
+          "fr": {
+            "title": "Cartes en tuiles dans Unity",
+            "summary": "Construit des niveaux 2D avec des pièces qui s’emboîtent."
           },
           "tags": [
             "Unity",
@@ -5374,6 +6632,16 @@
         "description": "Blueprints, C++, enemies and effects.",
         "needs": "Needs Unreal"
       },
+      "es": {
+        "title": "Unreal",
+        "description": "Blueprints, C++, enemigos y efectos.",
+        "needs": "Necesita Unreal"
+      },
+      "fr": {
+        "title": "Unreal",
+        "description": "Blueprints, C++, ennemis et effets.",
+        "needs": "Nécessite Unreal"
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -5392,6 +6660,14 @@
             "title": "Enemies in Unreal",
             "summary": "Makes enemies choose what to do and where to go."
           },
+          "es": {
+            "title": "Enemigos en Unreal",
+            "summary": "Hace que los enemigos elijan qué hacer y adónde ir."
+          },
+          "fr": {
+            "title": "Ennemis dans Unreal",
+            "summary": "Fait choisir aux ennemis quoi faire et où aller."
+          },
           "tags": [
             "Unreal",
             "Inimigos"
@@ -5405,6 +6681,14 @@
           "en": {
             "title": "Unreal blocks",
             "summary": "Builds the game's rules by connecting blocks."
+          },
+          "es": {
+            "title": "Bloques de Unreal",
+            "summary": "Crea las reglas del juego conectando bloques."
+          },
+          "fr": {
+            "title": "Blocs Unreal",
+            "summary": "Crée les règles du jeu en reliant des blocs."
           },
           "tags": [
             "Unreal",
@@ -5420,6 +6704,14 @@
             "title": "Unreal code",
             "summary": "Writes the game's rules in the C++ language."
           },
+          "es": {
+            "title": "Código de Unreal",
+            "summary": "Escribe las reglas del juego en el lenguaje C++."
+          },
+          "fr": {
+            "title": "Code Unreal",
+            "summary": "Écrit les règles du jeu en langage C++."
+          },
           "tags": [
             "Unreal",
             "Programação"
@@ -5433,6 +6725,14 @@
           "en": {
             "title": "Controls in Unreal",
             "summary": "Connects keyboard, mouse and gamepad to the game."
+          },
+          "es": {
+            "title": "Controles en Unreal",
+            "summary": "Conecta teclado, mouse y mando al juego."
+          },
+          "fr": {
+            "title": "Commandes dans Unreal",
+            "summary": "Relie le clavier, la souris et la manette au jeu."
           },
           "tags": [
             "Unreal",
@@ -5448,6 +6748,14 @@
             "title": "Effects in Unreal",
             "summary": "Creates fire, smoke, sparks and explosions."
           },
+          "es": {
+            "title": "Efectos en Unreal",
+            "summary": "Crea fuego, humo, chispas y explosiones."
+          },
+          "fr": {
+            "title": "Effets dans Unreal",
+            "summary": "Crée du feu, de la fumée, des étincelles et des explosions."
+          },
           "tags": [
             "Unreal",
             "Efeitos"
@@ -5461,6 +6769,14 @@
           "en": {
             "title": "Export the game from Unreal",
             "summary": "Creates the final version of the game."
+          },
+          "es": {
+            "title": "Exportar el juego desde Unreal",
+            "summary": "Crea la versión final del juego."
+          },
+          "fr": {
+            "title": "Exporter le jeu depuis Unreal",
+            "summary": "Crée la version finale du jeu."
           },
           "tags": [
             "Unreal",
@@ -5551,6 +6867,14 @@
         "title": "Play and check",
         "description": "Opens the game, plays it and looks for errors."
       },
+      "es": {
+        "title": "Jugar y revisar",
+        "description": "Abre el juego, lo juega y busca errores."
+      },
+      "fr": {
+        "title": "Jouer et vérifier",
+        "description": "Ouvre le jeu, y joue et cherche les erreurs."
+      },
       "source": {
         "name": "gamedev-skills",
         "author": "Abhishek Barali and contributors",
@@ -5568,6 +6892,14 @@
           "en": {
             "title": "Play and check",
             "summary": "Opens the game, plays it and looks for errors."
+          },
+          "es": {
+            "title": "Jugar y revisar",
+            "summary": "Abre el juego, lo juega y busca errores."
+          },
+          "fr": {
+            "title": "Jouer et vérifier",
+            "summary": "Ouvre le jeu, y joue et cherche les erreurs."
           },
           "use": "play the browser game to check that it works",
           "tags": [

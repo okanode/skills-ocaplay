@@ -8,6 +8,14 @@
     "title": "Fast test",
     "description": "Makes the smallest version that shows if the idea is fun."
   },
+  "es": {
+    "title": "Prueba rápida",
+    "description": "Crea la versión más pequeña que muestra si la idea es divertida."
+  },
+  "fr": {
+    "title": "Test rapide",
+    "description": "Crée la plus petite version qui montre si l’idée est amusante."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Fast test",
         "summary": "Makes the smallest version that shows if the idea is fun."
+      },
+      "es": {
+        "title": "Prueba rápida",
+        "summary": "Crea la versión más pequeña que muestra si la idea es divertida."
+      },
+      "fr": {
+        "title": "Test rapide",
+        "summary": "Crée la plus petite version qui montre si l’idée est amusante."
       },
       "use": "a quick test of one idea",
       "tags": [

@@ -8,6 +8,14 @@
     "title": "Levels",
     "description": "Decides where the challenges and the rests go."
   },
+  "es": {
+    "title": "Niveles",
+    "description": "Decide dónde van los retos y los descansos."
+  },
+  "fr": {
+    "title": "Niveaux",
+    "description": "Décide où placer les défis et les pauses."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Levels",
         "summary": "Decides where the challenges and the rests go."
+      },
+      "es": {
+        "title": "Niveles",
+        "summary": "Decide dónde van los retos y los descansos."
+      },
+      "fr": {
+        "title": "Niveaux",
+        "summary": "Décide où placer les défis et les pauses."
       },
       "use": "lay out levels and their difficulty",
       "tags": [

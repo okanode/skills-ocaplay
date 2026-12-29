@@ -8,6 +8,14 @@
     "title": "Game plan",
     "description": "Writes down the idea, the rules and what was decided."
   },
+  "es": {
+    "title": "Plan del juego",
+    "description": "Anota la idea, las reglas y lo que se decidió."
+  },
+  "fr": {
+    "title": "Plan du jeu",
+    "description": "Note l’idée, les règles et ce qui a été décidé."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Game plan",
         "summary": "Writes down the idea, the rules and what was decided."
+      },
+      "es": {
+        "title": "Plan del juego",
+        "summary": "Anota la idea, las reglas y lo que se decidió."
+      },
+      "fr": {
+        "title": "Plan du jeu",
+        "summary": "Note l’idée, les règles et ce qui a été décidé."
       },
       "use": "write or update the game's design notes",
       "tags": [

@@ -8,6 +8,14 @@
     "title": "Enemies that think",
     "description": "Enemies that see, chase, run away and choose."
   },
+  "es": {
+    "title": "Enemigos que piensan",
+    "description": "Enemigos que ven, persiguen, huyen y eligen."
+  },
+  "fr": {
+    "title": "Des ennemis qui réfléchissent",
+    "description": "Des ennemis qui voient, poursuivent, fuient et choisissent."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -26,6 +34,14 @@
         "title": "Enemy decisions",
         "summary": "Makes each enemy choose what to do at each moment."
       },
+      "es": {
+        "title": "Decisiones de los enemigos",
+        "summary": "Hace que cada enemigo elija qué hacer en cada momento."
+      },
+      "fr": {
+        "title": "Décisions des ennemis",
+        "summary": "Fait choisir à chaque ennemi ce qu’il doit faire à chaque instant."
+      },
       "tags": [
         "Inimigos",
         "Programação"
@@ -39,6 +55,14 @@
       "en": {
         "title": "Smart enemies",
         "summary": "Makes enemies see, chase and go around walls."
+      },
+      "es": {
+        "title": "Enemigos inteligentes",
+        "summary": "Hace que los enemigos vean, persigan y rodeen paredes."
+      },
+      "fr": {
+        "title": "Ennemis intelligents",
+        "summary": "Permet aux ennemis de voir, de poursuivre et de contourner les murs."
       },
       "tags": [
         "Inimigos"

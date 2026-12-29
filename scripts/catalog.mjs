@@ -78,14 +78,14 @@ function checkText(where, text, max) {
   if (text.length > max) throw new Error(`${where} tem ${text.length} letras; o máximo é ${max}`)
 }
 
-function checkWords(id, { title, description, needs, en, details }) {
-  for (const [language, words] of Object.entries({ português: { title, description, needs }, inglês: en })) {
+function checkWords(id, { title, description, needs, en, es, fr, details }) {
+  for (const [language, words] of Object.entries({ português: { title, description, needs }, inglês: en, espanhol: es, francês: fr })) {
     checkText(`title de ${id} em ${language}`, words?.title, 80)
     checkText(`description de ${id} em ${language}`, words.description, 300)
     if (needs) checkText(`needs de ${id} em ${language}`, words.needs, 80)
   }
-  for (const { skill, title, summary, en, use } of details) {
-    for (const [language, words] of Object.entries({ português: { title, summary }, inglês: en })) {
+  for (const { skill, title, summary, en, es, fr, use } of details) {
+    for (const [language, words] of Object.entries({ português: { title, summary }, inglês: en, espanhol: es, francês: fr })) {
       checkText(`title de ${skill} em ${language}`, words?.title, 60)
       checkText(`summary de ${skill} em ${language}`, words.summary, 200)
     }

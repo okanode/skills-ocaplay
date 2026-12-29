@@ -8,6 +8,14 @@
     "title": "Generated worlds",
     "description": "Maps and levels that change every time you play."
   },
+  "es": {
+    "title": "Mundos generados",
+    "description": "Mapas y niveles que cambian en cada partida."
+  },
+  "fr": {
+    "title": "Mondes générés",
+    "description": "Des cartes et des niveaux qui changent à chaque partie."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Worlds that build themselves",
         "summary": "Creates different maps and levels every time you play."
+      },
+      "es": {
+        "title": "Mundos que se crean solos",
+        "summary": "Crea mapas y niveles distintos en cada partida."
+      },
+      "fr": {
+        "title": "Des mondes qui se créent tout seuls",
+        "summary": "Crée des cartes et des niveaux différents à chaque partie."
       },
       "tags": [
         "Cenários",

@@ -8,6 +8,14 @@
     "title": "Physics",
     "description": "Hits that land right, with no object going through walls."
   },
+  "es": {
+    "title": "Física",
+    "description": "Golpes precisos, sin objetos que atraviesen paredes."
+  },
+  "fr": {
+    "title": "Physique",
+    "description": "Des chocs précis, sans objet qui traverse les murs."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Physics",
         "summary": "Hits that land right, with no object going through walls."
+      },
+      "es": {
+        "title": "Física",
+        "summary": "Golpes precisos, sin objetos que atraviesen paredes."
+      },
+      "fr": {
+        "title": "Physique",
+        "summary": "Des chocs précis, sans objet qui traverse les murs."
       },
       "use": "things jitter, float or pass through walls",
       "tags": [

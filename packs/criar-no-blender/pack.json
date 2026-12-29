@@ -9,6 +9,16 @@
     "description": "Models, characters, scenery, light, animation and video, ready to take into the game.",
     "needs": "Needs Blender 5.2 or newer"
   },
+  "es": {
+    "title": "Crear en Blender",
+    "description": "Modelos, personajes, escenarios, luz, animación y video, listos para llevar al juego.",
+    "needs": "Necesita Blender 5.2 o más nuevo"
+  },
+  "fr": {
+    "title": "Créer dans Blender",
+    "description": "Modèles, personnages, décors, lumière, animation et vidéo, prêts pour le jeu.",
+    "needs": "Nécessite Blender 5.2 ou plus récent"
+  },
   "source": {
     "name": "blender-skills",
     "author": "EL4CTEO",
@@ -27,6 +37,14 @@
         "title": "Create buttons in Blender",
         "summary": "Creates new tools inside Blender."
       },
+      "es": {
+        "title": "Crear botones en Blender",
+        "summary": "Crea herramientas nuevas dentro de Blender."
+      },
+      "fr": {
+        "title": "Créer des boutons dans Blender",
+        "summary": "Crée de nouveaux outils dans Blender."
+      },
       "tags": [
         "Blender",
         "Programação"
@@ -40,6 +58,14 @@
       "en": {
         "title": "Animate in Blender",
         "summary": "Makes characters and objects move, with ready-made or new movements."
+      },
+      "es": {
+        "title": "Animar en Blender",
+        "summary": "Mueve personajes y objetos, con movimientos listos o nuevos."
+      },
+      "fr": {
+        "title": "Animer dans Blender",
+        "summary": "Fait bouger les personnages et les objets, avec des mouvements prêts ou nouveaux."
       },
       "tags": [
         "Blender",
@@ -56,6 +82,14 @@
         "title": "Find flaws in the model",
         "summary": "Looks for holes, loose parts and missing images in the model."
       },
+      "es": {
+        "title": "Encontrar fallas en el modelo",
+        "summary": "Busca agujeros, partes sueltas e imágenes que faltan en el modelo."
+      },
+      "fr": {
+        "title": "Trouver les défauts du modèle",
+        "summary": "Cherche les trous, les parties détachées et les images manquantes du modèle."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -71,6 +105,14 @@
         "title": "Frame the camera",
         "summary": "Places the camera so nothing important gets cut off."
       },
+      "es": {
+        "title": "Encuadrar la cámara",
+        "summary": "Coloca la cámara para que no se corte nada importante."
+      },
+      "fr": {
+        "title": "Cadrer la caméra",
+        "summary": "Place la caméra pour que rien d’important ne soit coupé."
+      },
       "tags": [
         "Blender",
         "3D"
@@ -84,6 +126,14 @@
       "en": {
         "title": "Character skeleton",
         "summary": "Adds the bones that let the character bend arms and legs."
+      },
+      "es": {
+        "title": "Esqueleto del personaje",
+        "summary": "Pone los huesos que permiten al personaje doblar brazos y piernas."
+      },
+      "fr": {
+        "title": "Squelette du personnage",
+        "summary": "Ajoute les os qui permettent au personnage de plier les bras et les jambes."
       },
       "tags": [
         "Blender",
@@ -100,6 +150,14 @@
         "title": "Character clothes",
         "summary": "Makes clothes follow the body without going through it."
       },
+      "es": {
+        "title": "Ropa del personaje",
+        "summary": "Hace que la ropa siga al cuerpo sin atravesarlo."
+      },
+      "fr": {
+        "title": "Vêtements du personnage",
+        "summary": "Fait suivre le corps par les vêtements sans qu’ils le traversent."
+      },
       "tags": [
         "Blender",
         "Personagens"
@@ -113,6 +171,14 @@
       "en": {
         "title": "Finish the image",
         "summary": "Adjusts the colors, background and effects of the finished image."
+      },
+      "es": {
+        "title": "Terminar la imagen",
+        "summary": "Ajusta los colores, el fondo y los efectos de la imagen final."
+      },
+      "fr": {
+        "title": "Finaliser l’image",
+        "summary": "Ajuste les couleurs, le fond et les effets de l’image finale."
       },
       "tags": [
         "Blender",
@@ -129,6 +195,14 @@
         "title": "Use Blender",
         "summary": "Opens Blender and does what you ask inside it."
       },
+      "es": {
+        "title": "Usar Blender",
+        "summary": "Abre Blender y hace dentro de él lo que pidas."
+      },
+      "fr": {
+        "title": "Utiliser Blender",
+        "summary": "Ouvre Blender et y fait ce que vous demandez."
+      },
       "tags": [
         "Blender",
         "Programação"
@@ -142,6 +216,14 @@
       "en": {
         "title": "Land and nature",
         "summary": "Creates mountains and spreads trees and rocks."
+      },
+      "es": {
+        "title": "Terreno y naturaleza",
+        "summary": "Crea montañas y reparte árboles y rocas."
+      },
+      "fr": {
+        "title": "Terrain et nature",
+        "summary": "Crée des montagnes et répartit des arbres et des rochers."
       },
       "tags": [
         "Blender",
@@ -157,6 +239,14 @@
         "title": "Take the model into the game",
         "summary": "Saves the model in the right format for Unity, Godot, Roblox and others."
       },
+      "es": {
+        "title": "Llevar el modelo al juego",
+        "summary": "Guarda el modelo en el formato correcto para Unity, Godot, Roblox y otros."
+      },
+      "fr": {
+        "title": "Mettre le modèle dans le jeu",
+        "summary": "Enregistre le modèle au bon format pour Unity, Godot, Roblox et d’autres."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -170,6 +260,14 @@
       "en": {
         "title": "Facial expressions",
         "summary": "Makes the face smile, blink and talk."
+      },
+      "es": {
+        "title": "Expresiones de la cara",
+        "summary": "Hace que la cara sonría, parpadee y hable."
+      },
+      "fr": {
+        "title": "Expressions du visage",
+        "summary": "Fait sourire, cligner des yeux et parler le visage."
       },
       "tags": [
         "Blender",
@@ -186,6 +284,14 @@
         "title": "Lighter models",
         "summary": "Makes models lighter so the game does not freeze."
       },
+      "es": {
+        "title": "Modelos más livianos",
+        "summary": "Aligera los modelos para que el juego no se trabe."
+      },
+      "fr": {
+        "title": "Modèles plus légers",
+        "summary": "Allège les modèles pour que le jeu ne rame pas."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -201,6 +307,14 @@
         "title": "Scanned places",
         "summary": "Opens real places scanned in 3D in Blender."
       },
+      "es": {
+        "title": "Lugares escaneados",
+        "summary": "Abre en Blender lugares reales escaneados en 3D."
+      },
+      "fr": {
+        "title": "Lieux numérisés",
+        "summary": "Ouvre dans Blender des lieux réels numérisés en 3D."
+      },
       "tags": [
         "Blender",
         "Cenários"
@@ -214,6 +328,14 @@
       "en": {
         "title": "Repeating pieces",
         "summary": "Creates objects that repeat and change with a few adjustments."
+      },
+      "es": {
+        "title": "Piezas que se repiten",
+        "summary": "Crea objetos que se repiten y cambian con pocos ajustes."
+      },
+      "fr": {
+        "title": "Pièces qui se répètent",
+        "summary": "Crée des objets qui se répètent et changent en quelques réglages."
       },
       "tags": [
         "Blender",
@@ -230,6 +352,14 @@
         "title": "Hair and fur",
         "summary": "Creates hair, beards and animal fur."
       },
+      "es": {
+        "title": "Cabello y pelo",
+        "summary": "Crea cabello, barbas y pelo de animales."
+      },
+      "fr": {
+        "title": "Cheveux et pelage",
+        "summary": "Crée des cheveux, des barbes et du pelage."
+      },
       "tags": [
         "Blender",
         "Personagens"
@@ -243,6 +373,14 @@
       "en": {
         "title": "Cars, furniture and machines",
         "summary": "Models hard objects, such as cars, weapons and furniture."
+      },
+      "es": {
+        "title": "Autos, muebles y máquinas",
+        "summary": "Modela objetos duros, como autos, armas y muebles."
+      },
+      "fr": {
+        "title": "Voitures, meubles et machines",
+        "summary": "Modélise des objets durs, comme des voitures, des armes et des meubles."
       },
       "tags": [
         "Blender",
@@ -258,6 +396,14 @@
         "title": "Studio light",
         "summary": "Lights the model so it looks good in the picture."
       },
+      "es": {
+        "title": "Luz de estudio",
+        "summary": "Ilumina el modelo para que se vea bien en la imagen."
+      },
+      "fr": {
+        "title": "Lumière de studio",
+        "summary": "Éclaire le modèle pour qu’il soit beau à l’image."
+      },
       "tags": [
         "Blender",
         "Luz e cores"
@@ -271,6 +417,14 @@
       "en": {
         "title": "Realistic materials",
         "summary": "Makes the object look like metal, wood, glass or fabric."
+      },
+      "es": {
+        "title": "Materiales realistas",
+        "summary": "Hace que el objeto parezca de metal, madera, vidrio o tela."
+      },
+      "fr": {
+        "title": "Matériaux réalistes",
+        "summary": "Donne à l’objet l’aspect du métal, du bois, du verre ou du tissu."
       },
       "tags": [
         "Blender",
@@ -286,6 +440,14 @@
         "title": "Convert many models",
         "summary": "Converts a whole folder of models at once."
       },
+      "es": {
+        "title": "Convertir muchos modelos",
+        "summary": "Convierte de una vez una carpeta entera de modelos."
+      },
+      "fr": {
+        "title": "Convertir de nombreux modèles",
+        "summary": "Convertit tout un dossier de modèles en une fois."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -300,6 +462,14 @@
         "title": "Pictures and videos of the model",
         "summary": "Makes finished images and animations from the scene."
       },
+      "es": {
+        "title": "Fotos y videos del modelo",
+        "summary": "Crea imágenes y animaciones finales de la escena."
+      },
+      "fr": {
+        "title": "Photos et vidéos du modèle",
+        "summary": "Crée des images et des animations finales de la scène."
+      },
       "tags": [
         "Blender",
         "Luz e cores"
@@ -313,6 +483,14 @@
       "en": {
         "title": "Clean up the model's mesh",
         "summary": "Rebuilds the model with fewer parts and prepares it for images."
+      },
+      "es": {
+        "title": "Limpiar la malla del modelo",
+        "summary": "Rehace el modelo con menos partes y lo prepara para recibir imágenes."
+      },
+      "fr": {
+        "title": "Nettoyer le maillage du modèle",
+        "summary": "Refait le modèle avec moins de parties et le prépare à recevoir des images."
       },
       "tags": [
         "Blender",
@@ -329,6 +507,14 @@
         "title": "Tidy up the file",
         "summary": "Fixes names, sizes and missing files in the scene."
       },
+      "es": {
+        "title": "Ordenar el archivo",
+        "summary": "Corrige nombres, tamaños y archivos que faltan en la escena."
+      },
+      "fr": {
+        "title": "Ranger le fichier",
+        "summary": "Corrige les noms, les tailles et les fichiers manquants de la scène."
+      },
       "tags": [
         "Blender",
         "Modelos 3D"
@@ -342,6 +528,14 @@
       "en": {
         "title": "Sculpt creatures",
         "summary": "Sculpts monsters, faces and natural shapes, like clay."
+      },
+      "es": {
+        "title": "Esculpir criaturas",
+        "summary": "Esculpe monstruos, caras y formas naturales, como con arcilla."
+      },
+      "fr": {
+        "title": "Sculpter des créatures",
+        "summary": "Sculpte des monstres, des visages et des formes naturelles, comme dans l’argile."
       },
       "tags": [
         "Blender",
@@ -358,6 +552,14 @@
         "title": "Cloth, water and smoke",
         "summary": "Simulates falling cloth, things hitting each other, water and smoke."
       },
+      "es": {
+        "title": "Tela, agua y humo",
+        "summary": "Simula telas que caen, objetos que chocan, agua y humo."
+      },
+      "fr": {
+        "title": "Tissu, eau et fumée",
+        "summary": "Simule des tissus qui tombent, des objets qui se heurtent, de l’eau et de la fumée."
+      },
       "tags": [
         "Blender",
         "Física",
@@ -372,6 +574,14 @@
       "en": {
         "title": "Cartoon style",
         "summary": "Gives the model an anime look, with outlines and flat colors."
+      },
+      "es": {
+        "title": "Estilo caricatura",
+        "summary": "Da al modelo un aspecto de anime, con contornos y colores planos."
+      },
+      "fr": {
+        "title": "Style dessin animé",
+        "summary": "Donne au modèle un look d’anime, avec des contours et des aplats de couleur."
       },
       "tags": [
         "Blender",
@@ -388,6 +598,14 @@
         "title": "Detail without weight",
         "summary": "Moves the details of a heavy model to a light one."
       },
+      "es": {
+        "title": "Detalle sin peso",
+        "summary": "Pasa los detalles de un modelo pesado a uno liviano."
+      },
+      "fr": {
+        "title": "Du détail sans le poids",
+        "summary": "Transfère les détails d’un modèle lourd vers un modèle léger."
+      },
       "tags": [
         "Blender",
         "Modelos 3D",
@@ -403,6 +621,14 @@
         "title": "Edit video",
         "summary": "Joins scenes, music and titles in one video."
       },
+      "es": {
+        "title": "Editar video",
+        "summary": "Une escenas, música y títulos en un solo video."
+      },
+      "fr": {
+        "title": "Monter une vidéo",
+        "summary": "Réunit des scènes, de la musique et des titres dans une vidéo."
+      },
       "tags": [
         "Blender",
         "Animação"
@@ -416,6 +642,14 @@
       "en": {
         "title": "Sky, rain and fog",
         "summary": "Creates sunrise, sunset, night and weather."
+      },
+      "es": {
+        "title": "Cielo, lluvia y niebla",
+        "summary": "Crea amanecer, atardecer, noche y clima."
+      },
+      "fr": {
+        "title": "Ciel, pluie et brouillard",
+        "summary": "Crée l’aube, le coucher du soleil, la nuit et la météo."
       },
       "tags": [
         "Blender",

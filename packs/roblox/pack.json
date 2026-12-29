@@ -9,6 +9,16 @@
     "description": "Code, screens, saved data and economy.",
     "needs": "Needs Roblox Studio"
   },
+  "es": {
+    "title": "Roblox",
+    "description": "Código, pantallas, datos guardados y economía.",
+    "needs": "Necesita Roblox Studio"
+  },
+  "fr": {
+    "title": "Roblox",
+    "description": "Code, écrans, données enregistrées et économie.",
+    "needs": "Nécessite Roblox Studio"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -27,6 +37,14 @@
         "title": "Characters in Roblox",
         "summary": "Handles the player's body, tools and respawning."
       },
+      "es": {
+        "title": "Personajes en Roblox",
+        "summary": "Se encarga del cuerpo del jugador, sus herramientas y su reaparición."
+      },
+      "fr": {
+        "title": "Personnages dans Roblox",
+        "summary": "Gère le corps du joueur, ses outils et sa réapparition."
+      },
       "tags": [
         "Roblox",
         "Personagens"
@@ -40,6 +58,14 @@
       "en": {
         "title": "Save in Roblox",
         "summary": "Keeps the player's progress without losing anything."
+      },
+      "es": {
+        "title": "Guardar en Roblox",
+        "summary": "Guarda el progreso del jugador sin perder nada."
+      },
+      "fr": {
+        "title": "Sauvegarder dans Roblox",
+        "summary": "Garde la progression du joueur sans rien perdre."
       },
       "tags": [
         "Roblox",
@@ -55,6 +81,14 @@
         "title": "Roblox code",
         "summary": "Writes and fixes the game's code."
       },
+      "es": {
+        "title": "Código de Roblox",
+        "summary": "Escribe y corrige el código del juego."
+      },
+      "fr": {
+        "title": "Code Roblox",
+        "summary": "Écrit et corrige le code du jeu."
+      },
       "tags": [
         "Roblox",
         "Programação"
@@ -68,6 +102,14 @@
       "en": {
         "title": "Protect against cheating",
         "summary": "Makes the online game check what each player sends."
+      },
+      "es": {
+        "title": "Protección contra trampas",
+        "summary": "Hace que el juego en línea revise lo que envía cada jugador."
+      },
+      "fr": {
+        "title": "Protection contre la triche",
+        "summary": "Fait vérifier par le jeu en ligne ce que chaque joueur envoie."
       },
       "tags": [
         "Roblox",
@@ -83,6 +125,14 @@
         "title": "Physics in Roblox",
         "summary": "Handles parts, collisions and vehicles."
       },
+      "es": {
+        "title": "Física en Roblox",
+        "summary": "Se encarga de piezas, choques y vehículos."
+      },
+      "fr": {
+        "title": "Physique dans Roblox",
+        "summary": "Gère les pièces, les collisions et les véhicules."
+      },
       "tags": [
         "Roblox",
         "Física"
@@ -96,6 +146,14 @@
       "en": {
         "title": "Coins and upgrades",
         "summary": "Balances the game's prices, earnings and restarts."
+      },
+      "es": {
+        "title": "Monedas y mejoras",
+        "summary": "Equilibra los precios, las ganancias y los reinicios del juego."
+      },
+      "fr": {
+        "title": "Pièces et améliorations",
+        "summary": "Équilibre les prix, les gains et les redémarrages du jeu."
       },
       "tags": [
         "Roblox",
@@ -111,6 +169,14 @@
         "title": "Organize in Roblox Studio",
         "summary": "Puts each part in the right place and tests the game."
       },
+      "es": {
+        "title": "Organizar en Roblox Studio",
+        "summary": "Pone cada parte en su lugar y prueba el juego."
+      },
+      "fr": {
+        "title": "Organiser dans Roblox Studio",
+        "summary": "Met chaque partie à sa place et teste le jeu."
+      },
       "tags": [
         "Roblox",
         "Programação"
@@ -124,6 +190,14 @@
       "en": {
         "title": "Menus in Roblox",
         "summary": "Creates buttons, shops and scoreboards that fit on a phone."
+      },
+      "es": {
+        "title": "Menús en Roblox",
+        "summary": "Crea botones, tiendas y marcadores que caben en un teléfono."
+      },
+      "fr": {
+        "title": "Menus dans Roblox",
+        "summary": "Crée des boutons, des boutiques et des scores adaptés au téléphone."
       },
       "tags": [
         "Roblox",

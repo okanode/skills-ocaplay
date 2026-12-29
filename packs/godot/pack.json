@@ -9,6 +9,16 @@
     "description": "2D, 3D, sound, screens and playing with friends.",
     "needs": "Needs Godot"
   },
+  "es": {
+    "title": "Godot",
+    "description": "2D, 3D, sonido, pantallas y jugar con amigos.",
+    "needs": "Necesita Godot"
+  },
+  "fr": {
+    "title": "Godot",
+    "description": "2D, 3D, son, écrans et jeu entre amis.",
+    "needs": "Nécessite Godot"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -27,6 +37,14 @@
         "title": "Walk and jump in 2D",
         "summary": "Makes the character walk, jump and go up slopes."
       },
+      "es": {
+        "title": "Caminar y saltar en 2D",
+        "summary": "Hace que el personaje camine, salte y suba pendientes."
+      },
+      "fr": {
+        "title": "Marcher et sauter en 2D",
+        "summary": "Fait marcher, sauter et grimper le personnage."
+      },
       "tags": [
         "Godot",
         "2D",
@@ -43,6 +61,14 @@
         "title": "3D scene in Godot",
         "summary": "Sets up the camera, light, sky and floor of a 3D game."
       },
+      "es": {
+        "title": "Escena 3D en Godot",
+        "summary": "Prepara la cámara, la luz, el cielo y el suelo de un juego 3D."
+      },
+      "fr": {
+        "title": "Scène 3D dans Godot",
+        "summary": "Prépare la caméra, la lumière, le ciel et le sol d’un jeu 3D."
+      },
       "tags": [
         "Godot",
         "3D",
@@ -58,6 +84,14 @@
         "title": "Animation in Godot",
         "summary": "Animates characters, menus and objects."
       },
+      "es": {
+        "title": "Animación en Godot",
+        "summary": "Anima personajes, menús y objetos."
+      },
+      "fr": {
+        "title": "Animation dans Godot",
+        "summary": "Anime les personnages, les menus et les objets."
+      },
       "tags": [
         "Godot",
         "Animação"
@@ -71,6 +105,14 @@
       "en": {
         "title": "Sound in Godot",
         "summary": "Plays music and effects and controls the volume."
+      },
+      "es": {
+        "title": "Sonido en Godot",
+        "summary": "Reproduce música y efectos y controla el volumen."
+      },
+      "fr": {
+        "title": "Son dans Godot",
+        "summary": "Joue la musique et les effets, et règle le volume."
       },
       "tags": [
         "Godot",
@@ -86,6 +128,14 @@
         "title": "C# in Godot",
         "summary": "Writes the game in the C# language."
       },
+      "es": {
+        "title": "C# en Godot",
+        "summary": "Escribe el juego en el lenguaje C#."
+      },
+      "fr": {
+        "title": "C# dans Godot",
+        "summary": "Écrit le jeu en langage C#."
+      },
       "tags": [
         "Godot",
         "Programação"
@@ -99,6 +149,14 @@
       "en": {
         "title": "Export the game from Godot",
         "summary": "Exports the game for computers, browsers and Android."
+      },
+      "es": {
+        "title": "Exportar el juego desde Godot",
+        "summary": "Exporta el juego para computadoras, navegadores y Android."
+      },
+      "fr": {
+        "title": "Exporter le jeu depuis Godot",
+        "summary": "Exporte le jeu pour ordinateur, navigateur et Android."
       },
       "tags": [
         "Godot",
@@ -114,6 +172,14 @@
         "title": "Godot code",
         "summary": "Writes and fixes the game's code."
       },
+      "es": {
+        "title": "Código de Godot",
+        "summary": "Escribe y corrige el código del juego."
+      },
+      "fr": {
+        "title": "Code Godot",
+        "summary": "Écrit et corrige le code du jeu."
+      },
       "tags": [
         "Godot",
         "Programação"
@@ -127,6 +193,14 @@
       "en": {
         "title": "Tests in Godot",
         "summary": "Checks on its own that the game's code still works."
+      },
+      "es": {
+        "title": "Pruebas en Godot",
+        "summary": "Revisa por su cuenta que el código del juego siga funcionando."
+      },
+      "fr": {
+        "title": "Tests dans Godot",
+        "summary": "Vérifie tout seul que le code du jeu fonctionne toujours."
       },
       "tags": [
         "Godot",
@@ -142,6 +216,14 @@
         "title": "Play with friends in Godot",
         "summary": "Lets several people play together over the internet."
       },
+      "es": {
+        "title": "Jugar con amigos en Godot",
+        "summary": "Permite que varias personas jueguen juntas por internet."
+      },
+      "fr": {
+        "title": "Jouer entre amis dans Godot",
+        "summary": "Permet à plusieurs personnes de jouer ensemble sur Internet."
+      },
       "tags": [
         "Godot",
         "Online"
@@ -155,6 +237,14 @@
       "en": {
         "title": "Organize the scenes",
         "summary": "Splits the game into parts you can use again."
+      },
+      "es": {
+        "title": "Organizar las escenas",
+        "summary": "Divide el juego en partes que puedes volver a usar."
+      },
+      "fr": {
+        "title": "Organiser les scènes",
+        "summary": "Divise le jeu en parties réutilisables."
       },
       "tags": [
         "Godot",
@@ -170,6 +260,14 @@
         "title": "Physics in Godot",
         "summary": "Handles collisions, falls and areas that notice the player."
       },
+      "es": {
+        "title": "Física en Godot",
+        "summary": "Se encarga de choques, caídas y zonas que notan al jugador."
+      },
+      "fr": {
+        "title": "Physique dans Godot",
+        "summary": "Gère les collisions, les chutes et les zones qui détectent le joueur."
+      },
       "tags": [
         "Godot",
         "Física"
@@ -183,6 +281,14 @@
       "en": {
         "title": "Game items and data",
         "summary": "Keeps items, weapons and enemies in files that are easy to change."
+      },
+      "es": {
+        "title": "Objetos y datos del juego",
+        "summary": "Guarda objetos, armas y enemigos en archivos fáciles de cambiar."
+      },
+      "fr": {
+        "title": "Objets et données du jeu",
+        "summary": "Garde les objets, les armes et les ennemis dans des fichiers faciles à modifier."
       },
       "tags": [
         "Godot",
@@ -198,6 +304,14 @@
         "title": "Effects in Godot",
         "summary": "Creates water, glow and other image effects."
       },
+      "es": {
+        "title": "Efectos en Godot",
+        "summary": "Crea agua, brillo y otros efectos de imagen."
+      },
+      "fr": {
+        "title": "Effets dans Godot",
+        "summary": "Crée de l’eau, des lueurs et d’autres effets d’image."
+      },
       "tags": [
         "Godot",
         "Efeitos"
@@ -211,6 +325,14 @@
       "en": {
         "title": "Messages between objects",
         "summary": "Lets one object alert the others, like a door that opens with a button."
+      },
+      "es": {
+        "title": "Avisos entre objetos",
+        "summary": "Permite que un objeto avise a los demás, como una puerta que se abre con un botón."
+      },
+      "fr": {
+        "title": "Messages entre objets",
+        "summary": "Permet à un objet de prévenir les autres, comme une porte qui s’ouvre avec un bouton."
       },
       "tags": [
         "Godot",
@@ -226,6 +348,14 @@
         "title": "Tile maps in Godot",
         "summary": "Builds 2D levels with pieces that fit together."
       },
+      "es": {
+        "title": "Mapas de piezas en Godot",
+        "summary": "Arma niveles 2D con piezas que encajan."
+      },
+      "fr": {
+        "title": "Cartes en tuiles dans Godot",
+        "summary": "Construit des niveaux 2D avec des pièces qui s’emboîtent."
+      },
       "tags": [
         "Godot",
         "2D",
@@ -240,6 +370,14 @@
       "en": {
         "title": "Menus in Godot",
         "summary": "Creates menus and scoreboards that fit any screen."
+      },
+      "es": {
+        "title": "Menús en Godot",
+        "summary": "Crea menús y marcadores que caben en cualquier pantalla."
+      },
+      "fr": {
+        "title": "Menus dans Godot",
+        "summary": "Crée des menus et des scores adaptés à tous les écrans."
       },
       "tags": [
         "Godot",

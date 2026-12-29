@@ -8,6 +8,14 @@
     "title": "3D world",
     "description": "Sets up the scene, the camera and what moves in it."
   },
+  "es": {
+    "title": "Mundo 3D",
+    "description": "Prepara la escena, la cámara y lo que se mueve en ella."
+  },
+  "fr": {
+    "title": "Monde 3D",
+    "description": "Prépare la scène, la caméra et ce qui y bouge."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "3D world",
         "summary": "Sets up the scene, the camera and what moves in it."
+      },
+      "es": {
+        "title": "Mundo 3D",
+        "summary": "Prepara la escena, la cámara y lo que se mueve en ella."
+      },
+      "fr": {
+        "title": "Monde 3D",
+        "summary": "Prépare la scène, la caméra et ce qui y bouge."
       },
       "use": "start or fix a three.js scene",
       "tags": [

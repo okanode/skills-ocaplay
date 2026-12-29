@@ -8,6 +8,14 @@
     "title": "Impact",
     "description": "Shake, short pauses and objects that stretch and squash."
   },
+  "es": {
+    "title": "Impacto",
+    "description": "Temblor, pausas cortas y objetos que se estiran y se aplastan."
+  },
+  "fr": {
+    "title": "Impact",
+    "description": "Secousses, courtes pauses et objets qui s’étirent et s’écrasent."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Impact",
         "summary": "Shake, short pauses and objects that stretch and squash."
+      },
+      "es": {
+        "title": "Impacto",
+        "summary": "Temblor, pausas cortas y objetos que se estiran y se aplastan."
+      },
+      "fr": {
+        "title": "Impact",
+        "summary": "Secousses, courtes pauses et objets qui s’étirent et s’écrasent."
       },
       "use": "hits, jumps or actions feel weak or flat",
       "tags": [

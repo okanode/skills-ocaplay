@@ -8,6 +8,14 @@
     "title": "2D collisions",
     "description": "Characters that run, jump and hit without getting stuck."
   },
+  "es": {
+    "title": "Choques en 2D",
+    "description": "Personajes que corren, saltan y chocan sin quedarse trabados."
+  },
+  "fr": {
+    "title": "Collisions 2D",
+    "description": "Des personnages qui courent, sautent et se heurtent sans rester bloqués."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "2D collisions",
         "summary": "Characters that run, jump and hit without getting stuck."
+      },
+      "es": {
+        "title": "Choques en 2D",
+        "summary": "Personajes que corren, saltan y chocan sin quedarse trabados."
+      },
+      "fr": {
+        "title": "Collisions 2D",
+        "summary": "Des personnages qui courent, sautent et se heurtent sans rester bloqués."
       },
       "use": "movement and collisions in Phaser",
       "tags": [

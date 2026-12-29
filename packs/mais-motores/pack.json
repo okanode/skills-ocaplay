@@ -9,6 +9,16 @@
     "description": "Bevy, Defold, LÖVE, pygame and Ebitengine.",
     "needs": "Needs the engine you choose"
   },
+  "es": {
+    "title": "Más motores",
+    "description": "Bevy, Defold, LÖVE, pygame y Ebitengine.",
+    "needs": "Necesita el motor que elijas"
+  },
+  "fr": {
+    "title": "Plus de moteurs",
+    "description": "Bevy, Defold, LÖVE, pygame et Ebitengine.",
+    "needs": "Nécessite le moteur choisi"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -27,6 +37,14 @@
         "title": "Game with Bevy",
         "summary": "Creates games in the Rust language."
       },
+      "es": {
+        "title": "Juego con Bevy",
+        "summary": "Crea juegos en el lenguaje Rust."
+      },
+      "fr": {
+        "title": "Jeu avec Bevy",
+        "summary": "Crée des jeux en langage Rust."
+      },
       "tags": [
         "Bevy",
         "Programação"
@@ -40,6 +58,14 @@
       "en": {
         "title": "Game with Defold",
         "summary": "Creates lightweight games with Defold."
+      },
+      "es": {
+        "title": "Juego con Defold",
+        "summary": "Crea juegos livianos con Defold."
+      },
+      "fr": {
+        "title": "Jeu avec Defold",
+        "summary": "Crée des jeux légers avec Defold."
       },
       "tags": [
         "Defold",
@@ -56,6 +82,14 @@
         "title": "Game with Ebitengine",
         "summary": "Creates 2D games in the Go language."
       },
+      "es": {
+        "title": "Juego con Ebitengine",
+        "summary": "Crea juegos 2D en el lenguaje Go."
+      },
+      "fr": {
+        "title": "Jeu avec Ebitengine",
+        "summary": "Crée des jeux 2D en langage Go."
+      },
       "tags": [
         "Ebitengine",
         "2D",
@@ -71,6 +105,14 @@
         "title": "Game with LÖVE",
         "summary": "Creates 2D games in the Lua language."
       },
+      "es": {
+        "title": "Juego con LÖVE",
+        "summary": "Crea juegos 2D en el lenguaje Lua."
+      },
+      "fr": {
+        "title": "Jeu avec LÖVE",
+        "summary": "Crée des jeux 2D en langage Lua."
+      },
       "tags": [
         "LÖVE",
         "2D",
@@ -85,6 +127,14 @@
       "en": {
         "title": "Game with Pygame",
         "summary": "Creates 2D games in the Python language."
+      },
+      "es": {
+        "title": "Juego con Pygame",
+        "summary": "Crea juegos 2D en el lenguaje Python."
+      },
+      "fr": {
+        "title": "Jeu avec Pygame",
+        "summary": "Crée des jeux 2D en langage Python."
       },
       "tags": [
         "Pygame",

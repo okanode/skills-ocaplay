@@ -8,6 +8,14 @@
     "title": "3D in other places",
     "description": "Virtual reality, React and models to download."
   },
+  "es": {
+    "title": "3D en otros lugares",
+    "description": "Realidad virtual, React y modelos para descargar."
+  },
+  "fr": {
+    "title": "La 3D ailleurs",
+    "description": "Réalité virtuelle, React et modèles à télécharger."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -26,6 +34,14 @@
         "title": "Save a model to a file",
         "summary": "Saves what is in the 3D scene to a file, even for 3D printing."
       },
+      "es": {
+        "title": "Guardar un modelo en un archivo",
+        "summary": "Guarda en un archivo lo que hay en la escena 3D, incluso para impresión 3D."
+      },
+      "fr": {
+        "title": "Enregistrer un modèle dans un fichier",
+        "summary": "Enregistre le contenu de la scène 3D dans un fichier, même pour l’impression 3D."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D"
@@ -39,6 +55,14 @@
       "en": {
         "title": "3D in a React site",
         "summary": "Builds 3D scenes inside a website made with React."
+      },
+      "es": {
+        "title": "3D en un sitio con React",
+        "summary": "Crea escenas 3D dentro de un sitio web hecho con React."
+      },
+      "fr": {
+        "title": "La 3D dans un site React",
+        "summary": "Crée des scènes 3D dans un site web fait avec React."
       },
       "tags": [
         "Three.js",
@@ -54,6 +78,14 @@
       "en": {
         "title": "Virtual reality headsets",
         "summary": "Makes the game work in virtual and augmented reality headsets."
+      },
+      "es": {
+        "title": "Visores de realidad virtual",
+        "summary": "Hace que el juego funcione en visores de realidad virtual y aumentada."
+      },
+      "fr": {
+        "title": "Casques de réalité virtuelle",
+        "summary": "Fait fonctionner le jeu dans les casques de réalité virtuelle et augmentée."
       },
       "tags": [
         "Three.js",

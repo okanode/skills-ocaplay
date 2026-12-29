@@ -8,6 +8,14 @@
     "title": "Platform jump",
     "description": "A jump that is good to control, with moving platforms."
   },
+  "es": {
+    "title": "Salto de plataformas",
+    "description": "Un salto fácil de controlar, con plataformas que se mueven."
+  },
+  "fr": {
+    "title": "Saut de plateforme",
+    "description": "Un saut agréable à contrôler, avec des plateformes mobiles."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Platform jump",
         "summary": "A jump that is good to control, with moving platforms."
+      },
+      "es": {
+        "title": "Salto de plataformas",
+        "summary": "Un salto fácil de controlar, con plataformas que se mueven."
+      },
+      "fr": {
+        "title": "Saut de plateforme",
+        "summary": "Un saut agréable à contrôler, avec des plateformes mobiles."
       },
       "use": "jumps, gaps and movement in a platform game",
       "tags": [

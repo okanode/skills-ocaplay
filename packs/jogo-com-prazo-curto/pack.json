@@ -8,6 +8,14 @@
     "title": "Game on a short deadline",
     "description": "Picks a small idea and finishes on time, like in a game jam."
   },
+  "es": {
+    "title": "Juego con poco tiempo",
+    "description": "Elige una idea pequeña y termina a tiempo, como en una game jam."
+  },
+  "fr": {
+    "title": "Jeu en temps limité",
+    "description": "Choisit une petite idée et finit à temps, comme dans une game jam."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Game on a short deadline",
         "summary": "Helps you finish a game in time for a challenge with a set date."
+      },
+      "es": {
+        "title": "Juego con poco tiempo",
+        "summary": "Ayuda a terminar un juego a tiempo para un reto con fecha."
+      },
+      "fr": {
+        "title": "Jeu en temps limité",
+        "summary": "Aide à finir un jeu à temps pour un défi avec une date limite."
       },
       "tags": [
         "Estilos de jogo"

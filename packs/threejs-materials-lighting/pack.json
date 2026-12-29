@@ -8,6 +8,14 @@
     "title": "Light and materials",
     "description": "Metal, glass, shadow and light that look right."
   },
+  "es": {
+    "title": "Luz y materiales",
+    "description": "Metal, vidrio, sombra y luz que se ven bien."
+  },
+  "fr": {
+    "title": "Lumière et matériaux",
+    "description": "Du métal, du verre, des ombres et une lumière réussis."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Light and materials",
         "summary": "Metal, glass, shadow and light that look right."
+      },
+      "es": {
+        "title": "Luz y materiales",
+        "summary": "Metal, vidrio, sombra y luz que se ven bien."
+      },
+      "fr": {
+        "title": "Lumière et matériaux",
+        "summary": "Du métal, du verre, des ombres et une lumière réussis."
       },
       "use": "three.js materials, light and shadows",
       "tags": [

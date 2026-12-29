@@ -8,6 +8,14 @@
     "title": "Step by step",
     "description": "Builds, plays and improves the game one round at a time."
   },
+  "es": {
+    "title": "Paso a paso",
+    "description": "Crea, juega y mejora el juego, una vuelta a la vez."
+  },
+  "fr": {
+    "title": "Pas à pas",
+    "description": "Crée, teste et améliore le jeu, un tour à la fois."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Step by step",
         "summary": "Builds, plays and improves the game one round at a time."
+      },
+      "es": {
+        "title": "Paso a paso",
+        "summary": "Crea, juega y mejora el juego, una vuelta a la vez."
+      },
+      "fr": {
+        "title": "Pas à pas",
+        "summary": "Crée, teste et améliore le jeu, un tour à la fois."
       },
       "use": "make a whole game from a short idea, or keep improving one",
       "tags": [

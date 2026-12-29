@@ -8,6 +8,14 @@
     "title": "Controls",
     "description": "Keyboard, gamepad and touch, with keys you can change."
   },
+  "es": {
+    "title": "Controles",
+    "description": "Teclado, mando y pantalla táctil, con teclas que puedes cambiar."
+  },
+  "fr": {
+    "title": "Commandes",
+    "description": "Clavier, manette et écran tactile, avec des touches modifiables."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Controls",
         "summary": "Keyboard, gamepad and touch, with keys you can change."
+      },
+      "es": {
+        "title": "Controles",
+        "summary": "Teclado, mando y pantalla táctil, con teclas que puedes cambiar."
+      },
+      "fr": {
+        "title": "Commandes",
+        "summary": "Clavier, manette et écran tactile, avec des touches modifiables."
       },
       "use": "keyboard, controller or touch, and changing keys",
       "tags": [

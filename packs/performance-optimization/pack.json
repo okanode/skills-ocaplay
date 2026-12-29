@@ -8,6 +8,14 @@
     "title": "Lighter game",
     "description": "Measures what is slow before changing it."
   },
+  "es": {
+    "title": "Juego más liviano",
+    "description": "Mide qué es lo lento antes de cambiarlo."
+  },
+  "fr": {
+    "title": "Jeu plus léger",
+    "description": "Mesure ce qui est lent avant de le modifier."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Lighter game",
         "summary": "Measures what is slow before changing it."
+      },
+      "es": {
+        "title": "Juego más liviano",
+        "summary": "Mide qué es lo lento antes de cambiarlo."
+      },
+      "fr": {
+        "title": "Jeu plus léger",
+        "summary": "Mesure ce qui est lent avant de le modifier."
       },
       "use": "the game is slow or stutters",
       "tags": [

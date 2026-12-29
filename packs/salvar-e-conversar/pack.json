@@ -8,6 +8,14 @@
     "title": "Save and talk",
     "description": "Saved games that lose nothing and dialogues with choices."
   },
+  "es": {
+    "title": "Guardar y conversar",
+    "description": "Partidas guardadas sin perder nada y diálogos con opciones."
+  },
+  "fr": {
+    "title": "Sauvegarder et discuter",
+    "description": "Des parties sauvegardées sans rien perdre et des dialogues à choix."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -26,6 +34,14 @@
         "title": "Conversations with characters",
         "summary": "Creates dialogue with choices and different answers."
       },
+      "es": {
+        "title": "Conversaciones con personajes",
+        "summary": "Crea diálogos con opciones y respuestas distintas."
+      },
+      "fr": {
+        "title": "Conversations avec les personnages",
+        "summary": "Crée des dialogues avec des choix et des réponses différentes."
+      },
       "tags": [
         "Personagens",
         "Programação"
@@ -39,6 +55,14 @@
       "en": {
         "title": "Save the game",
         "summary": "Keeps the progress so the person can continue later."
+      },
+      "es": {
+        "title": "Guardar la partida",
+        "summary": "Guarda el progreso para que la persona siga después."
+      },
+      "fr": {
+        "title": "Sauvegarder la partie",
+        "summary": "Garde la progression pour continuer plus tard."
       },
       "tags": [
         "Salvar",

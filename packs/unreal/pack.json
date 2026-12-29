@@ -9,6 +9,16 @@
     "description": "Blueprints, C++, enemies and effects.",
     "needs": "Needs Unreal"
   },
+  "es": {
+    "title": "Unreal",
+    "description": "Blueprints, C++, enemigos y efectos.",
+    "needs": "Necesita Unreal"
+  },
+  "fr": {
+    "title": "Unreal",
+    "description": "Blueprints, C++, ennemis et effets.",
+    "needs": "Nécessite Unreal"
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -27,6 +37,14 @@
         "title": "Enemies in Unreal",
         "summary": "Makes enemies choose what to do and where to go."
       },
+      "es": {
+        "title": "Enemigos en Unreal",
+        "summary": "Hace que los enemigos elijan qué hacer y adónde ir."
+      },
+      "fr": {
+        "title": "Ennemis dans Unreal",
+        "summary": "Fait choisir aux ennemis quoi faire et où aller."
+      },
       "tags": [
         "Unreal",
         "Inimigos"
@@ -40,6 +58,14 @@
       "en": {
         "title": "Unreal blocks",
         "summary": "Builds the game's rules by connecting blocks."
+      },
+      "es": {
+        "title": "Bloques de Unreal",
+        "summary": "Crea las reglas del juego conectando bloques."
+      },
+      "fr": {
+        "title": "Blocs Unreal",
+        "summary": "Crée les règles du jeu en reliant des blocs."
       },
       "tags": [
         "Unreal",
@@ -55,6 +81,14 @@
         "title": "Unreal code",
         "summary": "Writes the game's rules in the C++ language."
       },
+      "es": {
+        "title": "Código de Unreal",
+        "summary": "Escribe las reglas del juego en el lenguaje C++."
+      },
+      "fr": {
+        "title": "Code Unreal",
+        "summary": "Écrit les règles du jeu en langage C++."
+      },
       "tags": [
         "Unreal",
         "Programação"
@@ -68,6 +102,14 @@
       "en": {
         "title": "Controls in Unreal",
         "summary": "Connects keyboard, mouse and gamepad to the game."
+      },
+      "es": {
+        "title": "Controles en Unreal",
+        "summary": "Conecta teclado, mouse y mando al juego."
+      },
+      "fr": {
+        "title": "Commandes dans Unreal",
+        "summary": "Relie le clavier, la souris et la manette au jeu."
       },
       "tags": [
         "Unreal",
@@ -83,6 +125,14 @@
         "title": "Effects in Unreal",
         "summary": "Creates fire, smoke, sparks and explosions."
       },
+      "es": {
+        "title": "Efectos en Unreal",
+        "summary": "Crea fuego, humo, chispas y explosiones."
+      },
+      "fr": {
+        "title": "Effets dans Unreal",
+        "summary": "Crée du feu, de la fumée, des étincelles et des explosions."
+      },
       "tags": [
         "Unreal",
         "Efeitos"
@@ -96,6 +146,14 @@
       "en": {
         "title": "Export the game from Unreal",
         "summary": "Creates the final version of the game."
+      },
+      "es": {
+        "title": "Exportar el juego desde Unreal",
+        "summary": "Crea la versión final del juego."
+      },
+      "fr": {
+        "title": "Exporter le jeu depuis Unreal",
+        "summary": "Crée la version finale du jeu."
       },
       "tags": [
         "Unreal",

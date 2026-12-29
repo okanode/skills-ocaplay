@@ -8,6 +8,14 @@
     "title": "Light and effects",
     "description": "Colors, light and effects that match the game."
   },
+  "es": {
+    "title": "Luz y efectos",
+    "description": "Colores, luz y efectos que combinan con el juego."
+  },
+  "fr": {
+    "title": "Lumière et effets",
+    "description": "Couleurs, lumière et effets assortis au jeu."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Light and effects",
         "summary": "Colors, light and effects that match the game."
+      },
+      "es": {
+        "title": "Luz y efectos",
+        "summary": "Colores, luz y efectos que combinan con el juego."
+      },
+      "fr": {
+        "title": "Lumière et effets",
+        "summary": "Couleurs, lumière et effets assortis au jeu."
       },
       "use": "mood, light, weather and particles",
       "tags": [

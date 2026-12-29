@@ -8,6 +8,14 @@
     "title": "Special effects",
     "description": "Glow, outlines, a character that dissolves and screen filters."
   },
+  "es": {
+    "title": "Efectos especiales",
+    "description": "Brillo, contornos, un personaje que se deshace y filtros de pantalla."
+  },
+  "fr": {
+    "title": "Effets spéciaux",
+    "description": "Lueur, contours, personnage qui se dissout et filtres d’écran."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Image effects",
         "summary": "Creates glow, outlines and objects that slowly disappear."
+      },
+      "es": {
+        "title": "Efectos de imagen",
+        "summary": "Crea brillo, contornos y objetos que desaparecen poco a poco."
+      },
+      "fr": {
+        "title": "Effets d’image",
+        "summary": "Crée des lueurs, des contours et des objets qui disparaissent peu à peu."
       },
       "tags": [
         "Efeitos",

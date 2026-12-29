@@ -8,6 +8,14 @@
     "title": "Lightweight 3D game",
     "description": "Measures what is heavy and makes the game and its models faster."
   },
+  "es": {
+    "title": "Juego 3D liviano",
+    "description": "Mide qué es lo pesado y hace más rápidos el juego y sus modelos."
+  },
+  "fr": {
+    "title": "Jeu 3D léger",
+    "description": "Mesure ce qui est lourd et rend le jeu et ses modèles plus rapides."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -26,6 +34,14 @@
         "title": "Shrink the models",
         "summary": "Makes the models smaller so the game opens faster."
       },
+      "es": {
+        "title": "Achicar los modelos",
+        "summary": "Reduce los modelos para que el juego se abra más rápido."
+      },
+      "fr": {
+        "title": "Réduire les modèles",
+        "summary": "Réduit les modèles pour que le jeu s’ouvre plus vite."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D",
@@ -40,6 +56,14 @@
       "en": {
         "title": "3D game without freezing",
         "summary": "Finds what makes the scene slow and fixes it."
+      },
+      "es": {
+        "title": "Juego 3D sin trabas",
+        "summary": "Encuentra qué hace lenta la escena y lo corrige."
+      },
+      "fr": {
+        "title": "Jeu 3D fluide",
+        "summary": "Trouve ce qui ralentit la scène et le corrige."
       },
       "tags": [
         "Three.js",

@@ -3,7 +3,7 @@
 Pacotes de skills que a pessoa pode adicionar no Ocaplay. Cada skill é uma cópia da versão que conferimos, sem mudanças além das listadas abaixo, com a licença e o crédito de quem fez.
 
 - `catalog.json`: a lista que o app lê, com o tamanho e o sha256 de cada arquivo. Em `installs`, quantas vezes cada skill foi instalada segundo o [skills.sh](https://skills.sh) e o dia em que o número foi lido.
-- `packs/<pacote>/pack.json`: nome, descrição, origem e versão do pacote, e em `details` o nome, a explicação, as tags e a pasta de origem de cada skill. Os textos ficam em português, e em inglês dentro de `en`. `use` é a frase em inglês, com até 60 letras, que diz à IA quando abrir a skill.
+- `packs/<pacote>/pack.json`: nome, descrição, origem e versão do pacote, e em `details` o nome, a explicação, as tags e a pasta de origem de cada skill. Os textos ficam em português, em inglês dentro de `en`, em espanhol dentro de `es` e em francês dentro de `fr`. `use` é a frase em inglês, com até 60 letras, que diz à IA quando abrir a skill.
 - `packs/<pacote>/skills/`: as skills.
 
 | Pacote | Skills | Origem | Licença |

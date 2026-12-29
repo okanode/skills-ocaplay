@@ -8,6 +8,14 @@
     "title": "Advanced 3D scene",
     "description": "Shapes, materials, textures, light, camera and text in the scene."
   },
+  "es": {
+    "title": "Escena 3D avanzada",
+    "description": "Formas, materiales, texturas, luz, cámara y texto en la escena."
+  },
+  "fr": {
+    "title": "Scène 3D avancée",
+    "description": "Formes, matériaux, textures, lumière, caméra et texte dans la scène."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -26,6 +34,14 @@
         "title": "Start a 3D scene",
         "summary": "Sets up the base of a 3D game that opens in the browser."
       },
+      "es": {
+        "title": "Empezar una escena 3D",
+        "summary": "Prepara la base de un juego 3D que se abre en el navegador."
+      },
+      "fr": {
+        "title": "Démarrer une scène 3D",
+        "summary": "Prépare la base d’un jeu 3D qui s’ouvre dans le navigateur."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -41,6 +57,14 @@
         "title": "3D shapes",
         "summary": "Creates boxes, spheres, text and other shapes in 3D."
       },
+      "es": {
+        "title": "Formas 3D",
+        "summary": "Crea cajas, esferas, textos y otras formas en 3D."
+      },
+      "fr": {
+        "title": "Formes 3D",
+        "summary": "Crée des boîtes, des sphères, du texte et d’autres formes en 3D."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D"
@@ -54,6 +78,14 @@
       "en": {
         "title": "Click and drag in 3D",
         "summary": "Lets the player click, drag and pick objects in the scene."
+      },
+      "es": {
+        "title": "Clic y arrastre en 3D",
+        "summary": "Permite al jugador hacer clic, arrastrar y elegir objetos de la escena."
+      },
+      "fr": {
+        "title": "Cliquer et glisser en 3D",
+        "summary": "Permet au joueur de cliquer, de faire glisser et de choisir des objets de la scène."
       },
       "tags": [
         "Three.js",
@@ -70,6 +102,14 @@
         "title": "Names above objects",
         "summary": "Shows names, hints and signs that follow the objects."
       },
+      "es": {
+        "title": "Nombres sobre los objetos",
+        "summary": "Muestra nombres, pistas y carteles que siguen a los objetos."
+      },
+      "fr": {
+        "title": "Noms au-dessus des objets",
+        "summary": "Affiche des noms, des indices et des panneaux qui suivent les objets."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -84,6 +124,14 @@
       "en": {
         "title": "Light and shadow in 3D",
         "summary": "Puts sun, lamps and shadows in the scene."
+      },
+      "es": {
+        "title": "Luz y sombra en 3D",
+        "summary": "Pone sol, lámparas y sombras en la escena."
+      },
+      "fr": {
+        "title": "Lumière et ombre en 3D",
+        "summary": "Place le soleil, les lampes et les ombres dans la scène."
       },
       "tags": [
         "Three.js",
@@ -100,6 +148,14 @@
         "title": "Open models and photos",
         "summary": "Brings models and images made in other programs into the game."
       },
+      "es": {
+        "title": "Abrir modelos y fotos",
+        "summary": "Trae al juego modelos e imágenes hechos en otros programas."
+      },
+      "fr": {
+        "title": "Ouvrir des modèles et des photos",
+        "summary": "Importe dans le jeu des modèles et des images créés dans d’autres logiciels."
+      },
       "tags": [
         "Three.js",
         "Modelos 3D"
@@ -113,6 +169,14 @@
       "en": {
         "title": "Metal, glass and plastic",
         "summary": "Chooses what each object looks like it is made of."
+      },
+      "es": {
+        "title": "Metal, vidrio y plástico",
+        "summary": "Elige de qué parece estar hecho cada objeto."
+      },
+      "fr": {
+        "title": "Métal, verre et plastique",
+        "summary": "Choisit la matière apparente de chaque objet."
       },
       "tags": [
         "Three.js",
@@ -128,6 +192,14 @@
       "en": {
         "title": "Images on objects",
         "summary": "Covers objects with images, such as wood, grass and stone."
+      },
+      "es": {
+        "title": "Imágenes en los objetos",
+        "summary": "Cubre los objetos con imágenes, como madera, césped y piedra."
+      },
+      "fr": {
+        "title": "Images sur les objets",
+        "summary": "Recouvre les objets d’images, comme du bois, de l’herbe et de la pierre."
       },
       "tags": [
         "Three.js",

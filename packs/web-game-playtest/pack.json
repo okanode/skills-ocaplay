@@ -8,6 +8,14 @@
     "title": "Play and check",
     "description": "Opens the game, plays it and looks for errors."
   },
+  "es": {
+    "title": "Jugar y revisar",
+    "description": "Abre el juego, lo juega y busca errores."
+  },
+  "fr": {
+    "title": "Jouer et vérifier",
+    "description": "Ouvre le jeu, y joue et cherche les erreurs."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Play and check",
         "summary": "Opens the game, plays it and looks for errors."
+      },
+      "es": {
+        "title": "Jugar y revisar",
+        "summary": "Abre el juego, lo juega y busca errores."
+      },
+      "fr": {
+        "title": "Jouer et vérifier",
+        "summary": "Ouvre le jeu, y joue et cherche les erreurs."
       },
       "use": "play the browser game to check that it works",
       "tags": [

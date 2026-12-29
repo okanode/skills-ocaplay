@@ -8,6 +8,14 @@
     "title": "Effects in the 3D game",
     "description": "Glow, blur and custom effects in the 3D scene."
   },
+  "es": {
+    "title": "Efectos en el juego 3D",
+    "description": "Brillo, desenfoque y efectos propios en la escena 3D."
+  },
+  "fr": {
+    "title": "Effets dans le jeu 3D",
+    "description": "Lueur, flou et effets sur mesure dans la scène 3D."
+  },
   "source": {
     "name": "threejs-skills",
     "author": "CloudAI-X",
@@ -26,6 +34,14 @@
         "title": "Glow and blur on screen",
         "summary": "Puts glow, blur and other effects on the whole screen."
       },
+      "es": {
+        "title": "Brillo y desenfoque en pantalla",
+        "summary": "Pone brillo, desenfoque y otros efectos en toda la pantalla."
+      },
+      "fr": {
+        "title": "Lueur et flou à l’écran",
+        "summary": "Applique une lueur, un flou et d’autres effets à tout l’écran."
+      },
       "tags": [
         "Three.js",
         "3D",
@@ -40,6 +56,14 @@
       "en": {
         "title": "Custom 3D effects",
         "summary": "Creates effects and materials that do not come with Three.js."
+      },
+      "es": {
+        "title": "Efectos 3D propios",
+        "summary": "Crea efectos y materiales que no vienen con Three.js."
+      },
+      "fr": {
+        "title": "Effets 3D sur mesure",
+        "summary": "Crée des effets et des matériaux absents de Three.js."
       },
       "tags": [
         "Three.js",

@@ -8,6 +8,14 @@
     "title": "2D base",
     "description": "Sets up the screens, the images and the loop of a 2D game."
   },
+  "es": {
+    "title": "Base 2D",
+    "description": "Prepara las pantallas, las imágenes y el ciclo de un juego 2D."
+  },
+  "fr": {
+    "title": "Base 2D",
+    "description": "Prépare les écrans, les images et la boucle d’un jeu 2D."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "2D base",
         "summary": "Sets up the screens, the images and the loop of a 2D game."
+      },
+      "es": {
+        "title": "Base 2D",
+        "summary": "Prepara las pantallas, las imágenes y el ciclo de un juego 2D."
+      },
+      "fr": {
+        "title": "Base 2D",
+        "summary": "Prépare les écrans, les images et la boucle d’un jeu 2D."
       },
       "use": "start or fix a Phaser game",
       "tags": [

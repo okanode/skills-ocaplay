@@ -8,6 +8,14 @@
     "title": "Camera",
     "description": "Follows the player without shaking or going through walls."
   },
+  "es": {
+    "title": "Cámara",
+    "description": "Sigue al jugador sin temblar ni atravesar paredes."
+  },
+  "fr": {
+    "title": "Caméra",
+    "description": "Suit le joueur sans trembler ni traverser les murs."
+  },
   "source": {
     "name": "gamedev-skills",
     "author": "Abhishek Barali and contributors",
@@ -25,6 +33,14 @@
       "en": {
         "title": "Camera",
         "summary": "Follows the player without shaking or going through walls."
+      },
+      "es": {
+        "title": "Cámara",
+        "summary": "Sigue al jugador sin temblar ni atravesar paredes."
+      },
+      "fr": {
+        "title": "Caméra",
+        "summary": "Suit le joueur sans trembler ni traverser les murs."
       },
       "use": "the camera follows badly, shakes or clips",
       "tags": [
